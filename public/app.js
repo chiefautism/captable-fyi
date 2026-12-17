@@ -300,7 +300,11 @@ function renderLeaderboard() {
     });
 
   if (state.sort === "sss-f") {
-    matched.sort((a, b) => a.floor - b.floor);
+    matched.sort((a, b) =>
+      TIER_ORDER.indexOf(a.tier.code) - TIER_ORDER.indexOf(b.tier.code) ||
+      ((b.c.matchedVcs?.length || 0) > 0 ? 1 : 0) - ((a.c.matchedVcs?.length || 0) > 0 ? 1 : 0) ||
+      b.floor - a.floor
+    );
   } else if (state.sort === "f-sss") {
     matched.sort((a, b) => b.floor - a.floor);
   } else if (state.sort === "rounds") {
