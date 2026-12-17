@@ -4,11 +4,13 @@ const STATE_FILTERS = ["All US", "CA", "NY", "TX", "MA", "WA", "No Revenues"];
 const state = {
   companies: [],
   analytics: null,
+  vcDatabase: null,
   presets: [],
   mode: "1x", // "1x" | "2x"
   sort: "sss-f",
   tierFilter: "ALL",
   hubFilter: "All US",
+  vcFilter: "ALL",
   search: "",
   activeCompany: null,
   equityPct: 0.2,
@@ -27,11 +29,14 @@ const els = {
   tierBar: document.getElementById("tierBar"),
   tierPills: document.getElementById("tierPills"),
   hubPills: document.getElementById("hubPills"),
+  vcPills: document.getElementById("vcPills"),
   edgarFallback: document.getElementById("edgarFallback"),
   kpiNoRev: document.getElementById("kpiNoRev"),
   quarterSvg: document.getElementById("quarterSvg"),
   stateBars: document.getElementById("stateBars"),
   inspFacts: document.getElementById("inspFacts"),
+  inspVcWrap: document.getElementById("inspVcWrap"),
+  inspVcList: document.getElementById("inspVcList"),
   inspPeopleWrap: document.getElementById("inspPeopleWrap"),
   inspPeopleList: document.getElementById("inspPeopleList"),
   inspRoundsWrap: document.getElementById("inspRoundsWrap"),
@@ -121,6 +126,7 @@ async function init() {
   const pr = await presetRes.json();
   state.companies = lb.companies || [];
   state.analytics = lb.analytics || null;
+  state.vcDatabase = lb.vcDatabase || null;
   state.presets = pr.presets || [];
   renderSummary();
   renderMacroCharts();
@@ -230,6 +236,28 @@ function renderTierAndHubFilters() {
       renderLeaderboard();
     });
   });
+
+  // Top SEC-Matched VC Filter Pills
+  const topVcs = (state.vcDatabase?.topVcs || []).filter((v) => v.matchedStartups > 0).slice(0, 10);
+  if (topVcs.length && els.vcPills) {
+    els.vcPills.innerHTML =
+      `<button class="fpill ${state.vcFilter === "ALL" ? "active" : ""}" data-vc="ALL">All VCs</button>` +
+      `<button class="fpill ${state.vcFilter === "ANY_VC" ? "active" : ""}" data-vc="ANY_VC">VC-Matched <span class="fnum">${state.vcDatabase.matchedStartupsCount}</span></button>` +
+      topVcs
+        .map(
+          (v) =>
+            `<button class="fpill ${state.vcFilter === v.name ? "active" : ""}" data-vc="${esc(v.name)}">${esc(v.name)} <span class="fnum">${v.matchedStartups}</span></button>`
+        )
+        .join("");
+
+    els.vcPills.querySelectorAll(".fpill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.vcFilter = btn.dataset.vc;
+        renderTierAndHubFilters();
+        renderLeaderboard();
+      });
+    });
+  }
 }
 
 function renderSummary() {
@@ -258,9 +286,15 @@ function renderLeaderboard() {
       } else if (state.hubFilter !== "All US") {
         if ((c.state || "").toUpperCase() !== state.hubFilter) return false;
       }
+      if (state.vcFilter === "ANY_VC") {
+        if (!c.matchedVcs || c.matchedVcs.length === 0) return false;
+      } else if (state.vcFilter !== "ALL") {
+        if (!(c.matchedVcs || []).some((v) => v.firm === state.vcFilter)) return false;
+      }
       if (q) {
         const peopleStr = (c.people || []).map((p) => p.name).join(" ");
-        return `${c.label} ${c.entityName} ${c.location} ${c.industry || ""} ${peopleStr}`.toLowerCase().includes(q);
+        const vcStr = (c.matchedVcs || []).map((v) => v.firm).join(" ");
+        return `${c.label} ${c.entityName} ${c.location} ${c.industry || ""} ${peopleStr} ${vcStr}`.toLowerCase().includes(q);
       }
       return true;
     });
@@ -296,6 +330,7 @@ function renderLeaderboard() {
     .slice(0, 200)
     .map(({ c, idx, floor, tier }, displayIdx) => {
       const noRev = /no revenues/i.test(c.revenueRange || "") && c.totalSecDisclosed >= 20_000_000;
+      const topVc = c.matchedVcs && c.matchedVcs[0] ? c.matchedVcs[0].firm : null;
       return `
         <div class="lb-row" data-idx="${idx}">
           <span class="lb-rank">#${displayIdx + 1}</span>
@@ -303,6 +338,7 @@ function renderLeaderboard() {
             <div class="lb-name-wrap">
               <span class="tier ${tier.cls}" title="${tier.label}">${tier.code}</span>
               <span class="lb-name">${esc(c.label)}</span>
+              ${topVc ? `<span class="tag-vc">${esc(topVc)}</span>` : ""}
               ${noRev ? `<span class="tag-norev">$0 REV</span>` : ""}
             </div>
             <div class="lb-sub">${esc(c.location || c.state || "US")} · ${esc(c.industry || "Technology")}${c.investors ? ` · ${c.investors} investors` : ""}${c.fillPct && c.fillPct < 100 ? ` · ${c.fillPct}% filled` : ""}</div>
@@ -369,6 +405,16 @@ function openInspector(company) {
   ]
     .map((f) => `<div class="fact-cell"><span class="fact-k">${esc(f.k)}</span><span class="fact-v">${esc(f.v)}</span></div>`)
     .join("");
+
+  // Matched VC Firms via SEC Board-Partner Graph
+  if (Array.isArray(company.matchedVcs) && company.matchedVcs.length > 0) {
+    els.inspVcWrap.classList.remove("hidden");
+    els.inspVcList.innerHTML = company.matchedVcs
+      .map((v) => `<div class="pchip" style="background:#eff6ff;color:#1d4ed8"><strong>${esc(v.firm)}</strong><span>via ${esc(v.partner)}</span></div>`)
+      .join("");
+  } else {
+    els.inspVcWrap.classList.add("hidden");
+  }
 
   // Officers & Directors from RELATEDPERSONS.tsv
   if (Array.isArray(company.people) && company.people.length > 0) {
