@@ -16,13 +16,14 @@ const state = {
   vcDatabase: null,
   graphInsights: null,
   presets: [],
-  mode: "1x", // "1x" | "2x"
+  mode: "1x",
   sort: "sss-f",
   tierFilter: "ALL",
   hubFilter: "All US",
   vcFilter: "ALL",
   flagFilter: "ALL",
   search: "",
+  visibleLimit: 60,
   activeCompany: null,
   equityPct: 0.2,
   multiple: 1,
@@ -39,9 +40,13 @@ const els = {
   modeIndicator: document.getElementById("modeIndicator"),
   tierBar: document.getElementById("tierBar"),
   tierPills: document.getElementById("tierPills"),
-  hubPills: document.getElementById("hubPills"),
-  vcPills: document.getElementById("vcPills"),
-  flagPills: document.getElementById("flagPills"),
+  stateSelect: document.getElementById("stateSelect"),
+  vcSelect: document.getElementById("vcSelect"),
+  flagSelect: document.getElementById("flagSelect"),
+  clearFiltersBtn: document.getElementById("clearFiltersBtn"),
+  lbFooter: document.getElementById("lbFooter"),
+  lbCountText: document.getElementById("lbCountText"),
+  loadMoreBtn: document.getElementById("loadMoreBtn"),
   edgarFallback: document.getElementById("edgarFallback"),
   kpiNoRev: document.getElementById("kpiNoRev"),
   swarmSvg: document.getElementById("swarmSvg"),
@@ -343,7 +348,7 @@ const TIER_COLORS = {
 };
 
 function renderSwarmPlot() {
-  const W = 912, H = 220, padL = 22, padR = 22, padT = 26, padB = 30;
+  const W = 980, H = 220, padL = 22, padR = 22, padT = 26, padB = 30;
   const plotW = W - padL - padR;
   const plotH = H - padT - padB;
   const mult = state.mode === "2x" ? 2 : 1;
@@ -567,68 +572,45 @@ function renderTierAndHubFilters() {
         `<button class="fpill ${state.tierFilter === t ? "active" : ""}" data-tier="${t}">${t} <span class="fnum">${counts[t]}</span></button>`
     ).join("");
 
-    els.tierPills.querySelectorAll(".fpill").forEach((btn) => {
+  els.tierPills.querySelectorAll(".fpill").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.tierFilter = btn.dataset.tier;
+      state.visibleLimit = 60;
       renderMacroCharts();
       renderTierAndHubFilters();
       renderLeaderboard();
     });
   });
 
-  els.hubPills.innerHTML = STATE_FILTERS.map(
-    (h) => `<button class="fpill ${state.hubFilter === h ? "active" : ""}" data-hub="${esc(h)}">${esc(h)}</button>`
-  ).join("");
-
-  els.hubPills.querySelectorAll(".fpill").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      state.hubFilter = btn.dataset.hub;
-      renderMacroCharts();
-      renderTierAndHubFilters();
-      renderLeaderboard();
-    });
-  });
-
-  // Top SEC-Matched VC Filter Pills
-  const topVcs = (state.vcDatabase?.topVcs || []).filter((v) => v.matchedStartups > 0).slice(0, 10);
-  if (topVcs.length && els.vcPills) {
-    els.vcPills.innerHTML =
-      `<button class="fpill ${state.vcFilter === "ALL" ? "active" : ""}" data-vc="ALL">All VCs</button>` +
-      `<button class="fpill ${state.vcFilter === "ANY_VC" ? "active" : ""}" data-vc="ANY_VC">VC-Matched <span class="fnum">${state.vcDatabase.matchedStartupsCount}</span></button>` +
-      topVcs
-        .map(
-          (v) =>
-            `<button class="fpill ${state.vcFilter === v.name ? "active" : ""}" data-vc="${esc(v.name)}">${esc(v.name)} <span class="fnum">${v.matchedStartups}</span></button>`
-        )
-        .join("");
-
-    els.vcPills.querySelectorAll(".fpill").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.vcFilter = btn.dataset.vc;
-        renderTierAndHubFilters();
-        renderLeaderboard();
-      });
-    });
+  // Populate clean dropdowns (replaces pill soup)
+  if (els.stateSelect) {
+    els.stateSelect.innerHTML = STATE_FILTERS.map(
+      (h) => `<option value="${esc(h)}" ${state.hubFilter === h ? "selected" : ""}>${h === "All US" ? "State: All US" : h === "No Revenues" ? "Filter: $0 Revenue" : `State: ${h}`}</option>`
+    ).join("");
   }
 
-  // Forensic Red Flag Filter Pills
+  const topVcs = (state.vcDatabase?.topVcs || []).filter((v) => v.matchedStartups > 0).slice(0, 25);
+  if (els.vcSelect) {
+    els.vcSelect.innerHTML =
+      `<option value="ALL" ${state.vcFilter === "ALL" ? "selected" : ""}>VC: All</option>` +
+      `<option value="ANY_VC" ${state.vcFilter === "ANY_VC" ? "selected" : ""}>VC: Any matched (${state.vcDatabase?.matchedStartupsCount || 0})</option>` +
+      topVcs.map((v) => `<option value="${esc(v.name)}" ${state.vcFilter === v.name ? "selected" : ""}>${esc(v.name)} (${v.matchedStartups})</option>`).join("");
+  }
+
   const flagSummary = state.analytics?.flagSummary || {};
-  if (els.flagPills) {
-    els.flagPills.innerHTML =
-      `<button class="fpill ${state.flagFilter === "ALL" ? "active" : ""}" data-flag="ALL">All signals</button>` +
-      FLAG_META.map(
-        (fm) =>
-          `<button class="fpill ${state.flagFilter === fm.code ? "active" : ""}" data-flag="${fm.code}">${fm.label} <span class="fnum">${flagSummary[fm.code] || 0}</span></button>`
-      ).join("");
-
-    els.flagPills.querySelectorAll(".fpill").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.flagFilter = btn.dataset.flag;
-        renderTierAndHubFilters();
-        renderLeaderboard();
-      });
-    });
+  if (els.flagSelect) {
+    els.flagSelect.innerHTML =
+      `<option value="ALL" ${state.flagFilter === "ALL" ? "selected" : ""}>Signal: All</option>` +
+      FLAG_META.map((fm) => `<option value="${fm.code}" ${state.flagFilter === fm.code ? "selected" : ""}>${fm.label} (${flagSummary[fm.code] || 0})</option>`).join("");
   }
+
+  const hasFilter =
+    state.tierFilter !== "ALL" ||
+    state.hubFilter !== "All US" ||
+    state.vcFilter !== "ALL" ||
+    state.flagFilter !== "ALL" ||
+    state.search.trim().length > 0;
+  els.clearFiltersBtn?.classList.toggle("hidden", !hasFilter);
 }
 
 function renderSummary() {
@@ -704,12 +686,19 @@ function renderLeaderboard() {
     return;
   }
 
-  els.leaderboardList.innerHTML = matched
-    .slice(0, 200)
+  const shown = matched.slice(0, state.visibleLimit);
+  els.leaderboardList.innerHTML = shown
     .map(({ c, idx, floor, tier }, displayIdx) => {
       const noRev = /no revenues/i.test(c.revenueRange || "") && c.totalSecDisclosed >= 20_000_000;
       const topVc = c.matchedVcs && c.matchedVcs[0] ? c.matchedVcs[0].firm : null;
-      const topFlag = (c.forensicFlags || []).find((f) => ["INSIDER_CASHOUT", "BROKER_FEES", "STALLED_ROUND", "REBRAND"].includes(f.code)) || (c.forensicFlags || [])[0];
+      const topFlag = (c.forensicFlags || []).find((f) => ["INSIDER_CASHOUT", "BROKER_FEES", "STALLED_ROUND"].includes(f.code));
+      const secondaryBadge = noRev
+        ? `<span class="tag-norev">$0 REV</span>`
+        : topFlag
+        ? `<span class="tag-forensic">${esc(topFlag.label)}</span>`
+        : topVc
+        ? `<span class="tag-vc">${esc(topVc)}</span>`
+        : "";
       return `
         <div class="lb-row" data-idx="${idx}">
           <span class="lb-rank">#${displayIdx + 1}</span>
@@ -717,9 +706,7 @@ function renderLeaderboard() {
             <div class="lb-name-wrap">
               <span class="tier ${tier.cls}" title="${tier.label}">${tier.code}</span>
               <span class="lb-name">${esc(c.label)}</span>
-              ${topVc ? `<span class="tag-vc">${esc(topVc)}</span>` : ""}
-              ${topFlag ? `<span class="tag-forensic">${esc(topFlag.label)}</span>` : ""}
-              ${noRev ? `<span class="tag-norev">$0 REV</span>` : ""}
+              ${secondaryBadge}
             </div>
             <div class="lb-sub">${esc(c.location || c.state || "US")} · ${esc(c.industry || "Technology")}${c.investors ? ` · ${c.investors} investors` : ""}${c.fillPct && c.fillPct < 100 ? ` · ${c.fillPct}% filled` : ""}</div>
           </div>
@@ -729,6 +716,13 @@ function renderLeaderboard() {
         </div>`;
     })
     .join("");
+
+  if (els.lbFooter) {
+    const hasMore = matched.length > shown.length;
+    els.lbFooter.classList.toggle("hidden", matched.length === 0);
+    els.lbCountText.textContent = `Showing ${shown.length} of ${matched.length} startups`;
+    els.loadMoreBtn.classList.toggle("hidden", !hasMore);
+  }
 
   els.leaderboardList.querySelectorAll(".lb-row").forEach((row) => {
     row.addEventListener("click", () => openInspector(state.companies[Number(row.dataset.idx)]));
@@ -957,6 +951,47 @@ els.modeTabs.querySelectorAll(".tab").forEach((tab) => {
 
 els.sortSelect.addEventListener("change", (e) => {
   state.sort = e.target.value;
+  state.visibleLimit = 60;
+  renderLeaderboard();
+});
+
+els.stateSelect?.addEventListener("change", (e) => {
+  state.hubFilter = e.target.value;
+  state.visibleLimit = 60;
+  renderMacroCharts();
+  renderTierAndHubFilters();
+  renderLeaderboard();
+});
+
+els.vcSelect?.addEventListener("change", (e) => {
+  state.vcFilter = e.target.value;
+  state.visibleLimit = 60;
+  renderTierAndHubFilters();
+  renderLeaderboard();
+});
+
+els.flagSelect?.addEventListener("change", (e) => {
+  state.flagFilter = e.target.value;
+  state.visibleLimit = 60;
+  renderTierAndHubFilters();
+  renderLeaderboard();
+});
+
+els.clearFiltersBtn?.addEventListener("click", () => {
+  state.tierFilter = "ALL";
+  state.hubFilter = "All US";
+  state.vcFilter = "ALL";
+  state.flagFilter = "ALL";
+  state.search = "";
+  state.visibleLimit = 60;
+  els.searchInput.value = "";
+  renderMacroCharts();
+  renderTierAndHubFilters();
+  renderLeaderboard();
+});
+
+els.loadMoreBtn?.addEventListener("click", () => {
+  state.visibleLimit += 60;
   renderLeaderboard();
 });
 

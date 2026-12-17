@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CapTable.fyi</title>
+  <title>CapTable.fyi — Liquidation preferences, done right.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -16,6 +16,7 @@
       <div class="brand">
         <span class="dot"></span>
         <span>CapTable.fyi</span>
+        <span class="nav-pill mono">SEC FORM D · 2024–2026</span>
       </div>
       <div class="nav-right">
         <button id="openCharterBtn" class="btn-ghost">Scan charter</button>
@@ -24,27 +25,21 @@
   </header>
 
   <main class="wrap">
+    <!-- Hero + Unified Command Bar -->
     <section class="hero">
       <h1>What investors take before you get $1.</h1>
-      <p class="sub">8,254 US startups across 2024–2026 SEC Form D filings. Ranked SSS to F with founders, revenue, and fill rates.</p>
+      <p class="sub">8,254 US startups audited from SEC Form D filings. Ranked SSS to F with founders, revenue, and VC board matching.</p>
 
       <div class="command-row">
         <div class="search-wrap">
           <input
             id="searchInput"
             type="search"
-            placeholder="Filter 1,000 US startups by name, founder, city, or search SEC EDGAR…"
+            placeholder="Search startup, founder, VC firm, city, or any US company on SEC EDGAR…"
             autocomplete="off"
           />
           <kbd class="kbd">⌘K</kbd>
         </div>
-
-        <select id="sortSelect" class="sort-select" aria-label="Sort startups">
-          <option value="sss-f">Sort: SSS → F</option>
-          <option value="f-sss">Sort: F → SSS</option>
-          <option value="rounds">Sort: Most rounds</option>
-          <option value="newest">Sort: Newest</option>
-        </select>
 
         <div class="tabs" id="modeTabs">
           <div id="modeIndicator" class="tab-indicator" aria-hidden="true"></div>
@@ -56,43 +51,42 @@
       <div id="edgarFallback" class="edgar-fallback hidden"></div>
     </section>
 
-    <section class="stats">
-      <div class="stat">
+    <!-- 4-Up KPI Strip -->
+    <section class="kpi-strip">
+      <div class="kpi-cell">
         <span id="kpiCount" class="stat-num">8,254</span>
-        <span class="stat-label">US startups scanned (2024–2026)</span>
+        <span class="stat-label">US startups scanned</span>
       </div>
-      <div class="stat">
+      <div class="kpi-cell">
         <span id="kpiTotalStack" class="stat-num red">—</span>
-        <span class="stat-label" id="kpiStackLabel">Total US startup capital (1x)</span>
+        <span class="stat-label" id="kpiStackLabel">Total startup capital (1x)</span>
       </div>
-      <div class="stat">
+      <div class="kpi-cell">
         <span id="kpiMedian" class="stat-num">—</span>
         <span class="stat-label">Median preference floor</span>
       </div>
-      <div class="stat">
+      <div class="kpi-cell">
         <span id="kpiNoRev" class="stat-num red">—</span>
         <span class="stat-label">$50M+ with "No Revenues"</span>
       </div>
     </section>
 
-    <!-- Publication-Grade Interactive Data Visualizations -->
+    <!-- Visual Analytics Deck -->
     <section class="viz-deck">
-      <!-- 1. Log-Scale Interactive Beeswarm / Dot-Strip of all 728 Startups -->
-      <div class="viz-card viz-full">
+      <div class="viz-card">
         <div class="viz-head">
           <div>
             <span class="viz-title">Every US startup by preference floor (log scale)</span>
             <span class="viz-sub">Hover any dot to inspect · click to open payout waterfall · crimson outline = forensic signal</span>
           </div>
-          <span id="swarmReadout" class="mono viz-readout">728 startups plotted</span>
+          <span id="swarmReadout" class="mono viz-readout">728 startups</span>
         </div>
         <div class="viz-canvas-wrap">
-          <svg id="swarmSvg" viewBox="0 0 912 220"></svg>
+          <svg id="swarmSvg" viewBox="0 0 980 220"></svg>
           <div id="vizTooltip" class="viz-tooltip hidden"></div>
         </div>
       </div>
 
-      <!-- 2. Quarterly Area Chart (hover scrub) + Top States Breakdown -->
       <div class="viz-split">
         <div class="viz-card">
           <div class="viz-head">
@@ -104,14 +98,13 @@
 
         <div class="viz-card">
           <div class="viz-head">
-            <span class="viz-title">Capital concentration by state</span>
+            <span class="viz-title">Capital share by state</span>
             <span class="mono viz-readout">Click to filter</span>
           </div>
           <div id="stateBars" class="state-bars"></div>
         </div>
       </div>
 
-      <!-- 3. Implied Data Insights: 3 Interactive SVG Donut Charts + Fill-Rate Histogram -->
       <div class="donut-grid">
         <div class="viz-card">
           <div class="viz-head">
@@ -147,13 +140,12 @@
         </div>
       </div>
 
-      <!-- 4. Fill-Rate Distribution Histogram + Forensic Stage Lift -->
       <div class="viz-split">
         <div class="viz-card">
           <div class="viz-head">
             <div>
               <span class="viz-title">Round fill-rate distribution</span>
-              <span class="viz-sub">Implied fundraising difficulty: % of target offering actually sold</span>
+              <span class="viz-sub">% of target SEC offering actually sold</span>
             </div>
             <span id="fillReadout" class="mono viz-readout">SEC Item 13</span>
           </div>
@@ -163,7 +155,7 @@
         <div class="viz-card">
           <div class="viz-head">
             <div>
-              <span class="viz-title">Implied risk by stage</span>
+              <span class="viz-title">Forensic lift by stage</span>
               <span class="viz-sub">Gray = Early (≤$100M) · Crimson = Late (&gt;$250M)</span>
             </div>
             <span class="mono viz-readout">P(flag | stage)</span>
@@ -173,26 +165,39 @@
       </div>
     </section>
 
-    <!-- Tier Distribution Bar + Clickable Tier & Hub Filters -->
-    <section class="filters-strip">
-      <div id="tierBar" class="tier-bar" aria-label="Tier distribution"></div>
-      <div class="filter-row">
-        <div id="tierPills" class="pill-group"></div>
-        <div id="hubPills" class="pill-group"></div>
+    <!-- Unified Clean Leaderboard Card -->
+    <section class="lb-card">
+      <div class="lb-toolbar">
+        <div id="tierBar" class="tier-bar" aria-label="Tier distribution"></div>
+        <div class="lb-controls-row">
+          <div id="tierPills" class="pill-group"></div>
+          <div class="dropdown-group">
+            <select id="stateSelect" class="ctrl-select" aria-label="Filter by state"></select>
+            <select id="vcSelect" class="ctrl-select" aria-label="Filter by VC firm"></select>
+            <select id="flagSelect" class="ctrl-select" aria-label="Filter by forensic signal"></select>
+            <select id="sortSelect" class="ctrl-select" aria-label="Sort startups">
+              <option value="sss-f">Sort: SSS → F</option>
+              <option value="f-sss">Sort: F → SSS</option>
+              <option value="rounds">Sort: Most rounds</option>
+              <option value="newest">Sort: Newest</option>
+            </select>
+            <button id="clearFiltersBtn" class="btn-link hidden">Reset</button>
+          </div>
+        </div>
       </div>
-      <div id="vcPills" class="pill-group"></div>
-      <div id="flagPills" class="pill-group"></div>
-    </section>
 
-    <section class="lb-section">
       <div class="lb-header mono">
         <span>#</span>
         <span>Startup</span>
-        <span>SEC Form D (All Years)</span>
+        <span>SEC Form D</span>
         <span id="colFloorLabel">Worth $0 below (1x)</span>
         <span></span>
       </div>
       <div id="leaderboardList" class="lb-list"></div>
+      <div id="lbFooter" class="lb-footer hidden">
+        <span id="lbCountText" class="mono muted-sm"></span>
+        <button id="loadMoreBtn" class="btn-ghost">Show more</button>
+      </div>
     </section>
   </main>
 
