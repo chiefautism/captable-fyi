@@ -1,7 +1,13 @@
+const TIER_ORDER = ["SSS", "S", "A", "B", "C", "D", "F"];
+const HUBS = ["All CA", "San Francisco", "Palo Alto", "Menlo Park", "Los Angeles", "San Diego", "Mountain View"];
+
 const state = {
   companies: [],
   presets: [],
   mode: "1x", // "1x" | "2x"
+  sort: "sss-f",
+  tierFilter: "ALL",
+  hubFilter: "All CA",
   search: "",
   activeCompany: null,
   equityPct: 0.2,
@@ -14,9 +20,15 @@ const state = {
 const els = {
   topProgress: document.getElementById("topProgress"),
   searchInput: document.getElementById("searchInput"),
+  sortSelect: document.getElementById("sortSelect"),
   modeTabs: document.getElementById("modeTabs"),
   modeIndicator: document.getElementById("modeIndicator"),
+  tierBar: document.getElementById("tierBar"),
+  tierPills: document.getElementById("tierPills"),
+  hubPills: document.getElementById("hubPills"),
   edgarFallback: document.getElementById("edgarFallback"),
+  inspRoundsWrap: document.getElementById("inspRoundsWrap"),
+  inspRoundsList: document.getElementById("inspRoundsList"),
   kpiCount: document.getElementById("kpiCount"),
   kpiTotalStack: document.getElementById("kpiTotalStack"),
   kpiStackLabel: document.getElementById("kpiStackLabel"),
@@ -103,7 +115,57 @@ async function init() {
   state.companies = lb.companies || [];
   state.presets = pr.presets || [];
   renderSummary();
+  renderTierAndHubFilters();
   renderLeaderboard();
+}
+
+function renderTierAndHubFilters() {
+  const mult = state.mode === "2x" ? 2 : 1;
+  const counts = Object.fromEntries(TIER_ORDER.map((t) => [t, 0]));
+  for (const c of state.companies) {
+    counts[getTier(c.totalSecDisclosed * mult).code]++;
+  }
+  const total = Math.max(1, state.companies.length);
+
+  els.tierBar.innerHTML = TIER_ORDER.map((t) => {
+    const pct = ((counts[t] / total) * 100).toFixed(2);
+    return `<div class="tb-seg tb-${t.toLowerCase()}" data-tier="${t}" style="width:${pct}%" title="${t}: ${counts[t]} startups"></div>`;
+  }).join("");
+
+  els.tierBar.querySelectorAll(".tb-seg").forEach((seg) => {
+    seg.addEventListener("click", () => {
+      state.tierFilter = state.tierFilter === seg.dataset.tier ? "ALL" : seg.dataset.tier;
+      renderTierAndHubFilters();
+      renderLeaderboard();
+    });
+  });
+
+  els.tierPills.innerHTML =
+    `<button class="fpill ${state.tierFilter === "ALL" ? "active" : ""}" data-tier="ALL">All <span class="fnum">${state.companies.length}</span></button>` +
+    TIER_ORDER.map(
+      (t) =>
+        `<button class="fpill ${state.tierFilter === t ? "active" : ""}" data-tier="${t}">${t} <span class="fnum">${counts[t]}</span></button>`
+    ).join("");
+
+  els.tierPills.querySelectorAll(".fpill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.tierFilter = btn.dataset.tier;
+      renderTierAndHubFilters();
+      renderLeaderboard();
+    });
+  });
+
+  els.hubPills.innerHTML = HUBS.map(
+    (h) => `<button class="fpill ${state.hubFilter === h ? "active" : ""}" data-hub="${esc(h)}">${esc(h)}</button>`
+  ).join("");
+
+  els.hubPills.querySelectorAll(".fpill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.hubFilter = btn.dataset.hub;
+      renderTierAndHubFilters();
+      renderLeaderboard();
+    });
+  });
 }
 
 function renderSummary() {
@@ -123,11 +185,27 @@ function renderLeaderboard() {
   const mult = state.mode === "2x" ? 2 : 1;
 
   const matched = state.companies
-    .map((c, idx) => ({ c, idx }))
-    .filter(({ c }) => {
-      if (!q) return true;
-      return `${c.label} ${c.entityName} ${c.location} ${c.industry || ""}`.toLowerCase().includes(q);
+    .map((c, idx) => ({ c, idx, floor: c.totalSecDisclosed * mult, tier: getTier(c.totalSecDisclosed * mult) }))
+    .filter(({ c, tier }) => {
+      if (state.tierFilter !== "ALL" && tier.code !== state.tierFilter) return false;
+      if (state.hubFilter !== "All CA" && !(c.location || "").toLowerCase().includes(state.hubFilter.toLowerCase())) {
+        return false;
+      }
+      if (q) {
+        return `${c.label} ${c.entityName} ${c.location} ${c.industry || ""}`.toLowerCase().includes(q);
+      }
+      return true;
     });
+
+  if (state.sort === "sss-f") {
+    matched.sort((a, b) => a.floor - b.floor);
+  } else if (state.sort === "f-sss") {
+    matched.sort((a, b) => b.floor - a.floor);
+  } else if (state.sort === "rounds") {
+    matched.sort((a, b) => (b.c.filingsCount || 1) - (a.c.filingsCount || 1) || b.floor - a.floor);
+  } else if (state.sort === "newest") {
+    matched.sort((a, b) => (b.c.latestYear || "0").localeCompare(a.c.latestYear || "0") || a.floor - b.floor);
+  }
 
   // Show live SEC EDGAR search offer whenever user types a query
   if (q.length >= 2) {
@@ -147,18 +225,17 @@ function renderLeaderboard() {
   }
 
   els.leaderboardList.innerHTML = matched
-    .map(({ c, idx }) => {
-      const floor = c.totalSecDisclosed * mult;
-      const tier = getTier(floor);
+    .slice(0, 200)
+    .map(({ c, idx, floor, tier }, displayIdx) => {
       return `
         <div class="lb-row" data-idx="${idx}">
-          <span class="lb-rank">#${idx + 1}</span>
+          <span class="lb-rank">#${displayIdx + 1}</span>
           <div>
             <div class="lb-name-wrap">
               <span class="tier ${tier.cls}" title="${tier.label}">${tier.code}</span>
               <span class="lb-name">${esc(c.label)}</span>
             </div>
-            <div class="lb-sub">${esc(c.location || "CA")} · ${esc(c.industry || "Technology")} · ${esc(c.latestFilingDate)}</div>
+            <div class="lb-sub">${esc(c.location || "CA")} · ${esc(c.industry || "Technology")} · ${c.filingsCount || 1} round${(c.filingsCount || 1) === 1 ? "" : "s"} (${esc(c.firstYear || c.latestYear || "2026")}${c.firstYear && c.latestYear && c.firstYear !== c.latestYear ? `–${esc(c.latestYear)}` : ""})</div>
           </div>
           <span class="lb-amt">${fmtUsd(c.totalSecDisclosed)}</span>
           <span class="lb-floor">${fmtUsd(floor)}</span>
@@ -213,6 +290,21 @@ function openInspector(company) {
   els.inspSecLink.href = company.latestSecUrl;
   els.multSelect.value = String(state.multiple);
   els.partToggle.checked = state.participating;
+
+  if (Array.isArray(company.rounds) && company.rounds.length > 0) {
+    els.inspRoundsWrap.classList.remove("hidden");
+    els.inspRoundsList.innerHTML = company.rounds
+      .map(
+        (r) => `
+        <div class="round-item">
+          <span class="mono"><strong>${fmtUsd(r.amount)}</strong> · Form ${esc(r.form)} · ${esc(r.date || r.year)}</span>
+          <a href="${esc(r.secUrl)}" target="_blank" rel="noopener noreferrer">SEC.gov ↗</a>
+        </div>`
+      )
+      .join("");
+  } else {
+    els.inspRoundsWrap.classList.add("hidden");
+  }
 
   els.inspectorDrawer.classList.add("open");
   els.inspectorDrawer.setAttribute("aria-hidden", "false");
@@ -324,8 +416,14 @@ els.modeTabs.querySelectorAll(".tab").forEach((tab) => {
     state.mode = tab.dataset.mode;
     moveIndicator();
     renderSummary();
+    renderTierAndHubFilters();
     renderLeaderboard();
   });
+});
+
+els.sortSelect.addEventListener("change", (e) => {
+  state.sort = e.target.value;
+  renderLeaderboard();
 });
 
 els.searchInput.addEventListener("input", (e) => {

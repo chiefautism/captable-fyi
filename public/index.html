@@ -26,18 +26,25 @@
   <main class="wrap">
     <section class="hero">
       <h1>What investors take before you get $1.</h1>
-      <p class="sub">Top 500 California startups across 18 years of SEC Form D filings (2008–2026). Click any company to test your equity.</p>
+      <p class="sub">850 California startups across 18 years of SEC Form D filings (2008–2026), ranked SSS to F.</p>
 
       <div class="command-row">
         <div class="search-wrap">
           <input
             id="searchInput"
             type="search"
-            placeholder="Filter Top 500 CA startups or search any US company on SEC EDGAR…"
+            placeholder="Filter 850 CA startups or search any US company on SEC EDGAR…"
             autocomplete="off"
           />
           <kbd class="kbd">⌘K</kbd>
         </div>
+
+        <select id="sortSelect" class="sort-select" aria-label="Sort startups">
+          <option value="sss-f">Sort: SSS → F</option>
+          <option value="f-sss">Sort: F → SSS</option>
+          <option value="rounds">Sort: Most rounds</option>
+          <option value="newest">Sort: Newest</option>
+        </select>
 
         <div class="tabs" id="modeTabs">
           <div id="modeIndicator" class="tab-indicator" aria-hidden="true"></div>
@@ -61,6 +68,15 @@
       <div class="stat">
         <span id="kpiMedian" class="stat-num">—</span>
         <span class="stat-label">Median round floor</span>
+      </div>
+    </section>
+
+    <!-- Tier Distribution Bar + Clickable Tier & Hub Filters -->
+    <section class="filters-strip">
+      <div id="tierBar" class="tier-bar" aria-label="Tier distribution"></div>
+      <div class="filter-row">
+        <div id="tierPills" class="pill-group"></div>
+        <div id="hubPills" class="pill-group"></div>
       </div>
     </section>
 
@@ -143,6 +159,11 @@
           <span><i class="leg-solid"></i> Actual payout</span>
           <span><i class="leg-red"></i> $0 floor</span>
         </div>
+      </div>
+
+      <div id="inspRoundsWrap" class="rounds-wrap hidden">
+        <div class="rounds-title">SEC Form D Round History</div>
+        <div id="inspRoundsList" class="rounds-list"></div>
       </div>
 
       <div class="drawer-foot">
