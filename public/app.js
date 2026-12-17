@@ -380,9 +380,16 @@ function renderSwarmPlot() {
     })
     .join("");
 
+  // Sample up to 900 dots across all tiers for silky 60fps SVG hover even with 5,000+ startups in browser memory
+  const step = Math.max(1, Math.floor(state.companies.length / 900));
+  const plotted = [];
+  for (let i = 0; i < state.companies.length; i += step) {
+    plotted.push({ c: state.companies[i], idx: i });
+  }
+
   // Deterministic vertical beeswarm distribution per startup
-  const dots = state.companies
-    .map((c, idx) => {
+  const dots = plotted
+    .map(({ c, idx }) => {
       const floor = c.totalSecDisclosed * mult;
       const tier = getTier(floor);
       const cx = xScale(floor);

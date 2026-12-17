@@ -1,6 +1,7 @@
 import http from "node:http";
 import fs from "node:fs/promises";
 import path from "node:path";
+import zlib from "node:zlib";
 import { fileURLToPath } from "node:url";
 import { searchEdgarFormD } from "./edgar.mjs";
 import { PRESET_SCENARIOS, parseCharterText, computeWaterfallAnalysis } from "./charter.mjs";
@@ -34,6 +35,38 @@ async function readBody(req) {
   }
 }
 
+let cachedLbGzip = null;
+let cachedLbRaw = null;
+let cachedLbMtime = 0;
+
+async function serveLeaderboard(req, res) {
+  try {
+    const stat = await fs.stat(LEADERBOARD_PATH);
+    if (!cachedLbRaw || stat.mtimeMs !== cachedLbMtime) {
+      cachedLbRaw = await fs.readFile(LEADERBOARD_PATH);
+      cachedLbGzip = zlib.gzipSync(cachedLbRaw, { level: 6 });
+      cachedLbMtime = stat.mtimeMs;
+    }
+    const acceptsGzip = /\bgzip\b/i.test(req.headers["accept-encoding"] || "");
+    if (acceptsGzip) {
+      res.writeHead(200, {
+        "Content-Type": "application/json; charset=utf-8",
+        "Content-Encoding": "gzip",
+        "Cache-Control": "public, max-age=86400",
+        Vary: "Accept-Encoding"
+      });
+      return res.end(cachedLbGzip);
+    }
+    res.writeHead(200, {
+      "Content-Type": "application/json; charset=utf-8",
+      "Cache-Control": "public, max-age=86400"
+    });
+    return res.end(cachedLbRaw);
+  } catch {
+    return sendJson(res, 200, { updatedAt: null, companies: [] });
+  }
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || "/", `http://${req.headers.host || "localhost"}`);
 
@@ -42,12 +75,7 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (req.method === "GET" && url.pathname === "/api/leaderboard") {
-    try {
-      const raw = await fs.readFile(LEADERBOARD_PATH, "utf8");
-      return sendJson(res, 200, JSON.parse(raw));
-    } catch {
-      return sendJson(res, 200, { updatedAt: null, companies: [] });
-    }
+    return serveLeaderboard(req, res);
   }
 
   if (req.method === "GET" && url.pathname === "/api/edgar") {
