@@ -114,10 +114,10 @@
     }
   },
   "vcDatabase": {
-    "source": "SEC Form D Pooled Investment Funds (10-Year Nickname-Normalized Graph · 2016–2026)",
+    "source": "SEC Form D 10-Year Partner Graph (52,874 funds) + Live SPV Entity Resolution",
     "totalVcFirmsIndexed": 52874,
     "matchedPartnersCount": 886,
-    "matchedStartupsCount": 630,
+    "matchedStartupsCount": 645,
     "topVcs": [
       {
         "name": "Spark Capital",
@@ -29838,7 +29838,16 @@
       ],
       "directorCount": 14,
       "officerCount": 7,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "EarthOptics,",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "EarthOptics Texas Investment",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -43283,7 +43292,12 @@
       ],
       "directorCount": 12,
       "officerCount": 3,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "R&R Cornami Holdings",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -46450,7 +46464,12 @@
       ],
       "directorCount": 3,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Morgan Creek Private Opportunities, LL",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INSIDER_CASHOUT",
@@ -49234,7 +49253,20 @@
       ],
       "directorCount": 4,
       "officerCount": 5,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "GSBackers Overland AI Fund II",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "Overland AI",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "GSBackers Overland AI Fund I",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -50106,7 +50138,12 @@
       ],
       "directorCount": 4,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Brown Angel Group Beacon Biosignals",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -51042,7 +51079,20 @@
       ],
       "directorCount": 10,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Series Lumicell, a separate",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "Series Lumicell 3, a Separate",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "Series Lumicell 4, a Separate",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -53764,7 +53814,20 @@
       ],
       "directorCount": 9,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "HII Lightmatter-03,",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "Hiive Lightmatter I",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "AGC Lightmatter I,",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -56673,7 +56736,16 @@
       ],
       "directorCount": 8,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "F7 Global LP - Meesho",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "Meesho Black Cod,",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -57075,7 +57147,16 @@
       ],
       "directorCount": 2,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "CollPlant Holdings Ltd.  (CLGN)",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "TELEMUS LIFE SCIENCE REAL ESTATE FUND",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [],
       "notes": [],
       "hasBridgeDebt": false,
@@ -58652,7 +58733,20 @@
       ],
       "directorCount": 16,
       "officerCount": 5,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "HII Shield AI-04,",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "HII Shield AI",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "HII Shield AI-05,",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INSIDER_CASHOUT",
@@ -59871,7 +59965,12 @@
       ],
       "directorCount": 3,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Core Automation Opportunity Fund,",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [],
       "notes": [
         "Includes $135,252,607 of securities issued upon conversion and cancellation of outstanding SAFEs."
@@ -59991,7 +60090,20 @@
       ],
       "directorCount": 1,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "TWE Neuralink",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "MegaCap Funds, LP - Neuralink I",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "AC VENTURES LLC",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [],
       "notes": [],
       "hasBridgeDebt": false,
@@ -61152,7 +61264,12 @@
       ],
       "directorCount": 4,
       "officerCount": 3,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Castelion Sep 2025",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -61336,7 +61453,20 @@
       ],
       "directorCount": 1,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "EXIGENT X.AI HOLDINGS",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "X.ai 2024 2",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "X.ai 2024 1",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "STALLED_ROUND",
@@ -61757,7 +61887,20 @@
       ],
       "directorCount": 4,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Hiive Coreweave",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "Scenic Co-Invest Coreweave",
+          "partner": "SEC Form D SPV / Fund"
+        },
+        {
+          "firm": "Scalar Ventures CoreWeave",
+          "partner": "SEC Form D SPV / Fund"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
