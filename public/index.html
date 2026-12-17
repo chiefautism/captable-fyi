@@ -26,14 +26,14 @@
   <main class="wrap">
     <section class="hero">
       <h1>What investors take before you get $1.</h1>
-      <p class="sub">850 California startups across 18 years of SEC Form D filings (2008–2026), ranked SSS to F.</p>
+      <p class="sub">8,254 US startups across 2024–2026 SEC Form D filings. Ranked SSS to F with founders, revenue, and fill rates.</p>
 
       <div class="command-row">
         <div class="search-wrap">
           <input
             id="searchInput"
             type="search"
-            placeholder="Filter 850 CA startups or search any US company on SEC EDGAR…"
+            placeholder="Filter 1,000 US startups by name, founder, city, or search SEC EDGAR…"
             autocomplete="off"
           />
           <kbd class="kbd">⌘K</kbd>
@@ -58,16 +58,38 @@
 
     <section class="stats">
       <div class="stat">
-        <span id="kpiCount" class="stat-num">500</span>
-        <span class="stat-label">CA startups (2008–2026 SEC)</span>
+        <span id="kpiCount" class="stat-num">8,254</span>
+        <span class="stat-label">US startups scanned (2024–2026)</span>
       </div>
       <div class="stat">
         <span id="kpiTotalStack" class="stat-num red">—</span>
-        <span class="stat-label" id="kpiStackLabel">Combined 1x preference floor</span>
+        <span class="stat-label" id="kpiStackLabel">Total US startup capital (1x)</span>
       </div>
       <div class="stat">
         <span id="kpiMedian" class="stat-num">—</span>
-        <span class="stat-label">Median round floor</span>
+        <span class="stat-label">Median preference floor</span>
+      </div>
+      <div class="stat">
+        <span id="kpiNoRev" class="stat-num red">—</span>
+        <span class="stat-label">$50M+ with "No Revenues"</span>
+      </div>
+    </section>
+
+    <!-- Macro SEC Visualizations -->
+    <section class="macro-grid">
+      <div class="macro-card">
+        <div class="macro-head">
+          <span class="macro-title">US startup capital by quarter</span>
+          <span class="mono muted-sm">2024 Q1 – 2026 Q3</span>
+        </div>
+        <svg id="quarterSvg" viewBox="0 0 440 135" preserveAspectRatio="none"></svg>
+      </div>
+      <div class="macro-card">
+        <div class="macro-head">
+          <span class="macro-title">Top states by SEC Form D volume</span>
+          <span class="mono muted-sm">Click to filter</span>
+        </div>
+        <div id="stateBars" class="state-bars"></div>
       </div>
     </section>
 
@@ -159,6 +181,13 @@
           <span><i class="leg-solid"></i> Actual payout</span>
           <span><i class="leg-red"></i> $0 floor</span>
         </div>
+      </div>
+
+      <div id="inspFacts" class="facts-grid"></div>
+
+      <div id="inspPeopleWrap" class="rounds-wrap hidden">
+        <div class="rounds-title">Officers &amp; Directors (SEC Form D)</div>
+        <div id="inspPeopleList" class="people-chips"></div>
       </div>
 
       <div id="inspRoundsWrap" class="rounds-wrap hidden">

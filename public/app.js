@@ -1,13 +1,14 @@
 const TIER_ORDER = ["SSS", "S", "A", "B", "C", "D", "F"];
-const HUBS = ["All CA", "San Francisco", "Palo Alto", "Menlo Park", "Los Angeles", "San Diego", "Mountain View"];
+const STATE_FILTERS = ["All US", "CA", "NY", "TX", "MA", "WA", "No Revenues"];
 
 const state = {
   companies: [],
+  analytics: null,
   presets: [],
   mode: "1x", // "1x" | "2x"
   sort: "sss-f",
   tierFilter: "ALL",
-  hubFilter: "All CA",
+  hubFilter: "All US",
   search: "",
   activeCompany: null,
   equityPct: 0.2,
@@ -27,6 +28,12 @@ const els = {
   tierPills: document.getElementById("tierPills"),
   hubPills: document.getElementById("hubPills"),
   edgarFallback: document.getElementById("edgarFallback"),
+  kpiNoRev: document.getElementById("kpiNoRev"),
+  quarterSvg: document.getElementById("quarterSvg"),
+  stateBars: document.getElementById("stateBars"),
+  inspFacts: document.getElementById("inspFacts"),
+  inspPeopleWrap: document.getElementById("inspPeopleWrap"),
+  inspPeopleList: document.getElementById("inspPeopleList"),
   inspRoundsWrap: document.getElementById("inspRoundsWrap"),
   inspRoundsList: document.getElementById("inspRoundsList"),
   kpiCount: document.getElementById("kpiCount"),
@@ -113,10 +120,66 @@ async function init() {
   const lb = await lbRes.json();
   const pr = await presetRes.json();
   state.companies = lb.companies || [];
+  state.analytics = lb.analytics || null;
   state.presets = pr.presets || [];
   renderSummary();
+  renderMacroCharts();
   renderTierAndHubFilters();
   renderLeaderboard();
+}
+
+function renderMacroCharts() {
+  if (!state.analytics) return;
+
+  // 1. Quarterly Capital Bar Chart
+  const qs = state.analytics.quarters || [];
+  const W = 440, H = 135, padB = 22, padT = 16;
+  const maxUsd = Math.max(1, ...qs.map((q) => q.totalUsd));
+  const bw = qs.length ? (W - 16) / qs.length : 20;
+
+  els.quarterSvg.innerHTML = qs
+    .map((q, i) => {
+      const h = Math.max(4, ((q.totalUsd / maxUsd) * (H - padB - padT)));
+      const x = 8 + i * bw + 3;
+      const y = H - padB - h;
+      const isLatest = i === qs.length - 1;
+      const lbl = q.quarter.replace("20", "'");
+      return `
+        <g>
+          <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${Math.max(8, bw - 6).toFixed(1)}" height="${h.toFixed(1)}" rx="3" fill="${isLatest ? "#e11d48" : "#0a0a0a"}" opacity="${isLatest ? 1 : 0.82}">
+            <title>${q.quarter}: ${fmtUsd(q.totalUsd)} (${q.deals} deals)</title>
+          </rect>
+          <text x="${(x + (bw - 6) / 2).toFixed(1)}" y="${H - 6}" text-anchor="middle" fill="#737373" font-size="9" font-family="Geist Mono, monospace">${lbl}</text>
+          ${i % 2 === 0 || isLatest ? `<text x="${(x + (bw - 6) / 2).toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle" fill="#525252" font-size="8.5" font-family="Geist Mono, monospace">${fmtUsd(q.totalUsd)}</text>` : ""}
+        </g>`;
+    })
+    .join("");
+
+  // 2. Top States Horizontal Bars
+  const states = (state.analytics.topStates || []).slice(0, 6);
+  const maxSt = Math.max(1, ...states.map((s) => s.totalUsd));
+  els.stateBars.innerHTML = states
+    .map((s) => {
+      const pct = ((s.totalUsd / maxSt) * 100).toFixed(1);
+      const active = state.hubFilter === s.state;
+      return `
+        <div class="sbar-row ${active ? "active" : ""}" data-st="${esc(s.state)}">
+          <span class="mono" style="font-weight:600">${esc(s.state)}</span>
+          <div class="sbar-track"><div class="sbar-fill" style="width:${pct}%"></div></div>
+          <span class="sbar-val">${fmtUsd(s.totalUsd)}</span>
+        </div>`;
+    })
+    .join("");
+
+  els.stateBars.querySelectorAll(".sbar-row").forEach((row) => {
+    row.addEventListener("click", () => {
+      const st = row.dataset.st;
+      state.hubFilter = state.hubFilter === st ? "All US" : st;
+      renderMacroCharts();
+      renderTierAndHubFilters();
+      renderLeaderboard();
+    });
+  });
 }
 
 function renderTierAndHubFilters() {
@@ -155,13 +218,14 @@ function renderTierAndHubFilters() {
     });
   });
 
-  els.hubPills.innerHTML = HUBS.map(
+  els.hubPills.innerHTML = STATE_FILTERS.map(
     (h) => `<button class="fpill ${state.hubFilter === h ? "active" : ""}" data-hub="${esc(h)}">${esc(h)}</button>`
   ).join("");
 
   els.hubPills.querySelectorAll(".fpill").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.hubFilter = btn.dataset.hub;
+      renderMacroCharts();
       renderTierAndHubFilters();
       renderLeaderboard();
     });
@@ -170,13 +234,14 @@ function renderTierAndHubFilters() {
 
 function renderSummary() {
   const mult = state.mode === "2x" ? 2 : 1;
-  const total = state.companies.reduce((s, c) => s + c.totalSecDisclosed * mult, 0);
+  const total = state.analytics ? state.analytics.totalUsCapital * mult : state.companies.reduce((s, c) => s + c.totalSecDisclosed * mult, 0);
   const mid = state.companies[Math.floor(state.companies.length / 2)]?.totalSecDisclosed || 0;
 
-  els.kpiCount.textContent = state.companies.length.toLocaleString();
+  els.kpiCount.textContent = (state.analytics?.totalUsStartups || state.companies.length).toLocaleString();
   els.kpiTotalStack.textContent = fmtUsd(total);
-  els.kpiStackLabel.textContent = `Combined ${state.mode} preference floor`;
+  els.kpiStackLabel.textContent = `Total US startup capital (${state.mode})`;
   els.kpiMedian.textContent = fmtUsd(mid * mult);
+  els.kpiNoRev.textContent = String(state.analytics?.noRevenueMegaCount ?? 0);
   els.colFloorLabel.textContent = `Worth $0 below (${state.mode})`;
 }
 
@@ -188,11 +253,14 @@ function renderLeaderboard() {
     .map((c, idx) => ({ c, idx, floor: c.totalSecDisclosed * mult, tier: getTier(c.totalSecDisclosed * mult) }))
     .filter(({ c, tier }) => {
       if (state.tierFilter !== "ALL" && tier.code !== state.tierFilter) return false;
-      if (state.hubFilter !== "All CA" && !(c.location || "").toLowerCase().includes(state.hubFilter.toLowerCase())) {
-        return false;
+      if (state.hubFilter === "No Revenues") {
+        if (!/no revenues/i.test(c.revenueRange || "")) return false;
+      } else if (state.hubFilter !== "All US") {
+        if ((c.state || "").toUpperCase() !== state.hubFilter) return false;
       }
       if (q) {
-        return `${c.label} ${c.entityName} ${c.location} ${c.industry || ""}`.toLowerCase().includes(q);
+        const peopleStr = (c.people || []).map((p) => p.name).join(" ");
+        return `${c.label} ${c.entityName} ${c.location} ${c.industry || ""} ${peopleStr}`.toLowerCase().includes(q);
       }
       return true;
     });
@@ -227,6 +295,7 @@ function renderLeaderboard() {
   els.leaderboardList.innerHTML = matched
     .slice(0, 200)
     .map(({ c, idx, floor, tier }, displayIdx) => {
+      const noRev = /no revenues/i.test(c.revenueRange || "") && c.totalSecDisclosed >= 20_000_000;
       return `
         <div class="lb-row" data-idx="${idx}">
           <span class="lb-rank">#${displayIdx + 1}</span>
@@ -234,8 +303,9 @@ function renderLeaderboard() {
             <div class="lb-name-wrap">
               <span class="tier ${tier.cls}" title="${tier.label}">${tier.code}</span>
               <span class="lb-name">${esc(c.label)}</span>
+              ${noRev ? `<span class="tag-norev">$0 REV</span>` : ""}
             </div>
-            <div class="lb-sub">${esc(c.location || "CA")} · ${esc(c.industry || "Technology")} · ${c.filingsCount || 1} round${(c.filingsCount || 1) === 1 ? "" : "s"} (${esc(c.firstYear || c.latestYear || "2026")}${c.firstYear && c.latestYear && c.firstYear !== c.latestYear ? `–${esc(c.latestYear)}` : ""})</div>
+            <div class="lb-sub">${esc(c.location || c.state || "US")} · ${esc(c.industry || "Technology")}${c.investors ? ` · ${c.investors} investors` : ""}${c.fillPct && c.fillPct < 100 ? ` · ${c.fillPct}% filled` : ""}</div>
           </div>
           <span class="lb-amt">${fmtUsd(c.totalSecDisclosed)}</span>
           <span class="lb-floor">${fmtUsd(floor)}</span>
@@ -290,6 +360,25 @@ function openInspector(company) {
   els.inspSecLink.href = company.latestSecUrl;
   els.multSelect.value = String(state.multiple);
   els.partToggle.checked = state.participating;
+
+  // Company SEC Facts Grid
+  els.inspFacts.innerHTML = [
+    { k: "SEC Revenue Range", v: company.revenueRange || "Decline to Disclose" },
+    { k: "Investors / Avg Check", v: company.investors ? `${company.investors} · ${company.avgCheck ? fmtUsd(company.avgCheck) : "—"}` : "Undisclosed" },
+    { k: "Round Fill / Founded", v: `${company.fillPct ? `${company.fillPct}% filled` : "Closed"}${company.foundedYear ? ` · Est. ${company.foundedYear}` : ""}` }
+  ]
+    .map((f) => `<div class="fact-cell"><span class="fact-k">${esc(f.k)}</span><span class="fact-v">${esc(f.v)}</span></div>`)
+    .join("");
+
+  // Officers & Directors from RELATEDPERSONS.tsv
+  if (Array.isArray(company.people) && company.people.length > 0) {
+    els.inspPeopleWrap.classList.remove("hidden");
+    els.inspPeopleList.innerHTML = company.people
+      .map((p) => `<div class="pchip"><strong>${esc(p.name)}</strong><span>${esc(p.role)}</span></div>`)
+      .join("");
+  } else {
+    els.inspPeopleWrap.classList.add("hidden");
+  }
 
   if (Array.isArray(company.rounds) && company.rounds.length > 0) {
     els.inspRoundsWrap.classList.remove("hidden");
