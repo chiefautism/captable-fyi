@@ -75,21 +75,40 @@
       </div>
     </section>
 
-    <!-- Macro SEC Visualizations -->
-    <section class="macro-grid">
-      <div class="macro-card">
-        <div class="macro-head">
-          <span class="macro-title">US startup capital by quarter</span>
-          <span class="mono muted-sm">2024 Q1 – 2026 Q3</span>
+    <!-- Publication-Grade Interactive Data Visualizations -->
+    <section class="viz-deck">
+      <!-- 1. Log-Scale Interactive Beeswarm / Dot-Strip of all 728 Startups -->
+      <div class="viz-card viz-full">
+        <div class="viz-head">
+          <div>
+            <span class="viz-title">Every US startup by preference floor (log scale)</span>
+            <span class="viz-sub">Hover any dot to inspect · click to open payout waterfall · crimson outline = forensic signal</span>
+          </div>
+          <span id="swarmReadout" class="mono viz-readout">728 startups plotted</span>
         </div>
-        <svg id="quarterSvg" viewBox="0 0 440 135" preserveAspectRatio="none"></svg>
+        <div class="viz-canvas-wrap">
+          <svg id="swarmSvg" viewBox="0 0 912 220"></svg>
+          <div id="vizTooltip" class="viz-tooltip hidden"></div>
+        </div>
       </div>
-      <div class="macro-card">
-        <div class="macro-head">
-          <span class="macro-title">Top states by SEC Form D volume</span>
-          <span class="mono muted-sm">Click to filter</span>
+
+      <!-- 2. Quarterly Area Chart (hover scrub) + Top States Breakdown -->
+      <div class="viz-split">
+        <div class="viz-card">
+          <div class="viz-head">
+            <span class="viz-title">US startup capital by quarter</span>
+            <span id="quarterReadout" class="mono viz-readout">Hover to scrub</span>
+          </div>
+          <svg id="quarterSvg" viewBox="0 0 500 175"></svg>
         </div>
-        <div id="stateBars" class="state-bars"></div>
+
+        <div class="viz-card">
+          <div class="viz-head">
+            <span class="viz-title">Capital concentration by state</span>
+            <span class="mono viz-readout">Click to filter</span>
+          </div>
+          <div id="stateBars" class="state-bars"></div>
+        </div>
       </div>
     </section>
 

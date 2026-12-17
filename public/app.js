@@ -43,7 +43,11 @@ const els = {
   flagPills: document.getElementById("flagPills"),
   edgarFallback: document.getElementById("edgarFallback"),
   kpiNoRev: document.getElementById("kpiNoRev"),
+  swarmSvg: document.getElementById("swarmSvg"),
+  swarmReadout: document.getElementById("swarmReadout"),
+  vizTooltip: document.getElementById("vizTooltip"),
   quarterSvg: document.getElementById("quarterSvg"),
+  quarterReadout: document.getElementById("quarterReadout"),
   stateBars: document.getElementById("stateBars"),
   inspFacts: document.getElementById("inspFacts"),
   inspFlagsWrap: document.getElementById("inspFlagsWrap"),
@@ -149,43 +153,203 @@ async function init() {
 
 function renderMacroCharts() {
   if (!state.analytics) return;
+  renderSwarmPlot();
+  renderQuarterAreaChart();
+  renderStateBars();
+}
 
-  // 1. Quarterly Capital Bar Chart
-  const qs = state.analytics.quarters || [];
-  const W = 440, H = 135, padB = 22, padT = 16;
-  const maxUsd = Math.max(1, ...qs.map((q) => q.totalUsd));
-  const bw = qs.length ? (W - 16) / qs.length : 20;
+const TIER_COLORS = {
+  SSS: "#16a34a",
+  S: "#22c55e",
+  A: "#737373",
+  B: "#525252",
+  C: "#ca8a04",
+  D: "#fb7185",
+  F: "#e11d48"
+};
 
-  els.quarterSvg.innerHTML = qs
-    .map((q, i) => {
-      const h = Math.max(4, ((q.totalUsd / maxUsd) * (H - padB - padT)));
-      const x = 8 + i * bw + 3;
-      const y = H - padB - h;
-      const isLatest = i === qs.length - 1;
-      const lbl = q.quarter.replace("20", "'");
+function renderSwarmPlot() {
+  const W = 912, H = 220, padL = 22, padR = 22, padT = 26, padB = 30;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+  const mult = state.mode === "2x" ? 2 : 1;
+
+  const minLog = Math.log10(2_500_000);
+  const maxLog = Math.log10(12_000_000_000);
+  const xScale = (usd) => {
+    const lv = Math.log10(Math.max(2_500_000, Math.min(12_000_000_000, usd)));
+    return padL + ((lv - minLog) / (maxLog - minLog)) * plotW;
+  };
+
+  // Tier boundary vertical guides
+  const cuts = [
+    { val: 15e6, label: "$15M · SSS|S" },
+    { val: 40e6, label: "$40M · S|A" },
+    { val: 100e6, label: "$100M · A|B" },
+    { val: 250e6, label: "$250M · B|C" },
+    { val: 500e6, label: "$500M · C|D" },
+    { val: 1e9, label: "$1B · D|F" }
+  ];
+
+  const guides = cuts
+    .map((c) => {
+      const gx = xScale(c.val).toFixed(1);
       return `
-        <g>
-          <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${Math.max(8, bw - 6).toFixed(1)}" height="${h.toFixed(1)}" rx="3" fill="${isLatest ? "#e11d48" : "#0a0a0a"}" opacity="${isLatest ? 1 : 0.82}">
-            <title>${q.quarter}: ${fmtUsd(q.totalUsd)} (${q.deals} deals)</title>
-          </rect>
-          <text x="${(x + (bw - 6) / 2).toFixed(1)}" y="${H - 6}" text-anchor="middle" fill="#737373" font-size="9" font-family="Geist Mono, monospace">${lbl}</text>
-          ${i % 2 === 0 || isLatest ? `<text x="${(x + (bw - 6) / 2).toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle" fill="#525252" font-size="8.5" font-family="Geist Mono, monospace">${fmtUsd(q.totalUsd)}</text>` : ""}
-        </g>`;
+        <line x1="${gx}" y1="${padT - 8}" x2="${gx}" y2="${padT + plotH}" stroke="rgba(10,10,10,0.08)" stroke-dasharray="3 3" />
+        <text x="${gx}" y="${H - 10}" text-anchor="middle" fill="#737373" font-size="9.5" font-family="Geist Mono, monospace">${c.label.split(" · ")[0]}</text>
+        <text x="${gx}" y="13" text-anchor="middle" fill="#a3a3a3" font-size="8.5" font-family="Geist Mono, monospace">${c.label.split(" · ")[1]}</text>`;
     })
     .join("");
 
-  // 2. Top States Horizontal Bars
+  // Deterministic vertical beeswarm distribution per startup
+  const dots = state.companies
+    .map((c, idx) => {
+      const floor = c.totalSecDisclosed * mult;
+      const tier = getTier(floor);
+      const cx = xScale(floor);
+      // Hash CIK for smooth repeatable vertical spread around center band
+      const hash = ((Number(c.cik) * 2654435761) >>> 0) / 4294967295;
+      const bandOffset = (hash - 0.5) * (plotH - 22);
+      const cy = padT + plotH / 2 + bandOffset;
+      const hasForensic = (c.forensicFlags || []).some((f) => ["INSIDER_CASHOUT", "BROKER_FEES", "STALLED_ROUND"].includes(f.code));
+      const r = floor >= 1e9 ? 5.2 : floor >= 250e6 ? 4.2 : 3.3;
+      const dimmed =
+        (state.tierFilter !== "ALL" && tier.code !== state.tierFilter) ||
+        (state.hubFilter !== "All US" && state.hubFilter !== "No Revenues" && c.state !== state.hubFilter) ||
+        (state.hubFilter === "No Revenues" && !/no revenues/i.test(c.revenueRange || ""));
+
+      return `<circle class="swarm-dot" data-idx="${idx}" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${r}" fill="${TIER_COLORS[tier.code]}" fill-opacity="${dimmed ? 0.1 : 0.78}" stroke="${hasForensic && !dimmed ? "#e11d48" : "none"}" stroke-width="${hasForensic ? 1.2 : 0}" />`;
+    })
+    .join("");
+
+  els.swarmSvg.innerHTML = `
+    <line x1="${padL}" y1="${padT + plotH}" x2="${W - padR}" y2="${padT + plotH}" stroke="rgba(10,10,10,0.12)" />
+    ${guides}
+    ${dots}
+  `;
+
+  els.swarmReadout.textContent = `${state.companies.length} startups · ${state.mode} floor`;
+
+  els.swarmSvg.querySelectorAll(".swarm-dot").forEach((dot) => {
+    dot.addEventListener("mouseenter", (e) => {
+      const c = state.companies[Number(dot.dataset.idx)];
+      const floor = c.totalSecDisclosed * mult;
+      const tier = getTier(floor);
+      const rect = els.swarmSvg.getBoundingClientRect();
+      const xPx = ((Number(dot.getAttribute("cx")) / W) * rect.width);
+      const yPx = ((Number(dot.getAttribute("cy")) / H) * rect.height);
+      els.vizTooltip.style.left = `${Math.max(110, Math.min(rect.width - 110, xPx))}px`;
+      els.vizTooltip.style.top = `${Math.max(36, yPx)}px`;
+      els.vizTooltip.innerHTML = `
+        <strong>${esc(c.label)} · ${tier.code}</strong>
+        <span>${fmtUsd(floor)} floor · ${esc(c.location || c.state)}${c.matchedVcs?.[0] ? ` · ${esc(c.matchedVcs[0].firm)}` : ""}</span>
+      `;
+      els.vizTooltip.classList.remove("hidden");
+    });
+    dot.addEventListener("mouseleave", () => els.vizTooltip.classList.add("hidden"));
+    dot.addEventListener("click", () => openInspector(state.companies[Number(dot.dataset.idx)]));
+  });
+}
+
+function renderQuarterAreaChart() {
+  const qs = state.analytics.quarters || [];
+  if (!qs.length) return;
+  const W = 500, H = 175, padL = 44, padR = 14, padT = 18, padB = 26;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+  const maxUsd = Math.max(1, ...qs.map((q) => q.totalUsd)) * 1.12;
+
+  const pts = qs.map((q, i) => ({
+    q,
+    x: padL + (qs.length === 1 ? plotW / 2 : (i / (qs.length - 1)) * plotW),
+    y: padT + plotH - (q.totalUsd / maxUsd) * plotH
+  }));
+
+  // Smooth Catmull-Rom / cubic curve
+  let lineD = `M${pts[0].x.toFixed(1)},${pts[0].y.toFixed(1)}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[i];
+    const p1 = pts[i + 1];
+    const midX = ((p0.x + p1.x) / 2).toFixed(1);
+    lineD += ` C${midX},${p0.y.toFixed(1)} ${midX},${p1.y.toFixed(1)} ${p1.x.toFixed(1)},${p1.y.toFixed(1)}`;
+  }
+  const areaD = `${lineD} L${pts[pts.length - 1].x.toFixed(1)},${padT + plotH} L${pts[0].x.toFixed(1)},${padT + plotH} Z`;
+
+  const yGrid = [0, 0.5, 1]
+    .map((t) => {
+      const yy = padT + plotH - t * plotH;
+      return `
+        <line x1="${padL}" y1="${yy.toFixed(1)}" x2="${W - padR}" y2="${yy.toFixed(1)}" stroke="rgba(10,10,10,0.06)" />
+        <text x="${padL - 7}" y="${(yy + 3).toFixed(1)}" text-anchor="end" fill="#737373" font-size="9.5" font-family="Geist Mono, monospace">${fmtUsd(maxUsd * t)}</text>`;
+    })
+    .join("");
+
+  const xLabels = pts
+    .filter((_, i) => i % 2 === 0 || i === pts.length - 1)
+    .map((p) => `<text x="${p.x.toFixed(1)}" y="${H - 7}" text-anchor="middle" fill="#737373" font-size="9.5" font-family="Geist Mono, monospace">${p.q.quarter.replace("20", "'")}</text>`)
+    .join("");
+
+  const nodes = pts
+    .map((p, i) => `<circle class="q-node" data-i="${i}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${i === pts.length - 1 ? 4 : 2.8}" fill="${i === pts.length - 1 ? "#e11d48" : "#0a0a0a"}" stroke="#fff" stroke-width="1.5" />`)
+    .join("");
+
+  els.quarterSvg.innerHTML = `
+    <defs>
+      <linearGradient id="qGrad" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0a0a0a" stop-opacity="0.14" />
+        <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0.0" />
+      </linearGradient>
+    </defs>
+    ${yGrid}
+    ${xLabels}
+    <path d="${areaD}" fill="url(#qGrad)" />
+    <path d="${lineD}" fill="none" stroke="#0a0a0a" stroke-width="2.2" />
+    <line id="qCrosshair" x1="0" y1="${padT}" x2="0" y2="${padT + plotH}" stroke="#e11d48" stroke-width="1" stroke-dasharray="3 3" opacity="0" />
+    ${nodes}
+  `;
+
+  const latest = pts[pts.length - 1].q;
+  els.quarterReadout.textContent = `${latest.quarter} · ${fmtUsd(latest.totalUsd)} (${latest.deals} deals)`;
+
+  els.quarterSvg.onmousemove = (e) => {
+    const rect = els.quarterSvg.getBoundingClientRect();
+    const mx = ((e.clientX - rect.left) / rect.width) * W;
+    let best = pts[0];
+    let bestDist = Infinity;
+    for (const p of pts) {
+      const d = Math.abs(p.x - mx);
+      if (d < bestDist) { bestDist = d; best = p; }
+    }
+    const ch = document.getElementById("qCrosshair");
+    if (ch) {
+      ch.setAttribute("x1", best.x.toFixed(1));
+      ch.setAttribute("x2", best.x.toFixed(1));
+      ch.setAttribute("opacity", "1");
+    }
+    els.quarterReadout.textContent = `${best.q.quarter} · ${fmtUsd(best.q.totalUsd)} (${best.q.deals} deals)`;
+  };
+  els.quarterSvg.onmouseleave = () => {
+    const ch = document.getElementById("qCrosshair");
+    if (ch) ch.setAttribute("opacity", "0");
+    els.quarterReadout.textContent = `${latest.quarter} · ${fmtUsd(latest.totalUsd)} (${latest.deals} deals)`;
+  };
+}
+
+function renderStateBars() {
   const states = (state.analytics.topStates || []).slice(0, 6);
+  const totalUs = Math.max(1, state.analytics.totalUsCapital || 1);
   const maxSt = Math.max(1, ...states.map((s) => s.totalUsd));
   els.stateBars.innerHTML = states
     .map((s) => {
       const pct = ((s.totalUsd / maxSt) * 100).toFixed(1);
+      const share = ((s.totalUsd / totalUs) * 100).toFixed(0);
       const active = state.hubFilter === s.state;
       return `
-        <div class="sbar-row ${active ? "active" : ""}" data-st="${esc(s.state)}">
+        <div class="sbar-row ${active ? "active" : ""}" data-st="${esc(s.state)}" title="${s.state}: ${fmtUsd(s.totalUsd)} across ${s.deals} rounds">
           <span class="mono" style="font-weight:600">${esc(s.state)}</span>
           <div class="sbar-track"><div class="sbar-fill" style="width:${pct}%"></div></div>
           <span class="sbar-val">${fmtUsd(s.totalUsd)}</span>
+          <span class="sbar-pct">${share}%</span>
         </div>`;
     })
     .join("");
@@ -229,9 +393,10 @@ function renderTierAndHubFilters() {
         `<button class="fpill ${state.tierFilter === t ? "active" : ""}" data-tier="${t}">${t} <span class="fnum">${counts[t]}</span></button>`
     ).join("");
 
-  els.tierPills.querySelectorAll(".fpill").forEach((btn) => {
+    els.tierPills.querySelectorAll(".fpill").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.tierFilter = btn.dataset.tier;
+      renderMacroCharts();
       renderTierAndHubFilters();
       renderLeaderboard();
     });
@@ -609,6 +774,7 @@ els.modeTabs.querySelectorAll(".tab").forEach((tab) => {
     state.mode = tab.dataset.mode;
     moveIndicator();
     renderSummary();
+    renderMacroCharts();
     renderTierAndHubFilters();
     renderLeaderboard();
   });
