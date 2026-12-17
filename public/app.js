@@ -692,7 +692,9 @@ function renderLeaderboard() {
       const noRev = /no revenues/i.test(c.revenueRange || "") && c.totalSecDisclosed >= 20_000_000;
       const topVc = c.matchedVcs && c.matchedVcs[0] ? c.matchedVcs[0].firm : null;
       const topFlag = (c.forensicFlags || []).find((f) => ["INSIDER_CASHOUT", "BROKER_FEES", "STALLED_ROUND"].includes(f.code));
-      const secondaryBadge = noRev
+      const secondaryBadge = c.yc?.batch
+        ? `<span class="tag-yc">YC ${esc(c.yc.batch)}</span>`
+        : noRev
         ? `<span class="tag-norev">$0 REV</span>`
         : topFlag
         ? `<span class="tag-forensic">${esc(topFlag.label)}</span>`
@@ -771,12 +773,22 @@ function openInspector(company) {
   els.multSelect.value = String(state.multiple);
   els.partToggle.checked = state.participating;
 
-  // Company SEC Facts Grid
-  els.inspFacts.innerHTML = [
+  // Company SEC Facts Grid (+ YC headcount & $/employee if enriched)
+  const facts = [
     { k: "SEC Revenue Range", v: company.revenueRange || "Decline to Disclose" },
     { k: "Investors / Avg Check", v: company.investors ? `${company.investors} · ${company.avgCheck ? fmtUsd(company.avgCheck) : "—"}` : "Undisclosed" },
     { k: "Round Fill / Founded", v: `${company.fillPct ? `${company.fillPct}% filled` : "Closed"}${company.foundedYear ? ` · Est. ${company.foundedYear}` : ""}` }
-  ]
+  ];
+  if (company.yc?.teamSize) {
+    facts.push({ k: "YC Batch / Team", v: `YC ${company.yc.batch || "—"} · ${company.yc.teamSize} ppl` });
+    if (company.yc.capitalPerEmployee) {
+      facts.push({ k: "Raised / Employee", v: fmtUsd(company.yc.capitalPerEmployee) });
+    }
+    if (company.yc.website) {
+      facts.push({ k: "Website", v: company.yc.website.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, "") });
+    }
+  }
+  els.inspFacts.innerHTML = facts
     .map((f) => `<div class="fact-cell"><span class="fact-k">${esc(f.k)}</span><span class="fact-v">${esc(f.v)}</span></div>`)
     .join("");
 

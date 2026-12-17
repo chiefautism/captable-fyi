@@ -114,11 +114,18 @@
     }
   },
   "vcDatabase": {
-    "source": "SEC Form D 10-Year Partner Graph (52,874 funds) + Live SPV Entity Resolution",
+    "source": "SEC Form D 10-Year Partner Graph (52,874 funds) + EDGAR SPVs + YC-OSS Directory",
     "totalVcFirmsIndexed": 52874,
     "matchedPartnersCount": 886,
-    "matchedStartupsCount": 645,
+    "matchedStartupsCount": 650,
     "topVcs": [
+      {
+        "name": "Y Combinator",
+        "state": "CA",
+        "totalRaised": 0,
+        "fundsCount": 1,
+        "matchedStartups": 34
+      },
       {
         "name": "Spark Capital",
         "state": "MA",
@@ -1161,15 +1168,9 @@
         "totalRaised": 58537046,
         "fundsCount": 4,
         "matchedStartups": 2
-      },
-      {
-        "name": "ScOp Venture",
-        "state": "CA",
-        "totalRaised": 56275000,
-        "fundsCount": 1,
-        "matchedStartups": 2
       }
-    ]
+    ],
+    "ycEnrichedCount": 34
   },
   "companies": [
     {
@@ -1386,6 +1387,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2020"
+        },
+        {
           "firm": "Arthur",
           "partner": "Ryan Kruizenga"
         }
@@ -1417,7 +1422,15 @@
           "amount": 14211328,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1956608/000089843226000028/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2020",
+        "teamSize": 29,
+        "status": "Active",
+        "website": "https://handl.ai/",
+        "oneLiner": "Handl converts documents (invoices, income stabs, custom forms, etc.)…",
+        "capitalPerEmployee": 490046
+      }
     },
     {
       "label": "Develo",
@@ -7497,6 +7510,10 @@
       "officerCount": 3,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2020"
+        },
+        {
           "firm": "MBX Capital NYS SSBCI",
           "partner": "Gurdane Bhutani"
         }
@@ -7528,7 +7545,15 @@
           "amount": 3555000,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2031239/000203123926000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2020",
+        "teamSize": 19,
+        "status": "Active",
+        "website": "https://www.junction.com/",
+        "oneLiner": "API for at-home health data",
+        "capitalPerEmployee": 187105
+      }
     },
     {
       "label": "Data Management & Compliance, Inc. DBA Warchest",
@@ -11605,6 +11630,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2022"
+        },
+        {
           "firm": "Rosecliff Venture Partners",
           "partner": "Michael Murphy"
         },
@@ -11640,7 +11669,15 @@
           "amount": 10000000,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1966127/000196612725000004/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2022",
+        "teamSize": 50,
+        "status": "Active",
+        "website": "https://boostly.com",
+        "oneLiner": "Premier growth platform for restaurants",
+        "capitalPerEmployee": 200000
+      }
     },
     {
       "label": "Proficient",
@@ -12583,6 +12620,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Fall 2026"
+        },
+        {
           "firm": "AEG Multifamily",
           "partner": "JEFFREY COOK"
         },
@@ -12618,7 +12659,15 @@
           "amount": 7863359,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1950174/000195017425000003/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Fall 2026",
+        "teamSize": 2,
+        "status": "Active",
+        "website": "https://streamlinesystems.ltd/",
+        "oneLiner": "Building the replacement for GPS",
+        "capitalPerEmployee": 3931680
+      }
     },
     {
       "label": "Automotus",
@@ -12970,6 +13019,10 @@
       "officerCount": 5,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2020"
+        },
+        {
           "firm": "Bain Capital Venture",
           "partner": "Ajay Agarwal"
         },
@@ -13010,7 +13063,15 @@
           "amount": 39999958,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1764162/000176416226000004/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2020",
+        "teamSize": 6,
+        "status": "Acquired",
+        "website": "https://www.teamgather.co/",
+        "oneLiner": "Project management software for People Operations",
+        "capitalPerEmployee": 6666660
+      }
     },
     {
       "label": "Deep Cogito",
@@ -13136,7 +13197,12 @@
       ],
       "directorCount": 10,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2023"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -13166,7 +13232,15 @@
           "amount": 39999940,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1851943/000185194326000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2023",
+        "teamSize": 5,
+        "status": "Active",
+        "website": "https://alloy.app",
+        "oneLiner": "AI prototyping tool for product managers",
+        "capitalPerEmployee": 7999988
+      }
     },
     {
       "label": "CarePredict",
@@ -14544,6 +14618,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2023"
+        },
+        {
           "firm": "FCA Health Innovations III AI",
           "partner": "Andrew Bouldin"
         }
@@ -14577,7 +14655,15 @@
           "amount": 28784986,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2017708/000201770826000003/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2023",
+        "teamSize": 3,
+        "status": "Inactive",
+        "website": "https://www.branch-ai.com",
+        "oneLiner": "AI Overview Search, as a Service",
+        "capitalPerEmployee": 9594995
+      }
     },
     {
       "label": "Gravitics",
@@ -15365,6 +15451,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Spring 2026"
+        },
+        {
           "firm": "First Round Capital",
           "partner": "Todd Jackson"
         }
@@ -15398,7 +15488,15 @@
           "amount": 26571989,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2136625/000213662526000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Spring 2026",
+        "teamSize": 14,
+        "status": "Active",
+        "website": "https://ploy.ai",
+        "oneLiner": "Ploy turns your website into your company's growth engine. ",
+        "capitalPerEmployee": 1897999
+      }
     },
     {
       "label": "Edera, Inc. / DE",
@@ -15789,6 +15887,10 @@
       "officerCount": 3,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2021"
+        },
+        {
           "firm": "Capra Ventures H1",
           "partner": "Yash Patel"
         },
@@ -15824,7 +15926,15 @@
           "amount": 25000000,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1916502/000191650226000002/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2021",
+        "teamSize": 11,
+        "status": "Active",
+        "website": "https://legionhealth.com",
+        "oneLiner": "Autonomous medical care",
+        "capitalPerEmployee": 2272727
+      }
     },
     {
       "label": "SeeQC",
@@ -24367,6 +24477,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Spring 2026"
+        },
+        {
           "firm": "Cota Opportunities",
           "partner": "Babak Yazdani"
         }
@@ -24405,7 +24519,15 @@
           "amount": 18549990,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1959810/000195981025000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Spring 2026",
+        "teamSize": 7,
+        "status": "Active",
+        "website": "https://heysavant.com/",
+        "oneLiner": "Company brain every AI-native enterprise runs on",
+        "capitalPerEmployee": 2649999
+      }
     },
     {
       "label": "Youme Healthcare",
@@ -28909,6 +29031,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2022"
+        },
+        {
           "firm": "Dalfort Capital Partners",
           "partner": "BRIAN BAILEY"
         },
@@ -28951,7 +29077,15 @@
           "amount": 42060525,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1971027/000197102726000002/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2022",
+        "teamSize": 5,
+        "status": "Active",
+        "website": "https://www.joinrelay.app",
+        "oneLiner": "The #1 App to Quit Porn: Rebuild Focus and Intimacy",
+        "capitalPerEmployee": 8412105
+      }
     },
     {
       "label": "Locus Robotics",
@@ -31086,7 +31220,12 @@
       ],
       "directorCount": 5,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2015"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -31123,7 +31262,15 @@
           "amount": 14999999,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2031706/000203170624000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2015",
+        "teamSize": 100,
+        "status": "Active",
+        "website": "https://www.thinkbright.mx",
+        "oneLiner": "Sunrun for the developing world",
+        "capitalPerEmployee": 662173
+      }
     },
     {
       "label": "VULCAN ELEMENTS",
@@ -32368,6 +32515,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2024"
+        },
+        {
           "firm": "Point 406",
           "partner": "Payal Divakaran"
         }
@@ -32406,7 +32557,15 @@
           "amount": 55373900,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1911790/000191179025000004/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2024",
+        "teamSize": 7,
+        "status": "Active",
+        "website": "https://getdiana.com/",
+        "oneLiner": "Give Your Employee An Employee",
+        "capitalPerEmployee": 7910557
+      }
     },
     {
       "label": "Basking Biosciences",
@@ -32882,6 +33041,10 @@
       "officerCount": 3,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2026"
+        },
+        {
           "firm": "7wire Ventures",
           "partner": "Lee Shapiro"
         }
@@ -32933,7 +33096,15 @@
           "amount": 3000000,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1623326/000162332624000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2026",
+        "teamSize": 1,
+        "status": "Active",
+        "website": "https://www.useclick.ai",
+        "oneLiner": "Managed Agents API",
+        "capitalPerEmployee": 51577024
+      }
     },
     {
       "label": "Flexbase Technologies",
@@ -35115,6 +35286,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2017"
+        },
+        {
           "firm": "CRAFT VENTURES",
           "partner": "David Sacks"
         },
@@ -35155,7 +35330,15 @@
           "amount": 80250829,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1777166/000177716624000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2017",
+        "teamSize": null,
+        "status": "Inactive",
+        "website": "https://getpearlcoffee.com/",
+        "oneLiner": "The future of office coffee.  Keurig convenience meets cafe quality. ",
+        "capitalPerEmployee": null
+      }
     },
     {
       "label": "Francis Medical",
@@ -35891,6 +36074,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2021"
+        },
+        {
           "firm": "Gradient",
           "partner": "Darian Shirazi"
         }
@@ -35922,7 +36109,15 @@
           "amount": 69879157,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2049678/000204967824000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2021",
+        "teamSize": 150,
+        "status": "Active",
+        "website": "https://gigs.com",
+        "oneLiner": "The OS for Embedded Telecom",
+        "capitalPerEmployee": 465861
+      }
     },
     {
       "label": "OrsoBio",
@@ -37955,6 +38150,10 @@
       "officerCount": 3,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2014"
+        },
+        {
           "firm": "Wing One Investments",
           "partner": "Gaurav Garg"
         }
@@ -37986,7 +38185,15 @@
           "amount": 50000000,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1595806/000159580624000003/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2014",
+        "teamSize": 900,
+        "status": "Active",
+        "website": "https://clear.in/",
+        "oneLiner": "Fintech SaaS platform for invoices, taxes, wealth management & credit.",
+        "capitalPerEmployee": 55556
+      }
     },
     {
       "label": "Simbe Robotics",
@@ -39453,6 +39660,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2023"
+        },
+        {
           "firm": "Caffeinated Capital",
           "partner": "Raymond Tonsing"
         }
@@ -39484,7 +39695,15 @@
           "amount": 131499718,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2156358/000215635826000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2023",
+        "teamSize": 11,
+        "status": "Active",
+        "website": "https://twenty.com",
+        "oneLiner": "Open Source CRM",
+        "capitalPerEmployee": 11954520
+      }
     },
     {
       "label": "Notarize",
@@ -39882,6 +40101,10 @@
       "officerCount": 3,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2026"
+        },
+        {
           "firm": "FPV",
           "partner": "Pegah Ebrahimi"
         },
@@ -39927,7 +40150,15 @@
           "amount": 120099940,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1778475/000123191926000259/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2026",
+        "teamSize": 2,
+        "status": "Active",
+        "website": "https://strandai.com",
+        "oneLiner": "Multimodal foundation models to predict uncollected patient biology",
+        "capitalPerEmployee": 60049970
+      }
     },
     {
       "label": "Dexterity",
@@ -42190,6 +42421,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2016"
+        },
+        {
           "firm": "FIRST ORDER",
           "partner": "Troy Demmer"
         },
@@ -42229,7 +42464,15 @@
           "amount": 139900000,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1747029/000174702925000002/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2016",
+        "teamSize": 230,
+        "status": "Active",
+        "website": "https://www.geckorobotics.com",
+        "oneLiner": "AI + Robotics for the Built World",
+        "capitalPerEmployee": 608261
+      }
     },
     {
       "label": "Cohere Health",
@@ -42276,6 +42519,10 @@
       "officerCount": 3,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2020"
+        },
+        {
           "firm": "Polaris",
           "partner": "David Barrett"
         },
@@ -42318,7 +42565,15 @@
           "amount": 39999987,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1851745/000185174524000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2020",
+        "teamSize": 7,
+        "status": "Acquired",
+        "website": "https://cohere.io",
+        "oneLiner": "Support automation that's actually intelligent",
+        "capitalPerEmployee": 18571409
+      }
     },
     {
       "label": "Rad AI",
@@ -43368,6 +43623,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2023"
+        },
+        {
           "firm": "Accel",
           "partner": "John Locke"
         }
@@ -43406,7 +43665,15 @@
           "amount": 40000000,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2081415/000208141525000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2023",
+        "teamSize": 190,
+        "status": "Active",
+        "website": "https://campfire.ai",
+        "oneLiner": "The AI Native ERP for the fastest growing companies.",
+        "capitalPerEmployee": 551517
+      }
     },
     {
       "label": "Liberation Bioindustries",
@@ -48052,7 +48319,12 @@
       ],
       "directorCount": 5,
       "officerCount": 1,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Y Combinator",
+          "partner": "YC Spring 2025"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -48085,7 +48357,15 @@
           "amount": 139034650,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2125374/000094787126000430/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Spring 2025",
+        "teamSize": null,
+        "status": "Active",
+        "website": "https://www.sygaldry.com",
+        "oneLiner": "quantum-powered AI servers",
+        "capitalPerEmployee": null
+      }
     },
     {
       "label": "nEye Systems",
@@ -48300,7 +48580,12 @@
       ],
       "directorCount": 7,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2018"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -48328,7 +48613,15 @@
           "amount": 131999611,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026085315/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2018",
+        "teamSize": 195,
+        "status": "Active",
+        "website": "https://jasper.ai",
+        "oneLiner": "Jasper is a leader in creating content using Artificial Intelligence",
+        "capitalPerEmployee": 676921
+      }
     },
     {
       "label": "Georgiamune",
@@ -51426,6 +51719,10 @@
       "officerCount": 8,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2021"
+        },
+        {
           "firm": "Battery",
           "partner": "Michael Brown"
         },
@@ -51487,7 +51784,15 @@
           "amount": 24480944,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1888809/000188880924000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2021",
+        "teamSize": 200,
+        "status": "Active",
+        "website": "https://onebrief.com",
+        "oneLiner": "Onebrief makes military headquarters run seamlessly",
+        "capitalPerEmployee": 2338692
+      }
     },
     {
       "label": "Lightning AI",
@@ -52266,6 +52571,10 @@
       "officerCount": 3,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2016"
+        },
+        {
           "firm": "Redpoint",
           "partner": "Patrick Chase"
         },
@@ -52320,7 +52629,15 @@
           "amount": 17999953,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2088132/000208813225000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2016",
+        "teamSize": 18,
+        "status": "Inactive",
+        "website": null,
+        "oneLiner": "digital commerce for the world’s largest auto retailers and brands.",
+        "capitalPerEmployee": 17635496
+      }
     },
     {
       "label": "WALDEN ROBOTICS",
@@ -53224,6 +53541,10 @@
       "officerCount": 14,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2018"
+        },
+        {
           "firm": "Platform Cohort",
           "partner": "Jeremy Burton"
         }
@@ -53262,7 +53583,15 @@
           "amount": 152499979,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2020535/000202053524000002/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2018",
+        "teamSize": 240,
+        "status": "Active",
+        "website": "https://observe.ai",
+        "oneLiner": "Contact center AI platform.",
+        "capitalPerEmployee": 1429293
+      }
     },
     {
       "label": "Odyssey Therapeutics",
@@ -56738,6 +57067,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2016"
+        },
+        {
           "firm": "F7 Global LP - Meesho",
           "partner": "SEC Form D SPV / Fund"
         },
@@ -56773,7 +57106,15 @@
           "amount": 274999928,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1686166/000168616624000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2016",
+        "teamSize": 1450,
+        "status": "Public",
+        "website": "http://www.meesho.com",
+        "oneLiner": "Democratizing internet commerce for everyone in India",
+        "capitalPerEmployee": 189655
+      }
     },
     {
       "label": "ICON Technology",
@@ -57565,6 +57906,10 @@
       "officerCount": 4,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2020"
+        },
+        {
           "firm": "Accel",
           "partner": "Arun Mathew"
         }
@@ -57610,7 +57955,15 @@
           "amount": 113099835,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1829334/000182933425000004/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2020",
+        "teamSize": 120,
+        "status": "Active",
+        "website": "https://supabase.com",
+        "oneLiner": "Build in a weekend. Scale to millions.",
+        "capitalPerEmployee": 8044901
+      }
     },
     {
       "label": "Payward",
@@ -57752,6 +58105,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2024"
+        },
+        {
           "firm": "Benchmark Founders'",
           "partner": "Chetan Puttagunta"
         },
@@ -57806,7 +58163,15 @@
           "amount": 79999866,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/2071663/000207166325000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2024",
+        "teamSize": 900,
+        "status": "Active",
+        "website": "https://www.legora.com/",
+        "oneLiner": "The agentic operating system for legal work",
+        "capitalPerEmployee": 922702
+      }
     },
     {
       "label": "Generalist AI",
@@ -58735,6 +59100,10 @@
       "officerCount": 5,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Summer 2016"
+        },
+        {
           "firm": "HII Shield AI-04,",
           "partner": "SEC Form D SPV / Fund"
         },
@@ -58791,7 +59160,15 @@
           "amount": 305000052,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1675769/000167576924000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Summer 2016",
+        "teamSize": 28,
+        "status": "Inactive",
+        "website": "http://shieldbio.com",
+        "oneLiner": "Bringing 3rd generation, nanopore sequencing to healthcare to solve…",
+        "capitalPerEmployee": 32028819
+      }
     },
     {
       "label": "SIERRA INTERNATIONAL NETWORK",
@@ -58924,7 +59301,12 @@
       ],
       "directorCount": 5,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2020"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -58959,7 +59341,15 @@
           "amount": 264999980,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1844768/000184476825000002/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2020",
+        "teamSize": 1500,
+        "status": "Active",
+        "website": "https://www.whatnot.com/careers/discover",
+        "oneLiner": "Whatnot is the largest livestream shopping platform in the U.S.",
+        "capitalPerEmployee": 541333
+      }
     },
     {
       "label": "ALZHEON",
@@ -61094,6 +61484,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2019"
+        },
+        {
           "firm": "SEQUOIA CAPITAL U.S. SCOUT",
           "partner": "Alfred Lin"
         },
@@ -61162,7 +61556,15 @@
           "amount": 69999989,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1806928/000123191925000437/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2019",
+        "teamSize": 125,
+        "status": "Active",
+        "website": "https://www.kalshi.com",
+        "oneLiner": "1st federally regulated exchange where people can trade on events",
+        "capitalPerEmployee": 24679955
+      }
     },
     {
       "label": "DEBIT MY DATA",
@@ -61363,6 +61765,10 @@
       "officerCount": 5,
       "matchedVcs": [
         {
+          "firm": "Y Combinator",
+          "partner": "YC Winter 2021"
+        },
+        {
           "firm": "Contingency Capital",
           "partner": "Phil Harris"
         },
@@ -61424,7 +61830,15 @@
           "amount": 145999814,
           "secUrl": "https://www.sec.gov/Archives/edgar/data/1861415/000186141525000001/xslFormDX01/primary_doc.xml"
         }
-      ]
+      ],
+      "yc": {
+        "batch": "Winter 2021",
+        "teamSize": 305,
+        "status": "Active",
+        "website": "https://www.stokespace.com/",
+        "oneLiner": "Seamless mobility to, through, and from space. It starts with 100%…",
+        "capitalPerEmployee": 3822950
+      }
     },
     {
       "label": "X.AI",
