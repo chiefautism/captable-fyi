@@ -589,7 +589,7 @@ function renderTierAndHubFilters() {
     ).join("");
   }
 
-  const topVcs = (state.vcDatabase?.topVcs || []).filter((v) => v.matchedStartups > 0).slice(0, 25);
+  const topVcs = (state.vcDatabase?.topVcs || []).filter((v) => v.matchedStartups > 0).slice(0, 120);
   if (els.vcSelect) {
     els.vcSelect.innerHTML =
       `<option value="ALL" ${state.vcFilter === "ALL" ? "selected" : ""}>VC: All</option>` +

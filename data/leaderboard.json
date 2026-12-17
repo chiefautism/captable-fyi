@@ -114,80 +114,79 @@
     }
   },
   "vcDatabase": {
-    "totalVcFirmsIndexed": 3168,
-    "totalVcPartnersIndexed": 6543,
-    "matchedStartupsCount": 587,
+    "source": "SEC Form D Pooled Investment Funds (VC + Growth/PE · 2021 Q1 – 2026 Q3)",
+    "totalVcFirmsIndexed": 22923,
+    "matchedPartnersCount": 720,
+    "matchedStartupsCount": 600,
     "topVcs": [
       {
-        "name": "U.S. Venture Partners",
+        "name": "U.S. Venture",
         "state": "CA",
-        "totalRaised": 110000000,
-        "fundsCount": 2,
-        "partnerCount": 4,
-        "matchedStartups": 10
-      },
-      {
-        "name": "ARCH Venture",
-        "state": "IL",
-        "totalRaised": 6000000000,
-        "fundsCount": 2,
-        "partnerCount": 11,
-        "matchedStartups": 8
-      },
-      {
-        "name": "Khosla",
-        "state": "CA",
-        "totalRaised": 1991580000,
-        "fundsCount": 3,
-        "partnerCount": 5,
-        "matchedStartups": 8
-      },
-      {
-        "name": "NEA Secondary",
-        "state": "MD",
-        "totalRaised": 468203512,
-        "fundsCount": 1,
-        "partnerCount": 9,
-        "matchedStartups": 8
+        "totalRaised": 1180000000,
+        "fundsCount": 4,
+        "matchedStartups": 9
       },
       {
         "name": "Benchmark AI Infrastructure",
         "state": "CA",
         "totalRaised": 223940000,
         "fundsCount": 2,
-        "partnerCount": 5,
         "matchedStartups": 8
       },
       {
-        "name": "venBio Global Strategic",
-        "state": "CA",
-        "totalRaised": 504700000,
-        "fundsCount": 1,
-        "partnerCount": 8,
+        "name": "ARCH Venture",
+        "state": "IL",
+        "totalRaised": 13260000000,
+        "fundsCount": 5,
+        "matchedStartups": 7
+      },
+      {
+        "name": "Spark Capital",
+        "state": "MA",
+        "totalRaised": 10358807333,
+        "fundsCount": 12,
         "matchedStartups": 6
       },
       {
-        "name": "Vida",
-        "state": "CA",
-        "totalRaised": 500000000,
-        "fundsCount": 1,
-        "partnerCount": 7,
+        "name": "New Enterprise Associates 18",
+        "state": "MD",
+        "totalRaised": 8700000000,
+        "fundsCount": 3,
         "matchedStartups": 6
       },
       {
-        "name": "Accel",
+        "name": "Redpoint",
         "state": "CA",
-        "totalRaised": 2763321667,
-        "fundsCount": 4,
-        "partnerCount": 10,
+        "totalRaised": 1345000000,
+        "fundsCount": 3,
+        "matchedStartups": 6
+      },
+      {
+        "name": "Playground",
+        "state": "CA",
+        "totalRaised": 1325000000,
+        "fundsCount": 3,
+        "matchedStartups": 6
+      },
+      {
+        "name": "Khosla Ventures",
+        "state": "CA",
+        "totalRaised": 5482349998,
+        "fundsCount": 9,
+        "matchedStartups": 5
+      },
+      {
+        "name": "Polaris",
+        "state": "MA",
+        "totalRaised": 1979443878,
+        "fundsCount": 5,
         "matchedStartups": 5
       },
       {
         "name": "Matter Venture Partners",
         "state": "CA",
-        "totalRaised": 1100000000,
-        "fundsCount": 3,
-        "partnerCount": 1,
+        "totalRaised": 1300000000,
+        "fundsCount": 4,
         "matchedStartups": 5
       },
       {
@@ -195,47 +194,6 @@
         "state": "MA",
         "totalRaised": 1050500000,
         "fundsCount": 2,
-        "partnerCount": 5,
-        "matchedStartups": 5
-      },
-      {
-        "name": "Atlas Venture",
-        "state": "MA",
-        "totalRaised": 850000000,
-        "fundsCount": 2,
-        "partnerCount": 9,
-        "matchedStartups": 5
-      },
-      {
-        "name": "Playground",
-        "state": "CA",
-        "totalRaised": 825000000,
-        "fundsCount": 2,
-        "partnerCount": 5,
-        "matchedStartups": 5
-      },
-      {
-        "name": "Redpoint",
-        "state": "CA",
-        "totalRaised": 695000000,
-        "fundsCount": 2,
-        "partnerCount": 5,
-        "matchedStartups": 5
-      },
-      {
-        "name": "Polaris",
-        "state": "MA",
-        "totalRaised": 500000000,
-        "fundsCount": 1,
-        "partnerCount": 5,
-        "matchedStartups": 5
-      },
-      {
-        "name": "Vensana Capital",
-        "state": "MN",
-        "totalRaised": 425000000,
-        "fundsCount": 1,
-        "partnerCount": 3,
         "matchedStartups": 5
       },
       {
@@ -243,71 +201,97 @@
         "state": "MA",
         "totalRaised": 291565000,
         "fundsCount": 3,
-        "partnerCount": 5,
         "matchedStartups": 5
       },
       {
         "name": "Silverton Partners Entrepreneurs",
         "state": "TX",
-        "totalRaised": 25000000,
-        "fundsCount": 1,
-        "partnerCount": 6,
+        "totalRaised": 45000000,
+        "fundsCount": 2,
         "matchedStartups": 5
-      },
-      {
-        "name": "Spark Capital",
-        "state": "MA",
-        "totalRaised": 6294650000,
-        "fundsCount": 7,
-        "partnerCount": 12,
-        "matchedStartups": 4
       },
       {
         "name": "Kleiner Perkins",
         "state": "CA",
-        "totalRaised": 5220000000,
-        "fundsCount": 7,
-        "partnerCount": 2,
+        "totalRaised": 7807575000,
+        "fundsCount": 11,
         "matchedStartups": 4
       },
       {
-        "name": "G2VP",
-        "state": "CA",
-        "totalRaised": 1572963500,
+        "name": "OrbiMed Private Investments",
+        "state": "NY",
+        "totalRaised": 7300000000,
         "fundsCount": 4,
-        "partnerCount": 5,
         "matchedStartups": 4
       },
       {
-        "name": "Technology Impact",
+        "name": "Battery",
+        "state": "MA",
+        "totalRaised": 6834305100,
+        "fundsCount": 4,
+        "matchedStartups": 4
+      },
+      {
+        "name": "Accel",
         "state": "CA",
-        "totalRaised": 1200000000,
-        "fundsCount": 2,
-        "partnerCount": 4,
+        "totalRaised": 5888261667,
+        "fundsCount": 8,
         "matchedStartups": 4
       },
       {
         "name": "Nexus",
+        "state": "TX",
+        "totalRaised": 3660000000,
+        "fundsCount": 13,
+        "matchedStartups": 4
+      },
+      {
+        "name": "Atlas Venture",
+        "state": "MA",
+        "totalRaised": 1600000000,
+        "fundsCount": 4,
+        "matchedStartups": 4
+      },
+      {
+        "name": "Vida",
         "state": "CA",
-        "totalRaised": 700000000,
-        "fundsCount": 1,
-        "partnerCount": 2,
+        "totalRaised": 1250000000,
+        "fundsCount": 2,
+        "matchedStartups": 4
+      },
+      {
+        "name": "General Catalyst Group X - Health Assurance",
+        "state": "MA",
+        "totalRaised": 1200000000,
+        "fundsCount": 2,
         "matchedStartups": 4
       },
       {
         "name": "Venrock Associates",
         "state": "CA",
-        "totalRaised": 650000000,
-        "fundsCount": 1,
-        "partnerCount": 7,
+        "totalRaised": 1073450000,
+        "fundsCount": 2,
         "matchedStartups": 4
       },
       {
-        "name": "oneworld BEV",
-        "state": "MA",
-        "totalRaised": 500000000,
+        "name": "venBio Global Strategic",
+        "state": "CA",
+        "totalRaised": 1054700000,
         "fundsCount": 2,
-        "partnerCount": 5,
+        "matchedStartups": 4
+      },
+      {
+        "name": "Vensana Capital",
+        "state": "MN",
+        "totalRaised": 725000000,
+        "fundsCount": 2,
+        "matchedStartups": 4
+      },
+      {
+        "name": "Longitude Prime",
+        "state": "CA",
+        "totalRaised": 530000000,
+        "fundsCount": 3,
         "matchedStartups": 4
       },
       {
@@ -315,31 +299,20 @@
         "state": "IL",
         "totalRaised": 300000000,
         "fundsCount": 2,
-        "partnerCount": 3,
         "matchedStartups": 4
       },
       {
-        "name": "Longitude 103.8 East",
-        "state": "CA",
-        "totalRaised": 100000000,
+        "name": "Qiming U.S. Healthcare",
+        "state": "WA",
+        "totalRaised": 300000000,
         "fundsCount": 1,
-        "partnerCount": 3,
         "matchedStartups": 4
       },
       {
-        "name": "THIRD PRIME",
-        "state": "NY",
-        "totalRaised": 87595000,
-        "fundsCount": 1,
-        "partnerCount": 4,
-        "matchedStartups": 4
-      },
-      {
-        "name": "Deviation Co-Invest LLC - Deviate",
+        "name": "Deviation",
         "state": "NY",
         "totalRaised": 16519063,
         "fundsCount": 2,
-        "partnerCount": 5,
         "matchedStartups": 4
       },
       {
@@ -347,79 +320,132 @@
         "state": "CA",
         "totalRaised": 8500000,
         "fundsCount": 1,
-        "partnerCount": 6,
         "matchedStartups": 4
       },
       {
         "name": "Evolution Technology",
         "state": "NY",
-        "totalRaised": 3299798680,
-        "fundsCount": 3,
-        "partnerCount": 9,
+        "totalRaised": 5549798680,
+        "fundsCount": 6,
+        "matchedStartups": 3
+      },
+      {
+        "name": "G2VP",
+        "state": "CA",
+        "totalRaised": 2721873500,
+        "fundsCount": 10,
         "matchedStartups": 3
       },
       {
         "name": "CRV",
         "state": "CA",
-        "totalRaised": 770000000,
-        "fundsCount": 2,
-        "partnerCount": 9,
+        "totalRaised": 2530000000,
+        "fundsCount": 6,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Technology Impact",
+        "state": "CA",
+        "totalRaised": 2200000000,
+        "fundsCount": 4,
         "matchedStartups": 3
       },
       {
         "name": "Caffeinated Capital",
         "state": "CO",
-        "totalRaised": 750000000,
-        "fundsCount": 2,
-        "partnerCount": 1,
+        "totalRaised": 1950000000,
+        "fundsCount": 6,
         "matchedStartups": 3
       },
       {
         "name": "Third Rock",
         "state": "MA",
-        "totalRaised": 750000000,
-        "fundsCount": 1,
-        "partnerCount": 7,
+        "totalRaised": 1855340000,
+        "fundsCount": 2,
         "matchedStartups": 3
       },
       {
         "name": "Menlo",
         "state": "CA",
-        "totalRaised": 725000000,
-        "fundsCount": 3,
-        "partnerCount": 9,
+        "totalRaised": 1261450000,
+        "fundsCount": 7,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Foundation Capital Leadership",
+        "state": "CA",
+        "totalRaised": 1100000000,
+        "fundsCount": 4,
         "matchedStartups": 3
       },
       {
         "name": "Ascenta Capital",
         "state": "DE",
-        "totalRaised": 700000000,
-        "fundsCount": 2,
-        "partnerCount": 3,
+        "totalRaised": 1050000000,
+        "fundsCount": 3,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Material Impact",
+        "state": "MA",
+        "totalRaised": 1025000000,
+        "fundsCount": 5,
         "matchedStartups": 3
       },
       {
         "name": "TTV",
         "state": "GA",
-        "totalRaised": 550000000,
-        "fundsCount": 2,
-        "partnerCount": 8,
+        "totalRaised": 1000000000,
+        "fundsCount": 4,
         "matchedStartups": 3
       },
       {
-        "name": "A-Star",
+        "name": "Pelion",
+        "state": "UT",
+        "totalRaised": 980523000,
+        "fundsCount": 10,
+        "matchedStartups": 3
+      },
+      {
+        "name": "EIP Deep Decarbonization Frontier",
+        "state": "NY",
+        "totalRaised": 955050500,
+        "fundsCount": 4,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Origin",
+        "state": "IL",
+        "totalRaised": 891840474,
+        "fundsCount": 11,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Blueprint Equity",
         "state": "CA",
-        "totalRaised": 464000000,
-        "fundsCount": 2,
-        "partnerCount": 4,
+        "totalRaised": 708333333,
+        "fundsCount": 3,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Arthur Ventures",
+        "state": "MN",
+        "totalRaised": 674842500,
+        "fundsCount": 4,
         "matchedStartups": 3
       },
       {
         "name": "Construct Capital",
         "state": "DC",
-        "totalRaised": 450000000,
+        "totalRaised": 670000000,
+        "fundsCount": 3,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Lobby Capital",
+        "state": "CA",
+        "totalRaised": 550000000,
         "fundsCount": 2,
-        "partnerCount": 5,
         "matchedStartups": 3
       },
       {
@@ -427,96 +453,511 @@
         "state": "CA",
         "totalRaised": 427164638,
         "fundsCount": 2,
-        "partnerCount": 4,
-        "matchedStartups": 3
-      },
-      {
-        "name": "Pelion",
-        "state": "UT",
-        "totalRaised": 387658000,
-        "fundsCount": 5,
-        "partnerCount": 9,
-        "matchedStartups": 3
-      },
-      {
-        "name": "Blueprint Equity",
-        "state": "CA",
-        "totalRaised": 333333333,
-        "fundsCount": 1,
-        "partnerCount": 3,
-        "matchedStartups": 3
-      },
-      {
-        "name": "Lobby Capital",
-        "state": "CA",
-        "totalRaised": 300000000,
-        "fundsCount": 1,
-        "partnerCount": 4,
-        "matchedStartups": 3
-      },
-      {
-        "name": "Origin",
-        "state": "IL",
-        "totalRaised": 290000000,
-        "fundsCount": 4,
-        "partnerCount": 3,
         "matchedStartups": 3
       },
       {
         "name": "Bonfire",
         "state": "CA",
-        "totalRaised": 240300000,
-        "fundsCount": 1,
-        "partnerCount": 4,
+        "totalRaised": 405300000,
+        "fundsCount": 2,
         "matchedStartups": 3
       },
       {
-        "name": "Arthur Ventures",
-        "state": "MN",
-        "totalRaised": 205000000,
-        "fundsCount": 1,
-        "partnerCount": 3,
-        "matchedStartups": 3
-      },
-      {
-        "name": "Material Impact",
-        "state": "MA",
-        "totalRaised": 150000000,
-        "fundsCount": 1,
-        "partnerCount": 3,
-        "matchedStartups": 3
-      },
-      {
-        "name": "ts29",
-        "state": "NV",
-        "totalRaised": 100000000,
-        "fundsCount": 1,
-        "partnerCount": 4,
-        "matchedStartups": 3
-      },
-      {
-        "name": "NVP Capital",
-        "state": "NY",
-        "totalRaised": 79631578,
-        "fundsCount": 1,
-        "partnerCount": 4,
+        "name": "Newark Venture Partners",
+        "state": "NJ",
+        "totalRaised": 400000000,
+        "fundsCount": 3,
         "matchedStartups": 3
       },
       {
         "name": "Xplorer Capital",
         "state": "CA",
-        "totalRaised": 51666667,
-        "fundsCount": 2,
-        "partnerCount": 4,
+        "totalRaised": 277442314,
+        "fundsCount": 5,
         "matchedStartups": 3
       },
       {
-        "name": "GC Venture XII (A)",
-        "state": "MA",
-        "totalRaised": 50000000,
+        "name": "RiverVest Venture",
+        "state": "MO",
+        "totalRaised": 275000000,
         "fundsCount": 1,
-        "partnerCount": 7,
         "matchedStartups": 3
+      },
+      {
+        "name": "Harmonic",
+        "state": "MD",
+        "totalRaised": 86103481,
+        "fundsCount": 2,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Cofounders Capital",
+        "state": "NC",
+        "totalRaised": 75320000,
+        "fundsCount": 2,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Battery Investment Partners",
+        "state": "MA",
+        "totalRaised": 67455237,
+        "fundsCount": 2,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Wing Strategic Partners Four",
+        "state": "CA",
+        "totalRaised": 40000000,
+        "fundsCount": 1,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Antao Capital Partners",
+        "state": "CA",
+        "totalRaised": 24200000,
+        "fundsCount": 3,
+        "matchedStartups": 3
+      },
+      {
+        "name": "CityRock Venture",
+        "state": "NY",
+        "totalRaised": 23770000,
+        "fundsCount": 1,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Capra Ventures H1",
+        "state": "CA",
+        "totalRaised": 15319981,
+        "fundsCount": 2,
+        "matchedStartups": 3
+      },
+      {
+        "name": "FirstMark Capital VI-F",
+        "state": "NY",
+        "totalRaised": 15000000,
+        "fundsCount": 1,
+        "matchedStartups": 3
+      },
+      {
+        "name": "Solas Tvardi Sidecar",
+        "state": "TN",
+        "totalRaised": 13338905,
+        "fundsCount": 1,
+        "matchedStartups": 3
+      },
+      {
+        "name": "RREEF America",
+        "state": "IL",
+        "totalRaised": 44598070800,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Founders",
+        "state": "CA",
+        "totalRaised": 17625580667,
+        "fundsCount": 6,
+        "matchedStartups": 2
+      },
+      {
+        "name": "North Haven Capital",
+        "state": "NY",
+        "totalRaised": 9533374392,
+        "fundsCount": 20,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Carlyle Aviation Partners",
+        "state": "FL",
+        "totalRaised": 6000000000,
+        "fundsCount": 6,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Adams Street Co-Investment",
+        "state": "IL",
+        "totalRaised": 4209321674,
+        "fundsCount": 11,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Lightspeed Venture",
+        "state": "CA",
+        "totalRaised": 3988772987,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "OrbiMed Asia",
+        "state": "NY",
+        "totalRaised": 3900000000,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Greycroft",
+        "state": "NY",
+        "totalRaised": 2950675000,
+        "fundsCount": 7,
+        "matchedStartups": 2
+      },
+      {
+        "name": "WestCap Strategic Operator",
+        "state": "CA",
+        "totalRaised": 2690660000,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Transformation Capital",
+        "state": "MA",
+        "totalRaised": 2119200000,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "KHC Partners",
+        "state": "CT",
+        "totalRaised": 1968475000,
+        "fundsCount": 8,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Fulcrum",
+        "state": "GA",
+        "totalRaised": 1950000000,
+        "fundsCount": 6,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Volta Energy Storage",
+        "state": "IL",
+        "totalRaised": 1930275000,
+        "fundsCount": 5,
+        "matchedStartups": 2
+      },
+      {
+        "name": "USV",
+        "state": "NY",
+        "totalRaised": 1800000000,
+        "fundsCount": 5,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Foresite Capital",
+        "state": "CA",
+        "totalRaised": 1564345500,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Anzu Industrial Capital",
+        "state": "FL",
+        "totalRaised": 1390000000,
+        "fundsCount": 5,
+        "matchedStartups": 2
+      },
+      {
+        "name": "NFX Capital",
+        "state": "CA",
+        "totalRaised": 1387610000,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "First Round Capital",
+        "state": "PA",
+        "totalRaised": 1300000000,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Red Cell Incubation",
+        "state": "VA",
+        "totalRaised": 1101985000,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Innovation Endeavors",
+        "state": "CA",
+        "totalRaised": 1100000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Centana",
+        "state": "NY",
+        "totalRaised": 1074500000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Foundry",
+        "state": "CO",
+        "totalRaised": 1053750000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Scale Venture",
+        "state": "CA",
+        "totalRaised": 900000000,
+        "fundsCount": 1,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Pear",
+        "state": "CA",
+        "totalRaised": 885000000,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Versant Vantage",
+        "state": "CA",
+        "totalRaised": 802512690,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Costanoa",
+        "state": "CA",
+        "totalRaised": 750000000,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Point 406",
+        "state": "MA",
+        "totalRaised": 650000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Artis TechBio",
+        "state": "CA",
+        "totalRaised": 621715000,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "AN Venture",
+        "state": "CA",
+        "totalRaised": 597010000,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Signal Peak",
+        "state": "UT",
+        "totalRaised": 558420820,
+        "fundsCount": 6,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Westlake BioPartners",
+        "state": "CA",
+        "totalRaised": 550000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "A-Star",
+        "state": "CA",
+        "totalRaised": 464000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Waldo",
+        "state": "NY",
+        "totalRaised": 425000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Alt Capital",
+        "state": "CA",
+        "totalRaised": 425000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "SV Life Sciences",
+        "state": "MA",
+        "totalRaised": 421446223,
+        "fundsCount": 1,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Scout Ventures",
+        "state": "TX",
+        "totalRaised": 380000000,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Icon",
+        "state": "CA",
+        "totalRaised": 375000000,
+        "fundsCount": 1,
+        "matchedStartups": 2
+      },
+      {
+        "name": "WH Strategic Opportunities",
+        "state": "VA",
+        "totalRaised": 329116953,
+        "fundsCount": 15,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Sandbox Clinical Ventures",
+        "state": "IL",
+        "totalRaised": 300000000,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Parkway",
+        "state": "NY",
+        "totalRaised": 263740971,
+        "fundsCount": 5,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Watchfire Ventures",
+        "state": "CA",
+        "totalRaised": 250000000,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "RRE",
+        "state": "NY",
+        "totalRaised": 250000000,
+        "fundsCount": 1,
+        "matchedStartups": 2
+      },
+      {
+        "name": "SVP Deal",
+        "state": "CO",
+        "totalRaised": 230000000,
+        "fundsCount": 5,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Catalyst Investors",
+        "state": "NY",
+        "totalRaised": 225680250,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Nexus NeuroTech",
+        "state": "CA",
+        "totalRaised": 225500000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "MCJ",
+        "state": "MA",
+        "totalRaised": 225000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Companyon Ventures",
+        "state": "MA",
+        "totalRaised": 220000000,
+        "fundsCount": 3,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Baukunst",
+        "state": "MA",
+        "totalRaised": 200000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Amplify Bio",
+        "state": "CA",
+        "totalRaised": 200000000,
+        "fundsCount": 1,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Proofpoint Capital",
+        "state": "PA",
+        "totalRaised": 200000000,
+        "fundsCount": 1,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Powerhouse Ventures",
+        "state": "CA",
+        "totalRaised": 175000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "LionBird",
+        "state": "L3",
+        "totalRaised": 175000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "ALLEGIS CAPITAL",
+        "state": "CA",
+        "totalRaised": 161000000,
+        "fundsCount": 2,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Rockmont GrowthTech",
+        "state": "TN",
+        "totalRaised": 155000000,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Red Glass",
+        "state": "CA",
+        "totalRaised": 150000000,
+        "fundsCount": 1,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Outlander",
+        "state": "FL",
+        "totalRaised": 150000000,
+        "fundsCount": 1,
+        "matchedStartups": 2
+      },
+      {
+        "name": "Neotribe",
+        "state": "CA",
+        "totalRaised": 150000000,
+        "fundsCount": 1,
+        "matchedStartups": 2
+      },
+      {
+        "name": "NSV",
+        "state": "CT",
+        "totalRaised": 142294684,
+        "fundsCount": 4,
+        "matchedStartups": 2
+      },
+      {
+        "name": "GENERAL INCEPTION",
+        "state": "CA",
+        "totalRaised": 125944546,
+        "fundsCount": 2,
+        "matchedStartups": 2
       }
     ]
   },
@@ -565,6 +1006,10 @@
       "directorCount": 6,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "Battery Investment Partners",
+          "partner": "Dharmesh Thakker"
+        },
         {
           "firm": "Tribe Capital AI",
           "partner": "Brendan Moore"
@@ -863,7 +1308,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "NVP Capital",
+          "firm": "Newark Venture Partners",
           "partner": "Vaughn Crowe"
         }
       ],
@@ -945,6 +1390,10 @@
       "directorCount": 5,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "Allos IV-Q",
+          "partner": "John McIlwraith"
+        },
         {
           "firm": "RSCM",
           "partner": "David Lambert"
@@ -1189,8 +1638,12 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "FinTech Collective SM1",
+          "firm": "FinTech Collective",
           "partner": "Brooks Gibbins"
+        },
+        {
+          "firm": "Adit",
+          "partner": "Daniel McCooey"
         }
       ],
       "forensicFlags": [
@@ -1262,6 +1715,10 @@
       "directorCount": 3,
       "officerCount": 3,
       "matchedVcs": [
+        {
+          "firm": "Equal Ventures",
+          "partner": "Rick Zullo"
+        },
         {
           "firm": "Airtree Ventures",
           "partner": "Nicholas Brown"
@@ -1341,7 +1798,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Tamarind Hill Summit",
+          "firm": "Tamarind Hill",
           "partner": "Mark Shary"
         }
       ],
@@ -2613,7 +3070,7 @@
           "partner": "Errik Anderson"
         },
         {
-          "firm": "Deviation Co-Invest LLC - Deviate",
+          "firm": "Deviation",
           "partner": "Dusan Perovic"
         }
       ],
@@ -2758,6 +3215,10 @@
         {
           "firm": "Pelion",
           "partner": "Chris Cooper"
+        },
+        {
+          "firm": "Altira Technology",
+          "partner": "Sean Ebert"
         }
       ],
       "forensicFlags": [
@@ -2987,6 +3448,10 @@
       "directorCount": 6,
       "officerCount": 3,
       "matchedVcs": [
+        {
+          "firm": "First Analysis",
+          "partner": "Corey Greendale"
+        },
         {
           "firm": "Cofounders Capital",
           "partner": "Timothy McLoughlin"
@@ -3438,7 +3903,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "NVP Capital",
+          "firm": "Newark Venture Partners",
           "partner": "Vaughn Crowe"
         }
       ],
@@ -3516,6 +3981,10 @@
       "directorCount": 5,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "Common",
+          "partner": "Robert Pavey"
+        },
         {
           "firm": "Material Impact",
           "partner": "Adam Sharkawy"
@@ -3597,7 +4066,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "OCA Roadrunner",
+          "firm": "OCA Ventures",
           "partner": "Robert Saunders"
         }
       ],
@@ -3770,6 +4239,10 @@
       "directorCount": 7,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "SHAMROCK CAPITAL CONTENT",
+          "partner": "Andrew Howard"
+        },
         {
           "firm": "Nadia Partners (Dromore Energy II)",
           "partner": "Aidan Kehoe"
@@ -4865,7 +5338,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Volta MNL Co-Investment",
+          "firm": "Volta Energy Storage",
           "partner": "Jeffrey Chamberlain"
         }
       ],
@@ -5253,7 +5726,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "oneworld BEV",
+          "firm": "Material Impact",
           "partner": "CARMICHAEL ROBERTS"
         }
       ],
@@ -5336,8 +5809,12 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Run",
+          "firm": "Signal Peak",
           "partner": "BEN DAHL"
+        },
+        {
+          "firm": "Four Cities",
+          "partner": "LOUIS BERYL"
         }
       ],
       "forensicFlags": [
@@ -5414,6 +5891,10 @@
       "directorCount": 5,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "High",
+          "partner": "Eric Tobias"
+        },
         {
           "firm": "Jeremiah",
           "partner": "Andrew Clark"
@@ -5715,8 +6196,16 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Adams Street",
+          "firm": "Anthemis Venture II US",
+          "partner": "Sean Park"
+        },
+        {
+          "firm": "Adams Street Co-Investment",
           "partner": "James Walker"
+        },
+        {
+          "firm": "Curql",
+          "partner": "Dave Tucker"
         }
       ],
       "forensicFlags": [
@@ -5935,6 +6424,10 @@
         {
           "firm": "GreyMatter",
           "partner": "Danish Munir"
+        },
+        {
+          "firm": "Astia Venture",
+          "partner": "Omar Ali"
         }
       ],
       "forensicFlags": [
@@ -6075,7 +6568,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "oneworld BEV",
+          "firm": "Material Impact",
           "partner": "Carmichael Roberts"
         }
       ],
@@ -6372,7 +6865,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "HealthX Wisconsin",
+          "firm": "HealthX Ventures",
           "partner": "Mark Bakken"
         }
       ],
@@ -6591,6 +7084,10 @@
         {
           "firm": "Strobe Onshore",
           "partner": "Thomas Klocanas"
+        },
+        {
+          "firm": "VCFA Venture",
+          "partner": "Andrew Reilly"
         }
       ],
       "forensicFlags": [
@@ -7120,6 +7617,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "HPK",
+          "partner": "Jeffrey Peterson"
+        },
+        {
           "firm": "Great North Capital",
           "partner": "Robert Weber"
         }
@@ -7436,7 +7937,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "MCPF",
+          "firm": "Mutual Capital Partners",
           "partner": "Wayne Wallace"
         }
       ],
@@ -7588,12 +8089,7 @@
       ],
       "directorCount": 7,
       "officerCount": 3,
-      "matchedVcs": [
-        {
-          "firm": "Curie Bio",
-          "partner": "Alexis Borisy"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -7742,6 +8238,10 @@
         {
           "firm": "USV",
           "partner": "Rebecca Kaden"
+        },
+        {
+          "firm": "General Catalyst Group X - Health Assurance",
+          "partner": "Adam Valkin"
         }
       ],
       "forensicFlags": [
@@ -7827,6 +8327,10 @@
         {
           "firm": "Signal Peak",
           "partner": "Scott Petty"
+        },
+        {
+          "firm": "RREEF America",
+          "partner": "Brian Smith"
         }
       ],
       "forensicFlags": [
@@ -7973,7 +8477,7 @@
           "partner": "Saar Gur"
         },
         {
-          "firm": "Spark Capital Founders'",
+          "firm": "Spark Capital",
           "partner": "Nabeel Hyatt"
         }
       ],
@@ -8119,7 +8623,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "OCA Roadrunner",
+          "firm": "Chicago Ventures",
+          "partner": "Rob Chesney"
+        },
+        {
+          "firm": "OCA Ventures",
           "partner": "James Dugan"
         },
         {
@@ -8195,6 +8703,10 @@
         {
           "firm": "MR Scout",
           "partner": "Matthew Rabinowitz"
+        },
+        {
+          "firm": "North Haven Capital",
+          "partner": "David Thompson"
         }
       ],
       "forensicFlags": [
@@ -8271,7 +8783,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Adams Street",
+          "firm": "Adams Street Co-Investment",
           "partner": "James Walker"
         }
       ],
@@ -8350,7 +8862,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "XPV",
+          "firm": "Vestigo Ventures",
           "partner": "David Blundin"
         }
       ],
@@ -8427,7 +8939,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "NFX SL Advantage",
+          "firm": "NFX Capital",
           "partner": "Morgan Beller"
         }
       ],
@@ -8497,7 +9009,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "GC Strategic",
+          "firm": "Greycroft",
           "partner": "Ian Sigalow"
         }
       ],
@@ -8659,6 +9171,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "ASSEMBLY VENTURES",
+          "partner": "Jessica Robinson"
+        },
+        {
           "firm": "Augment Ventures",
           "partner": "Sonali Vijayavargiya"
         }
@@ -8813,6 +9329,10 @@
           "partner": "Josh Felser"
         },
         {
+          "firm": "RuralWorks Impact",
+          "partner": "Jennifer Anderson"
+        },
+        {
           "firm": "Powerhouse Ventures",
           "partner": "Emily Kirsch"
         },
@@ -8893,6 +9413,10 @@
         {
           "firm": "Nexus NeuroTech",
           "partner": "Jordi Parramon"
+        },
+        {
+          "firm": "Post Intermediate Term High Yield",
+          "partner": "David Kim"
         }
       ],
       "forensicFlags": [
@@ -8964,6 +9488,10 @@
       "directorCount": 5,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "AnagramSEED",
+          "partner": "Lily Liu"
+        },
         {
           "firm": "Wilshire Lane Capital Institutional",
           "partner": "Adam Demuyakor"
@@ -9274,7 +9802,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Khosla",
+          "firm": "Khosla Ventures",
           "partner": "Sven Strohband"
         }
       ],
@@ -9559,6 +10087,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Brookfield Private Equity",
+          "partner": "Kevin Schneider"
+        },
+        {
           "firm": "Mamba",
           "partner": "Jake Colognesi"
         }
@@ -9818,6 +10350,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "SV Life Sciences",
+          "partner": "Paul LaViolette"
+        },
+        {
           "firm": "Third Rock",
           "partner": "Kevin Gillis"
         }
@@ -9975,6 +10511,14 @@
       "directorCount": 6,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "S2G Solutions",
+          "partner": "Sanjeev Krishnan"
+        },
+        {
+          "firm": "Berlin Rosen Holdings",
+          "partner": "Jonathan Rosen"
+        },
         {
           "firm": "RA Capital Planetary Health",
           "partner": "Kyle Teamey"
@@ -10206,6 +10750,10 @@
         {
           "firm": "Augment Ventures",
           "partner": "Sonali Vijayavargiya"
+        },
+        {
+          "firm": "Defy N",
+          "partner": "Neil Sequeira"
         }
       ],
       "forensicFlags": [
@@ -10499,7 +11047,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "MarcuSPV",
+          "firm": "Point 406",
           "partner": "John Brooks"
         }
       ],
@@ -10677,6 +11225,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Fall Line Altitude",
+          "partner": "Clay Mitchell"
+        },
+        {
           "firm": "Calibrate",
           "partner": "Jason Schoettler"
         },
@@ -10756,6 +11308,10 @@
       "directorCount": 3,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "ROSECLIFF NEXT GENERATION LLC -",
+          "partner": "Michael Murphy"
+        },
         {
           "firm": "PeakSpan Capital",
           "partner": "Matt Melymuka"
@@ -10837,6 +11393,10 @@
         {
           "firm": "ts29",
           "partner": "Andrew Lee"
+        },
+        {
+          "firm": "Antao Capital Partners",
+          "partner": "John Miller"
         }
       ],
       "forensicFlags": [
@@ -10920,6 +11480,10 @@
       "officerCount": 3,
       "matchedVcs": [
         {
+          "firm": "Questa Capital",
+          "partner": "H. Sloan"
+        },
+        {
           "firm": "EQUITAGE VENTURES",
           "partner": "Russell Hirsch"
         }
@@ -10998,7 +11562,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "BOLD Capital Partners SX2",
+          "firm": "BOLD Capital Associates",
           "partner": "NEAL BHADKAMKAR"
         }
       ],
@@ -11202,6 +11766,10 @@
         {
           "firm": "Zacua Ventures",
           "partner": "Vivin Hegde"
+        },
+        {
+          "firm": "Ironspring Venture",
+          "partner": "Ty Findley"
         }
       ],
       "forensicFlags": [
@@ -11719,6 +12287,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "AEG Multifamily",
+          "partner": "JEFFREY COOK"
+        },
+        {
           "firm": "Arthur Ventures",
           "partner": "RYAN KRUIZENGA"
         }
@@ -11945,7 +12517,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "BPV HEALTHCARE CV",
+          "firm": "Ballast Point",
           "partner": "Matthew Rice"
         }
       ],
@@ -12260,12 +12832,7 @@
       ],
       "directorCount": 10,
       "officerCount": 2,
-      "matchedVcs": [
-        {
-          "firm": "82VS",
-          "partner": "Errik Anderson"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -12431,10 +12998,6 @@
         {
           "firm": "Voyager Partners",
           "partner": "Sarah Sclarsic"
-        },
-        {
-          "firm": "oneworld BEV",
-          "partner": "Carmichael Roberts"
         }
       ],
       "forensicFlags": [
@@ -12968,6 +13531,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Catalyst Investors",
+          "partner": "Kapil Desai"
+        },
+        {
           "firm": "Centana",
           "partner": "Sarah Kim"
         }
@@ -13051,8 +13618,12 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "ACG IV CN",
+          "firm": "Archer Venture Capital III-A",
           "partner": "Gregory Martin"
+        },
+        {
+          "firm": "Stellex Capital",
+          "partner": "Michael Stewart"
         }
       ],
       "forensicFlags": [
@@ -13134,8 +13705,8 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Codon Innovation",
-          "partner": "Karl Handelsman"
+          "firm": "RiverVest Venture",
+          "partner": "John McKearn"
         }
       ],
       "forensicFlags": [
@@ -13292,7 +13863,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "HealthX Wisconsin",
+          "firm": "HealthX Ventures",
           "partner": "Mark Bakken"
         }
       ],
@@ -13379,6 +13950,10 @@
         {
           "firm": "RA Capital Planetary Health",
           "partner": "Peter Kolchinsky"
+        },
+        {
+          "firm": "Anzu Industrial Capital",
+          "partner": "David Seldin"
         }
       ],
       "forensicFlags": [
@@ -13469,10 +14044,6 @@
         {
           "firm": "Cultivation Capital Life Sciences",
           "partner": "David Narrow"
-        },
-        {
-          "firm": "JStar Capital Investments",
-          "partner": "Evan Pritchard"
         }
       ],
       "forensicFlags": [
@@ -13733,7 +14304,7 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "Type One X2",
+          "firm": "T1V Metis",
           "partner": "Tarek Waked"
         }
       ],
@@ -13803,7 +14374,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "OT Robotics",
+          "firm": "OT YC",
           "partner": "Nichola Eliovits"
         }
       ],
@@ -13979,6 +14550,10 @@
       "officerCount": 4,
       "matchedVcs": [
         {
+          "firm": "Davis Investment Ventures",
+          "partner": "Mark Smith"
+        },
+        {
           "firm": "Claritas Healthcare",
           "partner": "Theresa Sexton"
         }
@@ -14074,8 +14649,8 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Nosara Zen",
-          "partner": "Ian Loizeaux"
+          "firm": "Ibisbill",
+          "partner": "Antal Desai"
         }
       ],
       "forensicFlags": [
@@ -14222,6 +14797,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Egis Founders",
+          "partner": "Robert Chefitz"
+        },
+        {
           "firm": "7wire Ventures",
           "partner": "Robert Garber"
         }
@@ -14307,8 +14886,8 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Homegrown Capital",
-          "partner": "Matt Paulson"
+          "firm": "STERLING BAY CAPITAL",
+          "partner": "Reed Edwards"
         }
       ],
       "forensicFlags": [
@@ -14385,7 +14964,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Khosla",
+          "firm": "Khosla Ventures",
           "partner": "Samir Kaul"
         }
       ],
@@ -14454,7 +15033,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "First Round Capital X Partners",
+          "firm": "First Round Capital",
           "partner": "Todd Jackson"
         }
       ],
@@ -14711,7 +15290,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Mucker Pre-Seed",
+          "firm": "Partners Group Private Equity",
+          "partner": "Todd Smith"
+        },
+        {
+          "firm": "Mucker B",
           "partner": "William Hsu"
         },
         {
@@ -14798,12 +15381,7 @@
       ],
       "directorCount": 7,
       "officerCount": 2,
-      "matchedVcs": [
-        {
-          "firm": "All Aboard",
-          "partner": "Staffan Qvist"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -15040,8 +15618,12 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "NSOB",
+          "firm": "DBL Partners TIAB",
           "partner": "Ira Ehrenpreis"
+        },
+        {
+          "firm": "PGIM Capital Partners (Rated",
+          "partner": "Stephen Szejner"
         }
       ],
       "forensicFlags": [
@@ -15274,7 +15856,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "TRANSFORMATION CAPITAL CO-INVESTMENT",
+          "firm": "Transformation Capital",
           "partner": "Todd Cozzens"
         }
       ],
@@ -15442,6 +16024,10 @@
         {
           "firm": "Impellent",
           "partner": "David Brown"
+        },
+        {
+          "firm": "Catalyst Investors",
+          "partner": "Kapil Desai"
         }
       ],
       "forensicFlags": [
@@ -15732,11 +16318,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "U.S. Venture Partners",
+          "firm": "U.S. Venture",
           "partner": "Jonathan Root"
         },
         {
-          "firm": "U.S. Venture",
+          "firm": "U.S. Venture Partners",
           "partner": "Dafina Toncheva"
         }
       ],
@@ -16068,8 +16654,8 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "ts29",
-          "partner": "Andrew Lee"
+          "firm": "Foundry",
+          "partner": "Brad Feld"
         }
       ],
       "forensicFlags": [
@@ -16152,6 +16738,10 @@
       "directorCount": 5,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "AI2 INCUBATOR EQUITIES",
+          "partner": "Matt McIlwain"
+        },
         {
           "firm": "DVx Venture Partners",
           "partner": "Jon McNeill"
@@ -16306,12 +16896,7 @@
       ],
       "directorCount": 14,
       "officerCount": 2,
-      "matchedVcs": [
-        {
-          "firm": "Claritas Healthcare",
-          "partner": "Tania Grant"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "INSIDER_CASHOUT",
@@ -16486,7 +17071,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Khosla",
+          "firm": "Expa Capital",
+          "partner": "Roberto Sanabria"
+        },
+        {
+          "firm": "Khosla Ventures",
           "partner": "Samir Kaul"
         }
       ],
@@ -16559,6 +17148,10 @@
         {
           "firm": "J2 Ventures Strategic Opportunities H",
           "partner": "JONATHAN BRONSON"
+        },
+        {
+          "firm": "Wandery",
+          "partner": "DANIEL LEE"
         }
       ],
       "forensicFlags": [
@@ -16737,6 +17330,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "ZEEV",
+          "partner": "OREN ZEEV"
+        },
+        {
           "firm": "ATINC",
           "partner": "NADAV EYLATH"
         }
@@ -16815,6 +17412,10 @@
       "directorCount": 5,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "17Capital Strategic Lending",
+          "partner": "David Wilson"
+        },
         {
           "firm": "Burnt Island Ventures",
           "partner": "Thomas Ferguson"
@@ -16922,6 +17523,10 @@
           "partner": "Arunas Chesonis"
         },
         {
+          "firm": "Incentive Active Value Long Only",
+          "partner": "Conor Walsh"
+        },
+        {
           "firm": "Construct Capital",
           "partner": "Dayna Grayson"
         }
@@ -16996,11 +17601,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Decisive Point - Radiant Industries",
+          "firm": "DECISIVE POINT VENTURES",
           "partner": "Thomas Hendrix"
         },
         {
-          "firm": "WH STRATEGIC OPPORTUNITIES",
+          "firm": "WH Strategic Opportunities",
           "partner": "Mina Faltas"
         }
       ],
@@ -17071,7 +17676,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Prudence",
+          "firm": "PRUDENCE",
           "partner": "Gavin Myers"
         }
       ],
@@ -17337,8 +17942,12 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "THIRD PRIME",
+          "firm": "Third Prime Crypto",
           "partner": "Wesley Barton"
+        },
+        {
+          "firm": "WCP HEALTHCARE",
+          "partner": "Geoffrey Clark"
         }
       ],
       "forensicFlags": [
@@ -17420,8 +18029,8 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "venBio Global Strategic",
-          "partner": "Aaron Royston"
+          "firm": "Westlake BioPartners",
+          "partner": "David Allison"
         }
       ],
       "forensicFlags": [
@@ -17505,6 +18114,10 @@
         {
           "firm": "Sonder Futures II OS",
           "partner": "Frederic Moll"
+        },
+        {
+          "firm": "Battery",
+          "partner": "Neeraj Agrawal"
         }
       ],
       "forensicFlags": [
@@ -17659,8 +18272,8 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Material Impact",
-          "partner": "Adam Sharkawy"
+          "firm": "INVENTUS CAPITAL PARTNERS",
+          "partner": "Kanwal Rekhi"
         }
       ],
       "forensicFlags": [
@@ -18042,7 +18655,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "BOLD Capital Partners SX2",
+          "firm": "Kendall Capital",
+          "partner": "Robert Langer"
+        },
+        {
+          "firm": "BOLD Capital Associates",
           "partner": "Teymour Boutros-Ghali"
         }
       ],
@@ -18131,6 +18748,14 @@
       "directorCount": 7,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "HealthQuest",
+          "partner": "Garheng Kong"
+        },
+        {
+          "firm": "Icon",
+          "partner": "Thomas Mawhinney"
+        },
         {
           "firm": "Polaris",
           "partner": "Brian Chee"
@@ -18449,7 +19074,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "ARTIS",
+          "firm": "Artis TechBio",
           "partner": "Stuart Peterson"
         }
       ],
@@ -18713,6 +19338,10 @@
         {
           "firm": "ts29",
           "partner": "Andrew Lee"
+        },
+        {
+          "firm": "EIP Deep Decarbonization Frontier",
+          "partner": "Sameer Reddy"
         }
       ],
       "forensicFlags": [
@@ -19186,8 +19815,8 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Atlas Venture",
-          "partner": "Kevin Bitterman"
+          "firm": "Qiming U.S. Healthcare",
+          "partner": "Anna French"
         }
       ],
       "forensicFlags": [
@@ -19270,7 +19899,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Costanoa Ascent",
+          "firm": "Costanoa",
           "partner": "Gregory Sands"
         },
         {
@@ -19437,6 +20066,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "S3 RE Perpetual Yield",
+          "partner": "Robert Schwartz"
+        },
+        {
           "firm": "Iron Pillar India",
           "partner": "Mohanjit Jolly"
         }
@@ -19586,12 +20219,7 @@
       ],
       "directorCount": 6,
       "officerCount": 3,
-      "matchedVcs": [
-        {
-          "firm": "Valspring Capital",
-          "partner": "Yumin Choi"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -19664,6 +20292,10 @@
         {
           "firm": "1809 Capital",
           "partner": "John Gardner"
+        },
+        {
+          "firm": "FirstMark Capital VI-F",
+          "partner": "Amish Jani"
         }
       ],
       "forensicFlags": [
@@ -19984,6 +20616,10 @@
         {
           "firm": "82VS",
           "partner": "Errik Anderson"
+        },
+        {
+          "firm": "Apeiron Presight Capital",
+          "partner": "Fabian Hansen"
         }
       ],
       "forensicFlags": [
@@ -20072,6 +20708,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "SRP Investors",
+          "partner": "Adam Jackson"
+        },
+        {
           "firm": "Westly Capital Partners",
           "partner": "Danny Cotter"
         }
@@ -20151,8 +20791,12 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "North Haven Venture Capital Opportunities",
+          "firm": "North Haven Capital",
           "partner": "David Miller"
+        },
+        {
+          "firm": "Hildred Equity",
+          "partner": "Andrew Goldman"
         }
       ],
       "forensicFlags": [
@@ -20236,6 +20880,10 @@
         {
           "firm": "Fin Capital Flagship III - SBIC",
           "partner": "Logan Allin"
+        },
+        {
+          "firm": "Flybridge",
+          "partner": "Charles Hazard, Jr."
         }
       ],
       "forensicFlags": [
@@ -20395,6 +21043,10 @@
         {
           "firm": "HC9",
           "partner": "Richard Lungen"
+        },
+        {
+          "firm": "Aligned Solar",
+          "partner": "James Rubin"
         }
       ],
       "forensicFlags": [
@@ -20476,6 +21128,10 @@
         {
           "firm": "Giga",
           "partner": "Stephen Oskoui"
+        },
+        {
+          "firm": "Nimble Partners Opportunities",
+          "partner": "John Burbank"
         }
       ],
       "forensicFlags": [
@@ -20637,6 +21293,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Foundry",
+          "partner": "Jaclyn Hester"
+        },
+        {
           "firm": "AIStudio",
           "partner": "Greg Gottesman"
         }
@@ -20723,7 +21383,11 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Mischief 3",
+          "firm": "LongJump Ventures",
+          "partner": "Daniel Rogers"
+        },
+        {
+          "firm": "Mischief 2",
           "partner": "Dustin Moring"
         }
       ],
@@ -20811,6 +21475,10 @@
         {
           "firm": "Vensana Capital",
           "partner": "Kirk Nielsen"
+        },
+        {
+          "firm": "Carlyle Aviation Partners",
+          "partner": "William Hoffman"
         }
       ],
       "forensicFlags": [
@@ -20954,6 +21622,10 @@
       "directorCount": 6,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "ForgePoint Cybersecurity",
+          "partner": "Donald Dixon"
+        },
         {
           "firm": "Ardent Venture",
           "partner": "Philip Bronner"
@@ -21272,7 +21944,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Playground Genesis",
+          "firm": "Playground",
           "partner": "Pat Gelsinger"
         }
       ],
@@ -21938,12 +22610,7 @@
       ],
       "directorCount": 7,
       "officerCount": 1,
-      "matchedVcs": [
-        {
-          "firm": "oneworld BEV",
-          "partner": "Carmichael Roberts"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -22115,12 +22782,8 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "WAVE",
+          "firm": "WAVE Equity",
           "partner": "Mark Robinson"
-        },
-        {
-          "firm": "WAVE Equity Warehouse",
-          "partner": "Praveen Sahay"
         }
       ],
       "forensicFlags": [
@@ -22209,8 +22872,16 @@
       "officerCount": 3,
       "matchedVcs": [
         {
+          "firm": "Alignment",
+          "partner": "Kevin Tsujihara"
+        },
+        {
           "firm": "Will Ventures",
           "partner": "Isaiah Kacyvenski"
+        },
+        {
+          "firm": "Helmsman Member",
+          "partner": "Steven Bell"
         }
       ],
       "forensicFlags": [
@@ -22291,6 +22962,10 @@
       "directorCount": 6,
       "officerCount": 4,
       "matchedVcs": [
+        {
+          "firm": "Crystal Capital Private Equity",
+          "partner": "Andrew Jensen"
+        },
         {
           "firm": "Cofounders Capital",
           "partner": "Timothy McLoughlin"
@@ -22376,6 +23051,10 @@
       "directorCount": 7,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "SENTINEL GLOBAL",
+          "partner": "Jeremy Kranz"
+        },
         {
           "firm": "Companyon Ventures",
           "partner": "Firas Raouf"
@@ -22467,12 +23146,12 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Origin",
-          "partner": "Brent Hill"
+          "firm": "Firework Ventures",
+          "partner": "Brigette Lau"
         },
         {
-          "firm": "Kalos Ventures",
-          "partner": "Ashley Bittner"
+          "firm": "Origin",
+          "partner": "Brent Hill"
         }
       ],
       "forensicFlags": [
@@ -22704,6 +23383,14 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "CP Iris Telehealth",
+          "partner": "Alexander Washburn"
+        },
+        {
+          "firm": "Ziegler Link-Age",
+          "partner": "Katie Schmitz"
+        },
+        {
           "firm": "EQUITAGE VENTURES",
           "partner": "Russell Hirsch"
         }
@@ -22856,6 +23543,14 @@
         {
           "firm": "BlueCross BlueShield Venture",
           "partner": "Juan Lopez"
+        },
+        {
+          "firm": "JP MORGAN ACCESS MULTI-STRATEGY",
+          "partner": "Lauren Stack"
+        },
+        {
+          "firm": "RRE",
+          "partner": "William Porteous"
         }
       ],
       "forensicFlags": [
@@ -23023,6 +23718,10 @@
         {
           "firm": "Windham Life Sciences",
           "partner": "Adam Fine"
+        },
+        {
+          "firm": "Heritage Healthcare Innovation",
+          "partner": "Lauren Brueggen"
         }
       ],
       "forensicFlags": [
@@ -23098,7 +23797,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "GC Venture XII (A)",
+          "firm": "General Catalyst Group X - Health Assurance",
           "partner": "Hemant Taneja"
         }
       ],
@@ -23318,6 +24017,10 @@
         {
           "firm": "PACE Healthcare Capital",
           "partner": "Julia Monfrini Peev"
+        },
+        {
+          "firm": "Junction Energy Co-Investment II-B",
+          "partner": "Robert Johnson"
         }
       ],
       "forensicFlags": [
@@ -23475,6 +24178,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Accelmed",
+          "partner": "URI GEIGER"
+        },
+        {
           "firm": "Sticker Ventures, Limited Partnership",
           "partner": "DANIEL COHEN"
         }
@@ -23561,7 +24268,7 @@
           "partner": "Dafina Toncheva"
         },
         {
-          "firm": "Story Data",
+          "firm": "Story",
           "partner": "Jacob Yormak"
         }
       ],
@@ -23650,6 +24357,10 @@
         {
           "firm": "Bonfire",
           "partner": "Jim Andelman"
+        },
+        {
+          "firm": "EIP Deep Decarbonization Frontier",
+          "partner": "Sameer Reddy"
         }
       ],
       "forensicFlags": [
@@ -23739,6 +24450,14 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Antao Capital Partners",
+          "partner": "John Miller"
+        },
+        {
+          "firm": "Global Infrastructure",
+          "partner": "Robert Stewart"
+        },
+        {
           "firm": "Grow Together Salinas",
           "partner": "Christian Gammill"
         }
@@ -23824,8 +24543,8 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "HLM Investment",
-          "partner": "Enrico Picozza"
+          "firm": "Edison",
+          "partner": "Gregg Michaelson"
         }
       ],
       "forensicFlags": [
@@ -23985,6 +24704,10 @@
         {
           "firm": "SteelSky Ventures Dynasty",
           "partner": "Maria Toler"
+        },
+        {
+          "firm": "Distributed Ventures",
+          "partner": "Shawn Ellis"
         }
       ],
       "forensicFlags": [
@@ -24134,6 +24857,10 @@
         {
           "firm": "W Health Ventures",
           "partner": "Pankaj Jethwani"
+        },
+        {
+          "firm": "Sub-",
+          "partner": "Rajul Garg"
         }
       ],
       "forensicFlags": [
@@ -24229,7 +24956,7 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "Angular Ventures",
+          "firm": "Angular",
           "partner": "Gil Dibner"
         }
       ],
@@ -24386,8 +25113,16 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Institutional Venture",
+          "firm": "1869 Private Opportunities",
+          "partner": "Antoine Munfa"
+        },
+        {
+          "firm": "Blackstone Private Equity Strategies",
           "partner": "Eric Liaw"
+        },
+        {
+          "firm": "Sundance Capital Partners",
+          "partner": "Matthew Lynch"
         }
       ],
       "forensicFlags": [
@@ -24467,8 +25202,8 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Outsiders",
-          "partner": "Austin McChord"
+          "firm": "OUTSIDERS",
+          "partner": "Michael Fass"
         }
       ],
       "forensicFlags": [
@@ -24558,11 +25293,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Foundation Capital X Principals",
+          "firm": "Foundation Capital Leadership",
           "partner": "Charles Moldow"
         },
         {
-          "firm": "Fontes",
+          "firm": "QED",
           "partner": "Nigel Morris"
         }
       ],
@@ -24642,6 +25377,10 @@
         {
           "firm": "Gradient",
           "partner": "Darian Shirazi"
+        },
+        {
+          "firm": "Scale Venture",
+          "partner": "Alexander Niehenke"
         }
       ],
       "forensicFlags": [
@@ -24737,6 +25476,10 @@
         {
           "firm": "Waverley Capital",
           "partner": "Daniel Leff"
+        },
+        {
+          "firm": "Conifer Biomethanol",
+          "partner": "Nicholas Stork"
         }
       ],
       "forensicFlags": [
@@ -24826,8 +25569,8 @@
           "partner": "Maha Katabi"
         },
         {
-          "firm": "Vida",
-          "partner": "Rajul Jain"
+          "firm": "DEEPBLUE VALUE ADD",
+          "partner": "Ying Huang"
         }
       ],
       "forensicFlags": [
@@ -25439,6 +26182,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Battery",
+          "partner": "Marcus Ryu"
+        },
+        {
           "firm": "Steel Atlas",
           "partner": "Talal Attieh"
         }
@@ -25600,6 +26347,10 @@
         {
           "firm": "Left Lane Capital",
           "partner": "Harley Miller"
+        },
+        {
+          "firm": "PRYSM CAPITAL",
+          "partner": "Matthew Roberts"
         }
       ],
       "forensicFlags": [
@@ -25683,7 +26434,7 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "WGP Co-Invest",
+          "firm": "Wavecrest",
           "partner": "Deepak Sindwani"
         }
       ],
@@ -25870,6 +26621,10 @@
       "directorCount": 3,
       "officerCount": 3,
       "matchedVcs": [
+        {
+          "firm": "Icon",
+          "partner": "Joseph Horowitz"
+        },
         {
           "firm": "Teamworthy",
           "partner": "Thomas Lehrman"
@@ -26148,7 +26903,7 @@
           "partner": "Michael Jones"
         },
         {
-          "firm": "NEA Secondary",
+          "firm": "New Enterprise Associates 18",
           "partner": "Rick Yang"
         }
       ],
@@ -26242,8 +26997,12 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "U.S. Venture Partners",
+          "firm": "U.S. Venture",
           "partner": "Casey Tansey"
+        },
+        {
+          "firm": "First Encore Income",
+          "partner": "Brian Walsh"
         }
       ],
       "forensicFlags": [
@@ -26487,7 +27246,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Deviation Co-Invest LLC - Deviate",
+          "firm": "Deviation",
           "partner": "Dusan Perovic"
         }
       ],
@@ -26647,7 +27406,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "THIRD PRIME",
+          "firm": "KHC Partners",
           "partner": "Michael Kim"
         }
       ],
@@ -26724,11 +27483,15 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "NEA Secondary",
+          "firm": "New Enterprise Associates 18",
           "partner": "Ali Behbahani"
         },
         {
-          "firm": "THIRD PRIME",
+          "firm": "Versant Vantage",
+          "partner": "Carlo Rizzuto"
+        },
+        {
+          "firm": "KHC Partners",
           "partner": "Michael Kim"
         }
       ],
@@ -26802,11 +27565,15 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Footwork",
+          "firm": "Ares Pathfinder Core",
           "partner": "Michael Smith"
         },
         {
-          "firm": "Magnolia Opportunities LLC",
+          "firm": "Port 45",
+          "partner": "Andrew Montgomery"
+        },
+        {
+          "firm": "Coefficient Capital",
           "partner": "Andrew Goletka"
         }
       ],
@@ -26889,7 +27656,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "IE III Sense",
+          "firm": "Embark",
+          "partner": "Peter Lee"
+        },
+        {
+          "firm": "Innovation Endeavors",
           "partner": "Scott Brady"
         }
       ],
@@ -26957,7 +27728,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Positive Sum SR Holdings",
+          "firm": "Fundsmith Equity",
           "partner": "Robert Parker"
         }
       ],
@@ -27031,7 +27802,11 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "TRANSFORMATION CAPITAL CO-INVESTMENT",
+          "firm": "FirstMark Capital VI-F",
+          "partner": "Amish Jani"
+        },
+        {
+          "firm": "Transformation Capital",
           "partner": "Todd Cozzens"
         }
       ],
@@ -27120,6 +27895,10 @@
       "directorCount": 7,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "Qiming U.S. Healthcare",
+          "partner": "Anna French"
+        },
         {
           "firm": "venBio Global Strategic",
           "partner": "Richard Gaster"
@@ -27211,7 +27990,7 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "Type One X2",
+          "firm": "T1V Metis",
           "partner": "Tarek Waked"
         }
       ],
@@ -27296,7 +28075,11 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Lowercarbon Tesseract",
+          "firm": "Trinity Capital SBIC",
+          "partner": "Ian Pearce"
+        },
+        {
+          "firm": "Lowercarbon Q 10",
           "partner": "Clay Dumas"
         }
       ],
@@ -27437,6 +28220,10 @@
       "directorCount": 4,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "SFF Venture Partners",
+          "partner": "Mark Moore"
+        },
         {
           "firm": "Menlo",
           "partner": "Shawn Carolan"
@@ -27754,8 +28541,16 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "Great Hill Equity",
+          "partner": "Christopher Gaffney"
+        },
+        {
           "firm": "G2VP",
           "partner": "Zach Barasz"
+        },
+        {
+          "firm": "Scale Venture",
+          "partner": "Rory O'Driscoll"
         }
       ],
       "forensicFlags": [
@@ -27827,6 +28622,10 @@
       "directorCount": 3,
       "officerCount": 3,
       "matchedVcs": [
+        {
+          "firm": "Belvedere Strategic Capital",
+          "partner": "Ryan Sullivan"
+        },
         {
           "firm": "Curie Bio",
           "partner": "Alexis Borisy"
@@ -27993,6 +28792,10 @@
         {
           "firm": "SignalFire Eureka",
           "partner": "Ilya Kirnos"
+        },
+        {
+          "firm": "Ridgeview Asset",
+          "partner": "Michael Robinson"
         }
       ],
       "forensicFlags": [
@@ -28147,8 +28950,8 @@
       "officerCount": 6,
       "matchedVcs": [
         {
-          "firm": "Technology Impact",
-          "partner": "Dipender Saluja"
+          "firm": "Live Oak Edison",
+          "partner": "Richard Hendrix"
         }
       ],
       "forensicFlags": [
@@ -28330,6 +29133,10 @@
       "officerCount": 6,
       "matchedVcs": [
         {
+          "firm": "KKR FS Income Trust",
+          "partner": "Richard Goldstein"
+        },
+        {
           "firm": "ClearSky",
           "partner": "Alexander Weiss"
         }
@@ -28407,6 +29214,10 @@
       "directorCount": 8,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "RREEF America",
+          "partner": "Brian Smith"
+        },
         {
           "firm": "Vensana Capital",
           "partner": "Kirk Nielsen"
@@ -28486,7 +29297,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "F-LMA",
+          "firm": "Felicis",
           "partner": "Sundeep Peechu"
         }
       ],
@@ -28562,12 +29373,7 @@
       ],
       "directorCount": 14,
       "officerCount": 7,
-      "matchedVcs": [
-        {
-          "firm": "Valor Venture",
-          "partner": "Michael Nicklas"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -28655,12 +29461,7 @@
       ],
       "directorCount": 6,
       "officerCount": 2,
-      "matchedVcs": [
-        {
-          "firm": "Threshold",
-          "partner": "Josh Stein"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -28745,7 +29546,7 @@
           "partner": "Kristina Simmons"
         },
         {
-          "firm": "Deviation Co-Invest LLC - Deviate",
+          "firm": "Deviation",
           "partner": "Dusan Perovic"
         }
       ],
@@ -28834,6 +29635,10 @@
       "directorCount": 6,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "SV Life Sciences",
+          "partner": "Michael Ross"
+        },
         {
           "firm": "Dementia Discovery",
           "partner": "Laurence Barker"
@@ -29103,6 +29908,10 @@
         {
           "firm": "Aditum Bio",
           "partner": "Christian Klee"
+        },
+        {
+          "firm": "BCO IV Co-Investment Limited Partnership",
+          "partner": "Paul Johnson"
         }
       ],
       "forensicFlags": [
@@ -29179,12 +29988,12 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "U.S. Venture Partners",
+          "firm": "U.S. Venture",
           "partner": "Jonathan Root"
         },
         {
-          "firm": "Vensana Capital",
-          "partner": "Kirk Nielsen"
+          "firm": "Carlyle Aviation Partners",
+          "partner": "William Hoffman"
         }
       ],
       "forensicFlags": [
@@ -29277,6 +30086,10 @@
         {
           "firm": "Omega",
           "partner": "Otello Stampacchia"
+        },
+        {
+          "firm": "Atlas Venture",
+          "partner": "Jean-Francois Formela"
         }
       ],
       "forensicFlags": [
@@ -29351,12 +30164,7 @@
       ],
       "directorCount": 9,
       "officerCount": 2,
-      "matchedVcs": [
-        {
-          "firm": "NEA Secondary",
-          "partner": "Ali Behbahani"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -29615,6 +30423,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Battery Investment Partners",
+          "partner": "DHARMESH THAKKER"
+        },
+        {
           "firm": "Swift Ventures",
           "partner": "BRETT WILSON"
         },
@@ -29697,6 +30509,10 @@
         {
           "firm": "Obvious",
           "partner": "Andrew Beebe"
+        },
+        {
+          "firm": "PRELUDE CLIMATE",
+          "partner": "Gabriel Kra"
         }
       ],
       "forensicFlags": [
@@ -29785,12 +30601,8 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "Inspired Capital Sol",
+          "firm": "Inspired Capital",
           "partner": "Alexa von Tobel"
-        },
-        {
-          "firm": "Positive Sum SR Holdings",
-          "partner": "Robert Parker"
         }
       ],
       "forensicFlags": [
@@ -29868,7 +30680,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "NVP Capital",
+          "firm": "Newark Venture Partners",
           "partner": "Daniel Borok"
         }
       ],
@@ -29946,7 +30758,11 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "U.S. Venture Partners",
+          "firm": "OUP IV AFF Partnership",
+          "partner": "William Harrington"
+        },
+        {
+          "firm": "U.S. Venture",
           "partner": "Casey Tansey"
         }
       ],
@@ -30099,7 +30915,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "U.S. Venture Partners",
+          "firm": "U.S. Venture",
           "partner": "Casey Tansey"
         }
       ],
@@ -30425,7 +31241,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "NFX SL Advantage",
+          "firm": "NFX Capital",
           "partner": "Pete Flint"
         }
       ],
@@ -30509,6 +31325,10 @@
       "directorCount": 6,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "FirstMark Capital VI-F",
+          "partner": "Richard Heitzmann"
+        },
         {
           "firm": "Companyon Ventures",
           "partner": "Thomas Lazay"
@@ -30597,7 +31417,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Bios 2024 Co-Invest",
+          "firm": "BIOS SIRPant",
           "partner": "Aaron Fletcher"
         }
       ],
@@ -30780,7 +31600,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Onward",
+          "firm": "ACE Redpoint",
           "partner": "David Yuan"
         }
       ],
@@ -30862,6 +31682,10 @@
         {
           "firm": "Matter Venture Partners",
           "partner": "Wen Hsieh"
+        },
+        {
+          "firm": "FF VITALITY VENTURES",
+          "partner": "Antonio Ruiz-Gimenez"
         }
       ],
       "forensicFlags": [
@@ -30944,6 +31768,10 @@
       "directorCount": 6,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "Innovius Capital Procyon",
+          "partner": "Justin Moore"
+        },
         {
           "firm": "Underscore.VC",
           "partner": "James Orsillo"
@@ -31030,7 +31858,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Point 406 Ventures Opportunities",
+          "firm": "Point 406",
           "partner": "Payal Divakaran"
         }
       ],
@@ -31201,7 +32029,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Tribe Capital AI",
+          "firm": "Tribe Capital V, LLC",
           "partner": "Arjun Sethi"
         }
       ],
@@ -31438,11 +32266,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Playground Genesis",
+          "firm": "Playground",
           "partner": "Pat Gelsinger"
         },
         {
-          "firm": "Playground",
+          "firm": "Playground Helix",
           "partner": "Peter Barrett"
         }
       ],
@@ -31710,12 +32538,7 @@
       ],
       "directorCount": 6,
       "officerCount": 2,
-      "matchedVcs": [
-        {
-          "firm": "G2VP",
-          "partner": "David Mount"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -32369,12 +33192,7 @@
       ],
       "directorCount": 7,
       "officerCount": 2,
-      "matchedVcs": [
-        {
-          "firm": "EQUITAGE VENTURES",
-          "partner": "Russell Hirsch"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -32454,11 +33272,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Goodwater Pacific",
+          "firm": "Goodwater Infinity Affiliates",
           "partner": "Chi-Hua Chien"
         },
         {
-          "firm": "GC Strategic",
+          "firm": "Greycroft",
           "partner": "Dana Settle"
         }
       ],
@@ -32540,6 +33358,10 @@
         {
           "firm": "Polaris",
           "partner": "Alexandra Cantley"
+        },
+        {
+          "firm": "Qiming U.S. Healthcare",
+          "partner": "Anna French"
         }
       ],
       "forensicFlags": [
@@ -32721,7 +33543,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "U.S. Venture Partners",
+          "firm": "U.S. Venture",
           "partner": "Casey Tansey"
         }
       ],
@@ -32957,16 +33779,16 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "645 Ventures",
+          "partner": "Nnamdi Okike"
+        },
+        {
           "firm": "Centana",
           "partner": "Matthew Alfieri"
         },
         {
           "firm": "Gluon Subatomic",
           "partner": "Robert Reid"
-        },
-        {
-          "firm": "Fermion",
-          "partner": "Rob Reid"
         }
       ],
       "forensicFlags": [
@@ -33058,6 +33880,10 @@
         {
           "firm": "Accel 17",
           "partner": "Amit Kumar"
+        },
+        {
+          "firm": "Cypress Vieux Investors",
+          "partner": "Andrew Adams"
         }
       ],
       "forensicFlags": [
@@ -33388,6 +34214,10 @@
       "directorCount": 6,
       "officerCount": 2,
       "matchedVcs": [
+        {
+          "firm": "Recharge Thematic",
+          "partner": "JUSTIN SMITH"
+        },
         {
           "firm": "TTV",
           "partner": "SEAN BANKS"
@@ -33722,6 +34552,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "CRAFT VENTURES",
+          "partner": "David Sacks"
+        },
+        {
           "firm": "Neotribe",
           "partner": "Krishna Kolluri"
         }
@@ -33807,6 +34641,14 @@
         {
           "firm": "Solas Tvardi Sidecar",
           "partner": "David Adair"
+        },
+        {
+          "firm": "Solas BioVentures",
+          "partner": "Michael Hoey"
+        },
+        {
+          "firm": "Arboretum",
+          "partner": "Jan Garfinkle"
         }
       ],
       "forensicFlags": [
@@ -33902,6 +34744,10 @@
         {
           "firm": "Addition Five Partners",
           "partner": "Lee Fixel"
+        },
+        {
+          "firm": "Redpoint",
+          "partner": "Annie Kadavy"
         },
         {
           "firm": "JUXTAPOSE",
@@ -34154,7 +35000,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Bios 2024 Co-Invest",
+          "firm": "BIOS SIRPant",
           "partner": "Aaron Fletcher"
         }
       ],
@@ -34237,12 +35083,7 @@
       ],
       "directorCount": 8,
       "officerCount": 4,
-      "matchedVcs": [
-        {
-          "firm": "Atlas Venture",
-          "partner": "David Grayzel"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -34565,6 +35406,10 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "CONCENTRIC",
+          "partner": "Matthew Young"
+        },
+        {
           "firm": "Ascenta Capital",
           "partner": "Evan Rachlin"
         }
@@ -34648,7 +35493,11 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "U.S. Venture Partners",
+          "firm": "Treo",
+          "partner": "Brad Vale"
+        },
+        {
+          "firm": "U.S. Venture",
           "partner": "Casey Tansey"
         }
       ],
@@ -34726,7 +35575,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Techstars Boulder",
+          "firm": "Seedbrite Venture",
           "partner": "David Cohen"
         }
       ],
@@ -34883,7 +35732,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "NEA Secondary",
+          "firm": "New Enterprise Associates 18",
           "partner": "Edward Mathers"
         }
       ],
@@ -34963,7 +35812,7 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "NEA Secondary",
+          "firm": "New Enterprise Associates 18",
           "partner": "Edward Mathers"
         }
       ],
@@ -35126,6 +35975,10 @@
         {
           "firm": "Red Glass",
           "partner": "Bilal Zuberi"
+        },
+        {
+          "firm": "Energize Ventures",
+          "partner": "Juan Muldoon"
         }
       ],
       "forensicFlags": [
@@ -35936,12 +36789,7 @@
       ],
       "directorCount": 7,
       "officerCount": 4,
-      "matchedVcs": [
-        {
-          "firm": "Vida",
-          "partner": "Brian Goodman"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "STALLED_ROUND",
@@ -36094,12 +36942,7 @@
       ],
       "directorCount": 7,
       "officerCount": 2,
-      "matchedVcs": [
-        {
-          "firm": "A-Star",
-          "partner": "Gautam Gupta"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -36429,12 +37272,7 @@
       ],
       "directorCount": 7,
       "officerCount": 3,
-      "matchedVcs": [
-        {
-          "firm": "VIKASA Clean Energy",
-          "partner": "Roshen Pujari"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "STALLED_ROUND",
@@ -36751,6 +37589,10 @@
       "directorCount": 6,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "Sands Capital Global Venture",
+          "partner": "Ian Ratcliffe"
+        },
         {
           "firm": "First Spark Opportunities",
           "partner": "Manish Kothari"
@@ -37117,16 +37959,7 @@
       ],
       "directorCount": 7,
       "officerCount": 3,
-      "matchedVcs": [
-        {
-          "firm": "Khosla",
-          "partner": "Vinod Khosla"
-        },
-        {
-          "firm": "NSV",
-          "partner": "Somu Subramaniam"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -37389,12 +38222,12 @@
       "officerCount": 5,
       "matchedVcs": [
         {
-          "firm": "Ballistic Ventures",
+          "firm": "Ballistic",
           "partner": "Jacob Seid"
         },
         {
-          "firm": "Accel",
-          "partner": "Ping Li"
+          "firm": "Ballistic Ventures",
+          "partner": "Kevin Mandia"
         }
       ],
       "forensicFlags": [
@@ -37602,12 +38435,7 @@
       ],
       "directorCount": 7,
       "officerCount": 1,
-      "matchedVcs": [
-        {
-          "firm": "Khosla",
-          "partner": "Vinod Khosla"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -37680,7 +38508,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "First Round Capital X Partners",
+          "firm": "First Round Capital",
           "partner": "William Trenchard"
         }
       ],
@@ -37947,7 +38775,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "HCM S14A",
+          "firm": "HCM",
           "partner": "Armaan Ali"
         }
       ],
@@ -38103,6 +38931,10 @@
       "officerCount": 1,
       "matchedVcs": [
         {
+          "firm": "Canapi Ventures SBIC",
+          "partner": "Neil Underwood"
+        },
+        {
           "firm": "Red Cell Incubation",
           "partner": "Roger Ferguson"
         }
@@ -38201,6 +39033,14 @@
         {
           "firm": "Upfront Secondary",
           "partner": "Mark Suster"
+        },
+        {
+          "firm": "VALOR EQUITY",
+          "partner": "Vivek Pattipati"
+        },
+        {
+          "firm": "RWC European Focus",
+          "partner": "Michael Bishop"
         }
       ],
       "forensicFlags": [
@@ -38275,12 +39115,7 @@
       ],
       "directorCount": 8,
       "officerCount": 5,
-      "matchedVcs": [
-        {
-          "firm": "Future Ventures Side",
-          "partner": "Maryanna Saenko"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -38351,7 +39186,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Costanoa Ascent",
+          "firm": "Costanoa",
           "partner": "Gregory Sands"
         }
       ],
@@ -38438,6 +39273,10 @@
       "directorCount": 6,
       "officerCount": 3,
       "matchedVcs": [
+        {
+          "firm": "FPV",
+          "partner": "Pegah Ebrahimi"
+        },
         {
           "firm": "Playground",
           "partner": "Jory Bell"
@@ -38602,7 +39441,11 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Longitude 103.8 East",
+          "firm": "Advantage Capital Solar",
+          "partner": "Michael Johnson"
+        },
+        {
+          "firm": "Longitude Prime",
           "partner": "Patrick Enright"
         }
       ],
@@ -38752,7 +39595,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Nextech VIII SCSP",
+          "firm": "Nextech VII Oncology SCSp",
           "partner": "Thilo Schroeder"
         }
       ],
@@ -38840,11 +39683,11 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "Decisive Point - Radiant Industries",
+          "firm": "DECISIVE POINT VENTURES",
           "partner": "Andrew Price"
         },
         {
-          "firm": "DECISIVE POINT VENTURES",
+          "firm": "Decisive Point - Radiant Industries",
           "partner": "Thomas Hendrix"
         }
       ],
@@ -39007,7 +39850,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "WH STRATEGIC OPPORTUNITIES",
+          "firm": "WH Strategic Opportunities",
           "partner": "Mina Faltas"
         }
       ],
@@ -39183,6 +40026,10 @@
         {
           "firm": "Third Rock",
           "partner": "Reid Huber"
+        },
+        {
+          "firm": "OrbiMed Private Investments",
+          "partner": "Peter Thompson"
         }
       ],
       "forensicFlags": [
@@ -39343,7 +40190,7 @@
       "officerCount": 5,
       "matchedVcs": [
         {
-          "firm": "Spark Capital Founders'",
+          "firm": "Spark Capital",
           "partner": "Nabeel Hyatt"
         }
       ],
@@ -39428,7 +40275,15 @@
       "officerCount": 7,
       "matchedVcs": [
         {
-          "firm": "U.S. Venture Partners",
+          "firm": "IHP",
+          "partner": "Ariella Golomb"
+        },
+        {
+          "firm": "Antao Capital Partners",
+          "partner": "John Miller"
+        },
+        {
+          "firm": "U.S. Venture",
           "partner": "Jonathan Root"
         }
       ],
@@ -39518,7 +40373,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Longitude 103.8 East",
+          "firm": "Longitude Prime",
           "partner": "Patrick Enright"
         }
       ],
@@ -39693,8 +40548,8 @@
       "officerCount": 5,
       "matchedVcs": [
         {
-          "firm": "Overlook Capital",
-          "partner": "Eric Scott"
+          "firm": "Excolere Equity Partners",
+          "partner": "Anthony Miller"
         }
       ],
       "forensicFlags": [
@@ -40050,6 +40905,10 @@
         {
           "firm": "Ridgeline Ventures",
           "partner": "Ryan Clinton"
+        },
+        {
+          "firm": "Wishbone International Partners",
+          "partner": "John Harris"
         }
       ],
       "forensicFlags": [
@@ -40241,7 +41100,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Amity DL",
+          "firm": "Amity Venture",
           "partner": "Charles Reim"
         },
         {
@@ -40330,12 +41189,7 @@
       ],
       "directorCount": 7,
       "officerCount": 4,
-      "matchedVcs": [
-        {
-          "firm": "Ascii Ventures",
-          "partner": "Brian Wong"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -40600,6 +41454,10 @@
         {
           "firm": "ACTIVATE CAPITAL",
           "partner": "David Lincoln"
+        },
+        {
+          "firm": "EIP Deep Decarbonization Frontier",
+          "partner": "Sameer Reddy"
         }
       ],
       "forensicFlags": [
@@ -40851,7 +41709,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "ARTIS",
+          "firm": "Artis TechBio",
           "partner": "Stuart Peterson"
         }
       ],
@@ -41120,7 +41978,19 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Smart Society Ventures",
+          "firm": "Ember Infrastructure",
+          "partner": "Bob Kelly"
+        },
+        {
+          "firm": "USB Focus",
+          "partner": "Caleb Powers"
+        },
+        {
+          "firm": "Ember OS2",
+          "partner": "Elena Savostianova"
+        },
+        {
+          "firm": "BCP Blitz",
           "partner": "Brynne Kennedy"
         }
       ],
@@ -41203,8 +42073,16 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "U.S. Venture Partners",
+          "firm": "U.S. Venture",
           "partner": "Jonathan Root"
+        },
+        {
+          "firm": "RiverVest Venture",
+          "partner": "Niall O'Donnell"
+        },
+        {
+          "firm": "OrbiMed Private Investments",
+          "partner": "Peter Thompson"
         }
       ],
       "forensicFlags": [
@@ -41373,6 +42251,10 @@
       "directorCount": 7,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "Voyager Capital",
+          "partner": "Erik Benson"
+        },
         {
           "firm": "Sozo",
           "partner": "Robert Freelen"
@@ -41555,6 +42437,10 @@
         {
           "firm": "ViDi",
           "partner": "Tom Moss"
+        },
+        {
+          "firm": "Turtle Creek Equity",
+          "partner": "Jeffrey Cole"
         }
       ],
       "forensicFlags": [
@@ -41640,6 +42526,10 @@
         {
           "firm": "LumaBio",
           "partner": "Themasap Khan"
+        },
+        {
+          "firm": "Apollo Health Ventures US",
+          "partner": "Nils Regge"
         }
       ],
       "forensicFlags": [
@@ -41726,12 +42616,7 @@
       ],
       "directorCount": 12,
       "officerCount": 3,
-      "matchedVcs": [
-        {
-          "firm": "THIRD PRIME",
-          "partner": "Michael Kim"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -41887,7 +42772,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Siddhi FoodTech Scout",
+          "firm": "Siddhi Capital",
           "partner": "Steven Finn"
         }
       ],
@@ -42062,12 +42947,12 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Volta MNL Co-Investment",
-          "partner": "Jeffrey Chamberlain"
+          "firm": "Anzu Industrial Capital",
+          "partner": "David Seldin"
         },
         {
-          "firm": "Material Impact",
-          "partner": "Adam Sharkawy"
+          "firm": "Volta Energy Storage",
+          "partner": "Jeffrey Chamberlain"
         }
       ],
       "forensicFlags": [
@@ -42149,7 +43034,7 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "Longitude 103.8 East",
+          "firm": "Longitude Prime",
           "partner": "PATRICK ENRIGHT"
         }
       ],
@@ -42232,12 +43117,8 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Longitude 103.8 East",
+          "firm": "Longitude Prime",
           "partner": "Patrick Enright"
-        },
-        {
-          "firm": "Sofinnova Venture",
-          "partner": "James Healy"
         }
       ],
       "forensicFlags": [
@@ -42315,6 +43196,10 @@
       "directorCount": 6,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "WestCap Strategic Operator",
+          "partner": "Allen Mask"
+        },
         {
           "firm": "Streamlined",
           "partner": "Ullas Naik"
@@ -42616,8 +43501,12 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Spark Capital Founders'",
+          "firm": "Spark Capital",
           "partner": "Nabeel Hyatt"
+        },
+        {
+          "firm": "Tasseo Consumer",
+          "partner": "Daniel Gross"
         }
       ],
       "forensicFlags": [
@@ -42844,8 +43733,16 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "CV Opportunities",
+          "firm": "SemperVirens Capital",
+          "partner": "S. Honig"
+        },
+        {
+          "firm": "Commerce",
           "partner": "Daniel Rosen"
+        },
+        {
+          "firm": "Westlake BioPartners",
+          "partner": "Sean Harper"
         }
       ],
       "forensicFlags": [
@@ -43014,10 +43911,6 @@
         {
           "firm": "Decheng Capital Global Life Sciences",
           "partner": "Xiangmin Cui"
-        },
-        {
-          "firm": "venBio Global Strategic",
-          "partner": "Yvonne Yamanaka"
         }
       ],
       "forensicFlags": [
@@ -43104,7 +43997,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Lowercarbon Tesseract",
+          "firm": "Lowercarbon Q 10",
           "partner": "Clay Dumas"
         }
       ],
@@ -43263,12 +44156,7 @@
       ],
       "directorCount": 6,
       "officerCount": 3,
-      "matchedVcs": [
-        {
-          "firm": "NEA Secondary",
-          "partner": "Edward Mathers"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -43850,7 +44738,12 @@
       ],
       "directorCount": 5,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "GTCR STRATEGIC",
+          "partner": "Mark Anderson"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -44210,7 +45103,12 @@
       ],
       "directorCount": 7,
       "officerCount": 1,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Institutional Cash",
+          "partner": "Tom McGrath"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -44660,7 +45558,12 @@
       ],
       "directorCount": 15,
       "officerCount": 7,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Mangrove VI (SCA), RAIF",
+          "partner": "Mark Tluszcz"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -44750,7 +45653,16 @@
       ],
       "directorCount": 6,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Qiming U.S. Healthcare",
+          "partner": "Colin Walsh"
+        },
+        {
+          "firm": "Davidson Kempner Opportunities",
+          "partner": "James Li"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "STALLED_ROUND",
@@ -44991,7 +45903,12 @@
       ],
       "directorCount": 7,
       "officerCount": 1,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Battery",
+          "partner": "Michael Brown"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -45085,7 +46002,12 @@
       ],
       "directorCount": 7,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Versant Vantage",
+          "partner": "Clare Ozawa"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -45292,7 +46214,12 @@
       ],
       "directorCount": 5,
       "officerCount": 3,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "CerraCap",
+          "partner": "Saurabh Ranjan"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -45545,7 +46472,12 @@
       ],
       "directorCount": 9,
       "officerCount": 8,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "RiverVest Venture",
+          "partner": "Niall O'Donnell"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -45620,7 +46552,16 @@
       ],
       "directorCount": 6,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Beckett Industries CPG",
+          "partner": "GREG CLARK"
+        },
+        {
+          "firm": "Pacific Southwest Note",
+          "partner": "EDWARD BROWN"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "STALLED_ROUND",
@@ -46108,7 +47049,12 @@
       ],
       "directorCount": 7,
       "officerCount": 3,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "BH Capital",
+          "partner": "Phillip Williams"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -46495,7 +47441,12 @@
       ],
       "directorCount": 7,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "JAZZ Human Performance",
+          "partner": "Andrew Firlik"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -46648,7 +47599,16 @@
       ],
       "directorCount": 7,
       "officerCount": 1,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "SWaN Hospitality 4",
+          "partner": "Fredrick Schaufeld"
+        },
+        {
+          "firm": "Rez Gap Plus",
+          "partner": "Paul Brown"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -46726,7 +47686,12 @@
       ],
       "directorCount": 12,
       "officerCount": 9,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Mass General Brigham",
+          "partner": "Meredith Fisher"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INSIDER_CASHOUT",
@@ -46811,7 +47776,12 @@
       ],
       "directorCount": 4,
       "officerCount": 1,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Trella",
+          "partner": "David Lin"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "STALLED_ROUND",
@@ -47063,7 +48033,12 @@
       ],
       "directorCount": 13,
       "officerCount": 12,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "HarbourVest",
+          "partner": "John Morris"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -47387,7 +48362,20 @@
       ],
       "directorCount": 6,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "WestCap Strategic Operator",
+          "partner": "Allen Mask"
+        },
+        {
+          "firm": "2xN Venture",
+          "partner": "Lars Fjeldsoe-Nielsen"
+        },
+        {
+          "firm": "Horizon Capital",
+          "partner": "Dmytro Boroday"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -47716,7 +48704,12 @@
       ],
       "directorCount": 4,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "BH3 Heritage FV",
+          "partner": "Eric Edidin"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INSIDER_CASHOUT",
@@ -47806,7 +48799,12 @@
       ],
       "directorCount": 9,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "AI2 INCUBATOR EQUITIES",
+          "partner": "Matt McIlwain"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -47893,7 +48891,12 @@
       ],
       "directorCount": 10,
       "officerCount": 9,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "RRE",
+          "partner": "William Porteous"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -48132,7 +49135,12 @@
       ],
       "directorCount": 6,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Battery Investment Partners",
+          "partner": "Dharmesh Thakker"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -48446,7 +49454,16 @@
       ],
       "directorCount": 7,
       "officerCount": 3,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "NB Capital Solutions",
+          "partner": "Michael Kramer"
+        },
+        {
+          "firm": "OrbiMed Private Investments",
+          "partner": "David Bonita"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "STALLED_ROUND",
@@ -48672,7 +49689,12 @@
       ],
       "directorCount": 4,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "JAM ABL Space Target",
+          "partner": "Justin Mateen"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -48755,7 +49777,12 @@
       ],
       "directorCount": 4,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Frontier",
+          "partner": "Gilman Louie"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -49003,7 +50030,12 @@
       ],
       "directorCount": 13,
       "officerCount": 8,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Keyframe Terawatt Propco Coinvest",
+          "partner": "John Rapaport"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -49519,6 +50551,10 @@
       "officerCount": 8,
       "matchedVcs": [
         {
+          "firm": "Battery",
+          "partner": "Michael Brown"
+        },
+        {
           "firm": "Caffeinated Capital",
           "partner": "Raymond Tonsing"
         }
@@ -49708,6 +50744,10 @@
         {
           "firm": "VXI Capital",
           "partner": "Orin Hoffman"
+        },
+        {
+          "firm": "High Yield Bond Core",
+          "partner": "Thomas O'Neill"
         }
       ],
       "forensicFlags": [
@@ -49872,6 +50912,10 @@
       "directorCount": 9,
       "officerCount": 1,
       "matchedVcs": [
+        {
+          "firm": "All Tides Capital",
+          "partner": "John Martin"
+        },
         {
           "firm": "RA Capital Planetary Health",
           "partner": "Rajeev Shah"
@@ -50155,6 +51199,10 @@
           "partner": "Fred Cohen"
         },
         {
+          "firm": "Fruition Capital",
+          "partner": "Jason Ehrlich"
+        },
+        {
           "firm": "ARCH Venture",
           "partner": "Paul Berns"
         }
@@ -50236,12 +51284,7 @@
       ],
       "directorCount": 10,
       "officerCount": 5,
-      "matchedVcs": [
-        {
-          "firm": "Elephant",
-          "partner": "Jeremiah Daly"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -50437,7 +51480,7 @@
       "officerCount": 5,
       "matchedVcs": [
         {
-          "firm": "Deviation Co-Invest LLC - Deviate",
+          "firm": "Deviation",
           "partner": "Colin Beirne"
         }
       ],
@@ -50579,16 +51622,7 @@
       ],
       "directorCount": 8,
       "officerCount": 8,
-      "matchedVcs": [
-        {
-          "firm": "NightDragon",
-          "partner": "David DeWalt"
-        },
-        {
-          "firm": "Razor's Edge",
-          "partner": "Mark Spoto"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -50662,6 +51696,10 @@
       "directorCount": 33,
       "officerCount": 25,
       "matchedVcs": [
+        {
+          "firm": "LionTree GL",
+          "partner": "Georg Krause-Vilmar"
+        },
         {
           "firm": "Polaris",
           "partner": "Amy Schulman"
@@ -50765,7 +51803,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Khosla",
+          "firm": "Khosla Ventures",
           "partner": "Samir Kaul"
         }
       ],
@@ -50853,12 +51891,7 @@
       ],
       "directorCount": 8,
       "officerCount": 2,
-      "matchedVcs": [
-        {
-          "firm": "Alethia",
-          "partner": "Michael Warren"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -50938,8 +51971,8 @@
       "officerCount": 9,
       "matchedVcs": [
         {
-          "firm": "SR One Capital",
-          "partner": "Simeon George"
+          "firm": "OrbiMed Asia",
+          "partner": "Carl Gordon"
         }
       ],
       "forensicFlags": [
@@ -51021,12 +52054,7 @@
       ],
       "directorCount": 12,
       "officerCount": 4,
-      "matchedVcs": [
-        {
-          "firm": "ARCH Venture",
-          "partner": "Paul Berns"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -51206,8 +52234,12 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "IE III Sense",
+          "firm": "Innovation Endeavors",
           "partner": "Dror Berman"
+        },
+        {
+          "firm": "Foresite Capital",
+          "partner": "James Tananbaum"
         }
       ],
       "forensicFlags": [
@@ -51369,8 +52401,8 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "Dimension Capital",
-          "partner": "Nan Li"
+          "firm": "OrbiMed Asia",
+          "partner": "Carl Gordon"
         }
       ],
       "forensicFlags": [
@@ -51542,12 +52574,7 @@
       ],
       "directorCount": 9,
       "officerCount": 3,
-      "matchedVcs": [
-        {
-          "firm": "Navitas Capital Co-Invest III-A",
-          "partner": "Louis Schotsky"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -51879,12 +52906,7 @@
       ],
       "directorCount": 9,
       "officerCount": 4,
-      "matchedVcs": [
-        {
-          "firm": "Spark Capital",
-          "partner": "Santo Politi"
-        }
-      ],
+      "matchedVcs": [],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -52065,8 +53087,8 @@
           "partner": "Evan Rachlin"
         },
         {
-          "firm": "NEA Secondary",
-          "partner": "Edward Mathers"
+          "firm": "GU Capital",
+          "partner": "Daniel Lynch"
         }
       ],
       "forensicFlags": [
@@ -52147,6 +53169,10 @@
       "directorCount": 7,
       "officerCount": 3,
       "matchedVcs": [
+        {
+          "firm": "Canary Energy Partners",
+          "partner": "Mark Watson"
+        },
         {
           "firm": "Cottonwood Technology",
           "partner": "David Blivin"
@@ -52319,7 +53345,12 @@
       ],
       "directorCount": 6,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Atreides Special Circumstances",
+          "partner": "Gavin Baker"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -52656,7 +53687,16 @@
       ],
       "directorCount": 8,
       "officerCount": 4,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "MB Capital",
+          "partner": "Kenneth Smith"
+        },
+        {
+          "firm": "Airbus Ventures",
+          "partner": "Thomas D'Halluin"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -53275,7 +54315,12 @@
       ],
       "directorCount": 4,
       "officerCount": 2,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Poseidon Co-Investment Holdings",
+          "partner": "Howard Morgan"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INVESTOR_BOARD",
@@ -54109,7 +55154,16 @@
       ],
       "directorCount": 9,
       "officerCount": 5,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Berkshire Digital Infrastructure",
+          "partner": "John Kelly"
+        },
+        {
+          "firm": "ANSUZ CYBER SECURITY",
+          "partner": "Jonathan Bates"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INSIDER_CASHOUT",
@@ -54617,7 +55671,12 @@
       ],
       "directorCount": 11,
       "officerCount": 8,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Foresite Capital",
+          "partner": "James Tananbaum"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -54851,7 +55910,7 @@
       "officerCount": 6,
       "matchedVcs": [
         {
-          "firm": "Khosla",
+          "firm": "Khosla Ventures",
           "partner": "Samir Kaul"
         }
       ],
@@ -54939,8 +55998,12 @@
       "officerCount": 4,
       "matchedVcs": [
         {
-          "firm": "NEA Secondary",
+          "firm": "New Enterprise Associates 18",
           "partner": "Mohamad Makhzoumi"
+        },
+        {
+          "firm": "Builders VC Entrepreneurs",
+          "partner": "Amit Mehta"
         }
       ],
       "forensicFlags": [],
@@ -55016,7 +56079,16 @@
       ],
       "directorCount": 10,
       "officerCount": 6,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Poseidon Co-Investment Holdings",
+          "partner": "Howard Morgan"
+        },
+        {
+          "firm": "Steadview Targeted",
+          "partner": "Ravi Mehta"
+        }
+      ],
       "forensicFlags": [],
       "notes": [],
       "hasBridgeDebt": false,
@@ -55417,7 +56489,7 @@
       "officerCount": 1,
       "matchedVcs": [
         {
-          "firm": "Parkway Co-Investment 12 (Figure",
+          "firm": "Parkway",
           "partner": "Jesse Coors-Blankenship"
         }
       ],
@@ -55586,6 +56658,10 @@
       "directorCount": 16,
       "officerCount": 16,
       "matchedVcs": [
+        {
+          "firm": "BGH Capital - Apple Co-Investment Trust No.2",
+          "partner": "Benjamin Gray"
+        },
         {
           "firm": "Blockchain Coinvestors",
           "partner": "Alison Davis"
@@ -55869,8 +56945,12 @@
       "officerCount": 5,
       "matchedVcs": [
         {
-          "firm": "Hyperplane",
+          "firm": "Hyperplane Opportunities",
           "partner": "John Murphy"
+        },
+        {
+          "firm": "FSN Capital Compass I Invest",
+          "partner": "Christopher Clark"
         }
       ],
       "forensicFlags": [
@@ -56032,6 +57112,10 @@
         {
           "firm": "Alt Capital",
           "partner": "Jack Altman"
+        },
+        {
+          "firm": "Paradigm Green Fortitudo",
+          "partner": "Alana Palmedo"
         }
       ],
       "forensicFlags": [
@@ -56134,6 +57218,14 @@
       "officerCount": 2,
       "matchedVcs": [
         {
+          "firm": "WovenEarth",
+          "partner": "Jane Woodward"
+        },
+        {
+          "firm": "IIF TAX-EXEMPT HEDGED",
+          "partner": "Anne Cleary"
+        },
+        {
           "firm": "Technology Impact",
           "partner": "Ion Yadigaroglu"
         }
@@ -56235,7 +57327,11 @@
           "partner": "Lee Shapiro"
         },
         {
-          "firm": "GC Venture XII (A)",
+          "firm": "General Catalyst Group X - Health Assurance",
+          "partner": "Holly Maloney"
+        },
+        {
+          "firm": "GC Venture XII (A-II)",
           "partner": "Hemant Taneja"
         }
       ],
@@ -56315,6 +57411,10 @@
         {
           "firm": "ARCH Venture",
           "partner": "Kristina Burow"
+        },
+        {
+          "firm": "OrbiMed Private Investments",
+          "partner": "David Bonita"
         }
       ],
       "forensicFlags": [
@@ -56881,7 +57981,12 @@
       ],
       "directorCount": 17,
       "officerCount": 13,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Alerce Medical Technology Partners",
+          "partner": "Muneer Satter"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "STALLED_ROUND",
@@ -56966,7 +58071,12 @@
       ],
       "directorCount": 10,
       "officerCount": 5,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "270 Healthcare",
+          "partner": "Gaurav Gupta"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -57151,7 +58261,12 @@
       ],
       "directorCount": 23,
       "officerCount": 9,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "QS Capital Strategies",
+          "partner": "Charles Davis"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "REBRAND",
@@ -57496,7 +58611,12 @@
       ],
       "directorCount": 5,
       "officerCount": 5,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Quad-C",
+          "partner": "Stephen Burns"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -58227,7 +59347,7 @@
       "officerCount": 3,
       "matchedVcs": [
         {
-          "firm": "Khosla",
+          "firm": "Founders",
           "partner": "Keith Rabois"
         }
       ],
@@ -58333,7 +59453,7 @@
       "officerCount": 2,
       "matchedVcs": [
         {
-          "firm": "GC Venture XII (A)",
+          "firm": "General Catalyst Group X - Health Assurance",
           "partner": "Hemant Taneja"
         }
       ],
@@ -58702,7 +59822,12 @@
       ],
       "directorCount": 22,
       "officerCount": 5,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "New Enterprise Associates 18",
+          "partner": "Peter Sonsini"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -59144,7 +60269,12 @@
       ],
       "directorCount": 11,
       "officerCount": 5,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "TPG",
+          "partner": "Matthew White"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "LATE_FILING",
@@ -59309,7 +60439,12 @@
       ],
       "directorCount": 9,
       "officerCount": 7,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "LACM World Small Cap Equity",
+          "partner": "Jennifer Pepin"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -59474,7 +60609,12 @@
       ],
       "directorCount": 9,
       "officerCount": 11,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Lido Colossus Private Equity",
+          "partner": "Jason Lee"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "INSIDER_CASHOUT",
@@ -59702,7 +60842,12 @@
       ],
       "directorCount": 6,
       "officerCount": 3,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "Eldridge GP1 Strategic Equity",
+          "partner": "Anthony Minella"
+        }
+      ],
       "forensicFlags": [
         {
           "code": "BROKER_FEES",
@@ -59877,7 +61022,12 @@
       ],
       "directorCount": 7,
       "officerCount": 5,
-      "matchedVcs": [],
+      "matchedVcs": [
+        {
+          "firm": "BOND",
+          "partner": "Jay Simons"
+        }
+      ],
       "forensicFlags": [],
       "notes": [],
       "hasBridgeDebt": false,
