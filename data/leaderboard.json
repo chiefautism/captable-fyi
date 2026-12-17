@@ -1,0 +1,3607 @@
+{
+  "source": "SEC DERA Form D Bulk Datasets (2026 Q2 + 2026 Q3)",
+  "updatedAt": "2026-12-17T00:10:20.074Z",
+  "totalCaliforniaCorporationsFound": 317,
+  "companies": [
+    {
+      "label": "Labs Companies",
+      "entityName": "Labs Companies, Inc.",
+      "cik": "2064977",
+      "jurisdiction": "DELAWARE",
+      "location": "BEVERLY HILLS, CA",
+      "industry": "Other Technology",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "04-SEP-2026",
+      "totalSecDisclosed": 5000000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2064977/000206497726000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "04-S",
+          "date": "04-SEP-2026",
+          "form": "D",
+          "amount": 5000000000,
+          "sold": 1500000,
+          "offering": 5000000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2064977/000206497726000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Databricks",
+      "entityName": "Databricks, Inc.",
+      "cik": "1587468",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 136,
+      "filingsCount": 1,
+      "latestFilingDate": "27-AUG-2026",
+      "totalSecDisclosed": 5000000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "27-A",
+          "date": "27-AUG-2026",
+          "form": "D",
+          "amount": 5000000000,
+          "sold": 4999997255,
+          "offering": 5000000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Baseten Labs",
+      "entityName": "Baseten Labs, Inc.",
+      "cik": "1865393",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 41,
+      "filingsCount": 1,
+      "latestFilingDate": "30-JUN-2026",
+      "totalSecDisclosed": 1499995892,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1865393/000186539326000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "30-J",
+          "date": "30-JUN-2026",
+          "form": "D",
+          "amount": 1499995892,
+          "sold": 1096448855,
+          "offering": 1499995892,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1865393/000186539326000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Castelion",
+      "entityName": "Castelion Corp",
+      "cik": "1973707",
+      "jurisdiction": "DELAWARE",
+      "location": "Torrance, CA",
+      "industry": "Other Technology",
+      "investors": 17,
+      "filingsCount": 1,
+      "latestFilingDate": "28-AUG-2026",
+      "totalSecDisclosed": 800000173,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1973707/000197370726000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-A",
+          "date": "28-AUG-2026",
+          "form": "D",
+          "amount": 800000173,
+          "sold": 647000679,
+          "offering": 800000173,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1973707/000197370726000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Core Automation",
+      "entityName": "Core Automation, Inc.",
+      "cik": "2148145",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 51,
+      "filingsCount": 1,
+      "latestFilingDate": "30-JUL-2026",
+      "totalSecDisclosed": 635249754,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2148145/000214814526000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "30-J",
+          "date": "30-JUL-2026",
+          "form": "D",
+          "amount": 635249754,
+          "sold": 432125053,
+          "offering": 635249754,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2148145/000214814526000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Shield AI",
+      "entityName": "Shield AI Inc",
+      "cik": "1675769",
+      "jurisdiction": "DELAWARE",
+      "location": "San Diego, CA",
+      "industry": "Other Technology",
+      "investors": 32,
+      "filingsCount": 1,
+      "latestFilingDate": "01-MAY-2026",
+      "totalSecDisclosed": 591806870,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1675769/000167576926000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "01-M",
+          "date": "01-MAY-2026",
+          "form": "D",
+          "amount": 591806870,
+          "sold": 591806870,
+          "offering": 591806870,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1675769/000167576926000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Sila Nanotechnologies",
+      "entityName": "Sila Nanotechnologies, Inc.",
+      "cik": "1530888",
+      "jurisdiction": "DELAWARE",
+      "location": "ALAMEDA, CA",
+      "industry": "Other Technology",
+      "investors": 98,
+      "filingsCount": 1,
+      "latestFilingDate": "31-JUL-2026",
+      "totalSecDisclosed": 561339205,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1530888/000153088826000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "31-J",
+          "date": "31-JUL-2026",
+          "form": "D",
+          "amount": 561339205,
+          "sold": 309648707,
+          "offering": 561339205,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1530888/000153088826000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Harvey AI",
+      "entityName": "Harvey AI Corp",
+      "cik": "1974654",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 28,
+      "filingsCount": 1,
+      "latestFilingDate": "11-SEP-2026",
+      "totalSecDisclosed": 550299446,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1974654/000197465426000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "11-S",
+          "date": "11-SEP-2026",
+          "form": "D",
+          "amount": 550299446,
+          "sold": 550299446,
+          "offering": null,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1974654/000197465426000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Antora Energy",
+      "entityName": "Antora Energy, Inc.",
+      "cik": "2082245",
+      "jurisdiction": "DELAWARE",
+      "location": "SUNNYVALE, CA",
+      "industry": "Other",
+      "investors": 24,
+      "filingsCount": 1,
+      "latestFilingDate": "04-AUG-2026",
+      "totalSecDisclosed": 550000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2082245/000208224526000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "04-A",
+          "date": "04-AUG-2026",
+          "form": "D",
+          "amount": 550000000,
+          "sold": 457629785,
+          "offering": 550000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2082245/000208224526000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Whatnot",
+      "entityName": "Whatnot Inc.",
+      "cik": "1844768",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 17,
+      "filingsCount": 1,
+      "latestFilingDate": "18-AUG-2026",
+      "totalSecDisclosed": 547000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1844768/000184476826000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "18-A",
+          "date": "18-AUG-2026",
+          "form": "D",
+          "amount": 547000000,
+          "sold": 547000000,
+          "offering": 547000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1844768/000184476826000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "SIERRA INTERNATIONAL NETWORK",
+      "entityName": "SIERRA INTERNATIONAL NETWORK INC",
+      "cik": "2011617",
+      "jurisdiction": "CALIFORNIA",
+      "location": "IRVINE, CA",
+      "industry": "Other Technology",
+      "investors": 2,
+      "filingsCount": 1,
+      "latestFilingDate": "17-SEP-2026",
+      "totalSecDisclosed": 502000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2011617/000201161726000019/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "17-S",
+          "date": "17-SEP-2026",
+          "form": "D",
+          "amount": 502000000,
+          "sold": 502000000,
+          "offering": 502000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2011617/000201161726000019/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Impulse Space",
+      "entityName": "Impulse Space, Inc.",
+      "cik": "1920171",
+      "jurisdiction": "DELAWARE",
+      "location": "Redondo Beach, CA",
+      "industry": "Other",
+      "investors": 63,
+      "filingsCount": 1,
+      "latestFilingDate": "02-JUN-2026",
+      "totalSecDisclosed": 500000001,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1920171/000192017126000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "02-J",
+          "date": "02-JUN-2026",
+          "form": "D",
+          "amount": 500000001,
+          "sold": 499832346,
+          "offering": 500000001,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1920171/000192017126000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Oxide Computer Co",
+      "entityName": "Oxide Computer Co",
+      "cik": "1795071",
+      "jurisdiction": "DELAWARE",
+      "location": "Emeryville, CA",
+      "industry": "Other Technology",
+      "investors": 15,
+      "filingsCount": 1,
+      "latestFilingDate": "04-AUG-2026",
+      "totalSecDisclosed": 444999052,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1795071/000179507126000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "04-A",
+          "date": "04-AUG-2026",
+          "form": "D",
+          "amount": 444999052,
+          "sold": 444999052,
+          "offering": 444999052,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1795071/000179507126000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Generalist AI",
+      "entityName": "Generalist AI, Inc.",
+      "cik": "2137708",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 39,
+      "filingsCount": 1,
+      "latestFilingDate": "05-JUN-2026",
+      "totalSecDisclosed": 399998660,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2137708/000213770826000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "05-J",
+          "date": "05-JUN-2026",
+          "form": "D",
+          "amount": 399998660,
+          "sold": 363810091,
+          "offering": 399998660,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2137708/000213770826000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Superhuman Platform",
+      "entityName": "Superhuman Platform Inc.",
+      "cik": "2033975",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 111,
+      "filingsCount": 1,
+      "latestFilingDate": "28-SEP-2026",
+      "totalSecDisclosed": 335175520,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2033975/000203397526000005/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-S",
+          "date": "28-SEP-2026",
+          "form": "D",
+          "amount": 335175520,
+          "sold": 335175520,
+          "offering": 335175520,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2033975/000203397526000005/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Antares Nuclear",
+      "entityName": "Antares Nuclear, Inc.",
+      "cik": "1998786",
+      "jurisdiction": "DELAWARE",
+      "location": "TORRANCE, CA",
+      "industry": "Other Energy",
+      "investors": 24,
+      "filingsCount": 1,
+      "latestFilingDate": "28-JUL-2026",
+      "totalSecDisclosed": 319999537,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1998786/000199878626000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-J",
+          "date": "28-JUL-2026",
+          "form": "D",
+          "amount": 319999537,
+          "sold": 319999537,
+          "offering": 319999537,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1998786/000199878626000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Mariana Minerals Co.",
+      "entityName": "Mariana Minerals Co.",
+      "cik": "2123886",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Energy",
+      "investors": 23,
+      "filingsCount": 1,
+      "latestFilingDate": "06-AUG-2026",
+      "totalSecDisclosed": 310499477,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2123886/000212388626000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "06-A",
+          "date": "06-AUG-2026",
+          "form": "D",
+          "amount": 310499477,
+          "sold": 310499477,
+          "offering": 310499477,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2123886/000212388626000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Cowboy Space",
+      "entityName": "Cowboy Space Corp",
+      "cik": "2133827",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN CARLOS, CA",
+      "industry": "Other Technology",
+      "investors": 78,
+      "filingsCount": 1,
+      "latestFilingDate": "21-MAY-2026",
+      "totalSecDisclosed": 304999997,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2133827/000213382726000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "21-M",
+          "date": "21-MAY-2026",
+          "form": "D",
+          "amount": 304999997,
+          "sold": 304999997,
+          "offering": 304999997,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2133827/000213382726000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "TBG Acquisitions",
+      "entityName": "TBG Acquisitions, Inc.",
+      "cik": "2140138",
+      "jurisdiction": "DELAWARE",
+      "location": "FOSTER CITY, CA",
+      "industry": "Business Services",
+      "investors": 29,
+      "filingsCount": 1,
+      "latestFilingDate": "17-JUN-2026",
+      "totalSecDisclosed": 296448221,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2140138/000214013826000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "17-J",
+          "date": "17-JUN-2026",
+          "form": "D",
+          "amount": 296448221,
+          "sold": 296448221,
+          "offering": 296448221,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2140138/000214013826000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Celero Communications",
+      "entityName": "Celero Communications, Inc.",
+      "cik": "2019351",
+      "jurisdiction": "DELAWARE",
+      "location": "IRVINE, CA",
+      "industry": "Other Technology",
+      "investors": 44,
+      "filingsCount": 1,
+      "latestFilingDate": "09-SEP-2026",
+      "totalSecDisclosed": 274999912,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2019351/000201935126000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "09-S",
+          "date": "09-SEP-2026",
+          "form": "D",
+          "amount": 274999912,
+          "sold": 272999932,
+          "offering": 274999912,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2019351/000201935126000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Advanced Manufacturing Co of America",
+      "entityName": "Advanced Manufacturing Co of America, Inc.",
+      "cik": "2128397",
+      "jurisdiction": "DELAWARE",
+      "location": "EL SEGUNDO, CA",
+      "industry": "Manufacturing",
+      "investors": 21,
+      "filingsCount": 1,
+      "latestFilingDate": "20-MAY-2026",
+      "totalSecDisclosed": 255395000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2128397/000212839726000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "20-M",
+          "date": "20-MAY-2026",
+          "form": "D",
+          "amount": 255395000,
+          "sold": 244844882,
+          "offering": 255395000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2128397/000212839726000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Exa Labs",
+      "entityName": "Exa Labs Inc.",
+      "cik": "2024864",
+      "jurisdiction": "DELAWARE",
+      "location": "San Francisco, CA",
+      "industry": "Other Technology",
+      "investors": 38,
+      "filingsCount": 1,
+      "latestFilingDate": "28-SEP-2026",
+      "totalSecDisclosed": 247488419,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2024864/000202486426000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-S",
+          "date": "28-SEP-2026",
+          "form": "D",
+          "amount": 247488419,
+          "sold": 247488419,
+          "offering": 247488419,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2024864/000202486426000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Epicrispr Biotechnologies",
+      "entityName": "Epicrispr Biotechnologies, Inc.",
+      "cik": "2151604",
+      "jurisdiction": "DELAWARE",
+      "location": "SOUTH SAN FRANCISCO, CA",
+      "industry": "Biotechnology",
+      "investors": 47,
+      "filingsCount": 1,
+      "latestFilingDate": "26-AUG-2026",
+      "totalSecDisclosed": 212755230,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2151604/000215160426000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "26-A",
+          "date": "26-AUG-2026",
+          "form": "D",
+          "amount": 212755230,
+          "sold": 176754406,
+          "offering": 212755230,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2151604/000215160426000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Mercury Technologies",
+      "entityName": "Mercury Technologies, Inc.",
+      "cik": "1719932",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 21,
+      "filingsCount": 1,
+      "latestFilingDate": "20-MAY-2026",
+      "totalSecDisclosed": 199999824,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1719932/000171993226000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "20-M",
+          "date": "20-MAY-2026",
+          "form": "D",
+          "amount": 199999824,
+          "sold": 199999824,
+          "offering": 199999824,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1719932/000171993226000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Quince Therapeutics",
+      "entityName": "Quince Therapeutics, Inc.",
+      "cik": "1662774",
+      "jurisdiction": "CALIFORNIA",
+      "location": "South San Francisco, CA",
+      "industry": "Biotechnology",
+      "investors": 27,
+      "filingsCount": 1,
+      "latestFilingDate": "11-JUN-2026",
+      "totalSecDisclosed": 186422679,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1662774/000091228226000809/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "11-J",
+          "date": "11-JUN-2026",
+          "form": "D",
+          "amount": 186422679,
+          "sold": 114720542,
+          "offering": 186422679,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1662774/000091228226000809/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Xona Space Systems",
+      "entityName": "Xona Space Systems Inc.",
+      "cik": "1920779",
+      "jurisdiction": "DELAWARE",
+      "location": "BURLINGAME, CA",
+      "industry": "Other",
+      "investors": 19,
+      "filingsCount": 1,
+      "latestFilingDate": "02-APR-2026",
+      "totalSecDisclosed": 169999953,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1920779/000110465926039134/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "02-A",
+          "date": "02-APR-2026",
+          "form": "D",
+          "amount": 169999953,
+          "sold": 169999953,
+          "offering": 169999953,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1920779/000110465926039134/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Forescout Parent",
+      "entityName": "Forescout Parent, Inc.",
+      "cik": "1996576",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN JOSE, CA",
+      "industry": "Other Technology",
+      "investors": 81,
+      "filingsCount": 1,
+      "latestFilingDate": "29-JUN-2026",
+      "totalSecDisclosed": 162942017,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1996576/000199657626000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "29-J",
+          "date": "29-JUN-2026",
+          "form": "D/A",
+          "amount": 162942017,
+          "sold": 162942017,
+          "offering": null,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1996576/000199657626000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Apex Technology",
+      "entityName": "Apex Technology, Inc.",
+      "cik": "1952065",
+      "jurisdiction": "DELAWARE",
+      "location": "LOS ANGELES, CA",
+      "industry": "Other",
+      "investors": 30,
+      "filingsCount": 1,
+      "latestFilingDate": "22-JUL-2026",
+      "totalSecDisclosed": 156849785,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1952065/000121390026080476/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "22-J",
+          "date": "22-JUL-2026",
+          "form": "D",
+          "amount": 156849785,
+          "sold": 156849785,
+          "offering": 156849785,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1952065/000121390026080476/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "ModRetro",
+      "entityName": "ModRetro, Inc.",
+      "cik": "2046169",
+      "jurisdiction": "DELAWARE",
+      "location": "IRVINE, CA",
+      "industry": "Other Technology",
+      "investors": 41,
+      "filingsCount": 1,
+      "latestFilingDate": "27-MAY-2026",
+      "totalSecDisclosed": 150000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2046169/000204616926000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "27-M",
+          "date": "27-MAY-2026",
+          "form": "D",
+          "amount": 150000000,
+          "sold": 145199347,
+          "offering": 150000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2046169/000204616926000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Farther Finance",
+      "entityName": "Farther Finance, Inc.",
+      "cik": "2135031",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Investing",
+      "investors": 9,
+      "filingsCount": 1,
+      "latestFilingDate": "19-MAY-2026",
+      "totalSecDisclosed": 150000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2135031/000213503126000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "19-M",
+          "date": "19-MAY-2026",
+          "form": "D",
+          "amount": 150000000,
+          "sold": 145613613,
+          "offering": 150000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2135031/000213503126000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "BLACK UNICORN FACTORY",
+      "entityName": "BLACK UNICORN FACTORY",
+      "cik": "1822415",
+      "jurisdiction": "CALIFORNIA",
+      "location": "LOS ANGELES, CA",
+      "industry": "Other Technology",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "13-AUG-2026",
+      "totalSecDisclosed": 145000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1822415/000182241526000009/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "13-A",
+          "date": "13-AUG-2026",
+          "form": "D",
+          "amount": 145000000,
+          "sold": 145000000,
+          "offering": 145000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1822415/000182241526000009/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "CodeRabbit",
+      "entityName": "CodeRabbit Inc.",
+      "cik": "2014393",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 36,
+      "filingsCount": 1,
+      "latestFilingDate": "14-AUG-2026",
+      "totalSecDisclosed": 142998877,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2014393/000201439326000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "14-A",
+          "date": "14-AUG-2026",
+          "form": "D",
+          "amount": 142998877,
+          "sold": 142998760,
+          "offering": 142998877,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2014393/000201439326000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Incode Technologies",
+      "entityName": "Incode Technologies, Inc.",
+      "cik": "1853685",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 5,
+      "filingsCount": 1,
+      "latestFilingDate": "16-SEP-2026",
+      "totalSecDisclosed": 140000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1853685/000185368526000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "16-S",
+          "date": "16-SEP-2026",
+          "form": "D",
+          "amount": 140000000,
+          "sold": 36999992,
+          "offering": 140000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1853685/000185368526000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Matternet",
+      "entityName": "Matternet, Inc.",
+      "cik": "2075109",
+      "jurisdiction": "DELAWARE",
+      "location": "MOUNTAIN VIEW, CA",
+      "industry": "Other Technology",
+      "investors": 220,
+      "filingsCount": 1,
+      "latestFilingDate": "08-JUN-2026",
+      "totalSecDisclosed": 135000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2075109/000207510926000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "08-J",
+          "date": "08-JUN-2026",
+          "form": "D",
+          "amount": 135000000,
+          "sold": null,
+          "offering": 135000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2075109/000207510926000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Jasper Therapeutics",
+      "entityName": "Jasper Therapeutics, Inc.",
+      "cik": "1788028",
+      "jurisdiction": "DELAWARE",
+      "location": "REDWOOD CITY, CA",
+      "industry": "Biotechnology",
+      "investors": 40,
+      "filingsCount": 1,
+      "latestFilingDate": "05-AUG-2026",
+      "totalSecDisclosed": 131999611,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026085315/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "05-A",
+          "date": "05-AUG-2026",
+          "form": "D",
+          "amount": 131999611,
+          "sold": 131999611,
+          "offering": 131999611,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1788028/000121390026085315/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "SonoThera",
+      "entityName": "SonoThera, Inc.",
+      "cik": "1945154",
+      "jurisdiction": "DELAWARE",
+      "location": "SOUTH SAN FRANCISCO, CA",
+      "industry": "Biotechnology",
+      "investors": 22,
+      "filingsCount": 1,
+      "latestFilingDate": "30-JUN-2026",
+      "totalSecDisclosed": 125450218,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1945154/000194515426000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "30-J",
+          "date": "30-JUN-2026",
+          "form": "D",
+          "amount": 125450218,
+          "sold": 125450218,
+          "offering": 125450218,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1945154/000194515426000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Pixxel Space Technologies",
+      "entityName": "Pixxel Space Technologies, Inc.",
+      "cik": "1818777",
+      "jurisdiction": "DELAWARE",
+      "location": "EL SEGUNDO, CA",
+      "industry": "Other Technology",
+      "investors": 7,
+      "filingsCount": 1,
+      "latestFilingDate": "18-AUG-2026",
+      "totalSecDisclosed": 125000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1818777/000181877726000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "18-A",
+          "date": "18-AUG-2026",
+          "form": "D",
+          "amount": 125000000,
+          "sold": 72999975,
+          "offering": 125000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1818777/000181877726000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "8090 Solutions",
+      "entityName": "8090 Solutions Inc.",
+      "cik": "2143548",
+      "jurisdiction": "NEVADA",
+      "location": "REDWOOD CITY, CA",
+      "industry": "Other Technology",
+      "investors": 32,
+      "filingsCount": 1,
+      "latestFilingDate": "08-JUL-2026",
+      "totalSecDisclosed": 125000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2143548/000214354826000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "08-J",
+          "date": "08-JUL-2026",
+          "form": "D",
+          "amount": 125000000,
+          "sold": 115640617,
+          "offering": 125000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2143548/000214354826000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Claris Biotherapeutics",
+      "entityName": "Claris Biotherapeutics, Inc.",
+      "cik": "1809726",
+      "jurisdiction": "DELAWARE",
+      "location": "HALF MOON BAY, CA",
+      "industry": "Biotechnology",
+      "investors": 14,
+      "filingsCount": 1,
+      "latestFilingDate": "12-AUG-2026",
+      "totalSecDisclosed": 121477910,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1809726/000180972626000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "12-A",
+          "date": "12-AUG-2026",
+          "form": "D/A",
+          "amount": 121477910,
+          "sold": 55737646,
+          "offering": 121477910,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1809726/000180972626000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Dexterity",
+      "entityName": "Dexterity, Inc.",
+      "cik": "2137857",
+      "jurisdiction": "DELAWARE",
+      "location": "REDWOOD CITY, CA",
+      "industry": "Other Technology",
+      "investors": 195,
+      "filingsCount": 1,
+      "latestFilingDate": "17-AUG-2026",
+      "totalSecDisclosed": 120000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2137857/000213785726000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "17-A",
+          "date": "17-AUG-2026",
+          "form": "D/A",
+          "amount": 120000000,
+          "sold": 104906666,
+          "offering": 120000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2137857/000213785726000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Infinant Health",
+      "entityName": "Infinant Health, Inc.",
+      "cik": "2139235",
+      "jurisdiction": "DELAWARE",
+      "location": "Sacramento, CA",
+      "industry": "Other Health Care",
+      "investors": 29,
+      "filingsCount": 1,
+      "latestFilingDate": "08-JUN-2026",
+      "totalSecDisclosed": 118230513,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2139235/000090514826002831/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "08-J",
+          "date": "08-JUN-2026",
+          "form": "D",
+          "amount": 118230513,
+          "sold": 39247552,
+          "offering": 118230513,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2139235/000090514826002831/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "STARC Acquisitions",
+      "entityName": "STARC Acquisitions, Inc.",
+      "cik": "2155904",
+      "jurisdiction": "DELAWARE",
+      "location": "FOSTER CITY, CA",
+      "industry": "Other",
+      "investors": 29,
+      "filingsCount": 1,
+      "latestFilingDate": "18-SEP-2026",
+      "totalSecDisclosed": 117089005,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2155904/000215590426000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "18-S",
+          "date": "18-SEP-2026",
+          "form": "D",
+          "amount": 117089005,
+          "sold": 117089005,
+          "offering": 117089005,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2155904/000215590426000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Rakuten Medical",
+      "entityName": "Rakuten Medical, Inc.",
+      "cik": "1595215",
+      "jurisdiction": "DELAWARE",
+      "location": "San Diego, CA",
+      "industry": "Biotechnology",
+      "investors": 26,
+      "filingsCount": 1,
+      "latestFilingDate": "13-APR-2026",
+      "totalSecDisclosed": 116672752,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1595215/000159521526000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "13-A",
+          "date": "13-APR-2026",
+          "form": "D",
+          "amount": 116672752,
+          "sold": 111522289,
+          "offering": 116672752,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1595215/000159521526000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Obsidian Security",
+      "entityName": "Obsidian Security, Inc.",
+      "cik": "2149647",
+      "jurisdiction": "DELAWARE",
+      "location": "PALO ALTO, CA",
+      "industry": "Other Technology",
+      "investors": 22,
+      "filingsCount": 1,
+      "latestFilingDate": "18-AUG-2026",
+      "totalSecDisclosed": 109868667,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2149647/000214964726000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "18-A",
+          "date": "18-AUG-2026",
+          "form": "D",
+          "amount": 109868667,
+          "sold": 81463045,
+          "offering": 109868667,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2149647/000214964726000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Terremoto Biosciences",
+      "entityName": "Terremoto Biosciences, Inc.",
+      "cik": "2130748",
+      "jurisdiction": "DELAWARE",
+      "location": "SOUTH SAN FRANCISCO, CA",
+      "industry": "Biotechnology",
+      "investors": 14,
+      "filingsCount": 1,
+      "latestFilingDate": "22-APR-2026",
+      "totalSecDisclosed": 108599999,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2130748/000123191926000386/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "22-A",
+          "date": "22-APR-2026",
+          "form": "D",
+          "amount": 108599999,
+          "sold": 40725000,
+          "offering": 108599999,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2130748/000123191926000386/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Candid Group",
+      "entityName": "Candid Group, Inc.",
+      "cik": "2144950",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Health Care",
+      "investors": 12,
+      "filingsCount": 1,
+      "latestFilingDate": "22-JUL-2026",
+      "totalSecDisclosed": 104873634,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2144950/000149315226034271/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "22-J",
+          "date": "22-JUL-2026",
+          "form": "D",
+          "amount": 104873634,
+          "sold": 104873634,
+          "offering": null,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2144950/000149315226034271/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Alpfa Medical",
+      "entityName": "Alpfa Medical, Inc.",
+      "cik": "2156252",
+      "jurisdiction": "DELAWARE",
+      "location": "PALO ALTO, CA",
+      "industry": "Other Health Care",
+      "investors": 71,
+      "filingsCount": 1,
+      "latestFilingDate": "28-SEP-2026",
+      "totalSecDisclosed": 100268055,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2156252/000123191926001227/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-S",
+          "date": "28-SEP-2026",
+          "form": "D",
+          "amount": 100268055,
+          "sold": 80268077,
+          "offering": 100268055,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2156252/000123191926001227/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Integrated Biosciences",
+      "entityName": "Integrated Biosciences, Inc.",
+      "cik": "2148371",
+      "jurisdiction": "DELAWARE",
+      "location": "REDWOOD CITY, CA",
+      "industry": "Biotechnology",
+      "investors": 39,
+      "filingsCount": 1,
+      "latestFilingDate": "05-AUG-2026",
+      "totalSecDisclosed": 100000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2148371/000214837126000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "05-A",
+          "date": "05-AUG-2026",
+          "form": "D",
+          "amount": 100000000,
+          "sold": 68374977,
+          "offering": 100000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2148371/000214837126000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Zum Services",
+      "entityName": "Zum Services, Inc.",
+      "cik": "2018511",
+      "jurisdiction": "DELAWARE",
+      "location": "Redwood City, CA",
+      "industry": "Other Technology",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "11-MAY-2026",
+      "totalSecDisclosed": 99999994,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2018511/000201851126000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "11-M",
+          "date": "11-MAY-2026",
+          "form": "D",
+          "amount": 99999994,
+          "sold": 99999994,
+          "offering": 99999994,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2018511/000201851126000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Aria Networks",
+      "entityName": "Aria Networks, Inc.",
+      "cik": "2093784",
+      "jurisdiction": "DELAWARE",
+      "location": "PALO ALTO, CA",
+      "industry": "Other Technology",
+      "investors": 33,
+      "filingsCount": 1,
+      "latestFilingDate": "21-APR-2026",
+      "totalSecDisclosed": 99999927,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2093784/000209378426000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "21-A",
+          "date": "21-APR-2026",
+          "form": "D",
+          "amount": 99999927,
+          "sold": 72999939,
+          "offering": 99999927,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2093784/000209378426000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Point2 Technology",
+      "entityName": "Point2 Technology Inc.",
+      "cik": "1708694",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN JOSE, CA",
+      "industry": "Other Technology",
+      "investors": 15,
+      "filingsCount": 1,
+      "latestFilingDate": "26-JUN-2026",
+      "totalSecDisclosed": 92557918,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1708694/000092963826002376/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "26-J",
+          "date": "26-JUN-2026",
+          "form": "D",
+          "amount": 92557918,
+          "sold": 62557918,
+          "offering": 92557918,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1708694/000092963826002376/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Quanta Therapeutics",
+      "entityName": "Quanta Therapeutics, Inc.",
+      "cik": "1891891",
+      "jurisdiction": "DELAWARE",
+      "location": "SOUTH SAN FRANCISCO, CA",
+      "industry": "Biotechnology",
+      "investors": 17,
+      "filingsCount": 1,
+      "latestFilingDate": "24-JUN-2026",
+      "totalSecDisclosed": 89098282,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1891891/000189189126000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "24-J",
+          "date": "24-JUN-2026",
+          "form": "D/A",
+          "amount": 89098282,
+          "sold": 76192272,
+          "offering": 89098282,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1891891/000189189126000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "SideGuide Technologies",
+      "entityName": "SideGuide Technologies Inc.",
+      "cik": "2072161",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other",
+      "investors": 7,
+      "filingsCount": 1,
+      "latestFilingDate": "14-SEP-2026",
+      "totalSecDisclosed": 82063463,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2072161/000207216126000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "14-S",
+          "date": "14-SEP-2026",
+          "form": "D",
+          "amount": 82063463,
+          "sold": 82063463,
+          "offering": null,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2072161/000207216126000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "nEye Systems",
+      "entityName": "nEye Systems, Inc.",
+      "cik": "1992584",
+      "jurisdiction": "DELAWARE",
+      "location": "Santa Clara, CA",
+      "industry": "Other Technology",
+      "investors": 47,
+      "filingsCount": 1,
+      "latestFilingDate": "16-APR-2026",
+      "totalSecDisclosed": 79999973,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1992584/000199258426000007/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "16-A",
+          "date": "16-APR-2026",
+          "form": "D",
+          "amount": 79999973,
+          "sold": 79999973,
+          "offering": 79999973,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1992584/000199258426000007/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Ensysce Biosciences",
+      "entityName": "Ensysce Biosciences, Inc.",
+      "cik": "1716947",
+      "jurisdiction": "DELAWARE",
+      "location": "LA JOLLA, CA",
+      "industry": "Other Health Care",
+      "investors": 44,
+      "filingsCount": 1,
+      "latestFilingDate": "20-AUG-2026",
+      "totalSecDisclosed": 77200000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226039439/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "20-A",
+          "date": "20-AUG-2026",
+          "form": "D",
+          "amount": 77200000,
+          "sold": 77200000,
+          "offering": 77200000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226039439/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Magnus Medical",
+      "entityName": "Magnus Medical, Inc.",
+      "cik": "2057312",
+      "jurisdiction": "DELAWARE",
+      "location": "BURLINGAME, CA",
+      "industry": "Biotechnology",
+      "investors": 10,
+      "filingsCount": 1,
+      "latestFilingDate": "26-MAY-2026",
+      "totalSecDisclosed": 77000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2057312/000205731226000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "26-M",
+          "date": "26-MAY-2026",
+          "form": "D/A",
+          "amount": 77000000,
+          "sold": 49030035,
+          "offering": 77000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2057312/000205731226000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Cellanome",
+      "entityName": "Cellanome, Inc.",
+      "cik": "1886462",
+      "jurisdiction": "DELAWARE",
+      "location": "Foster City, CA",
+      "industry": "Biotechnology",
+      "investors": 22,
+      "filingsCount": 1,
+      "latestFilingDate": "22-JUN-2026",
+      "totalSecDisclosed": 75930476,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1886462/000090514826003005/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "22-J",
+          "date": "22-JUN-2026",
+          "form": "D",
+          "amount": 75930476,
+          "sold": 75930476,
+          "offering": 75930476,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1886462/000090514826003005/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "iSchemaView",
+      "entityName": "iSchemaView, Inc.",
+      "cik": "1988367",
+      "jurisdiction": "DELAWARE",
+      "location": "Menlo Park, CA",
+      "industry": "Other Health Care",
+      "investors": 5,
+      "filingsCount": 1,
+      "latestFilingDate": "14-AUG-2026",
+      "totalSecDisclosed": 75003598,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1988367/000143774926027935/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "14-A",
+          "date": "14-AUG-2026",
+          "form": "D/A",
+          "amount": 75003598,
+          "sold": 75000000,
+          "offering": 75003598,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1988367/000143774926027935/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Lycia Therapeutics",
+      "entityName": "Lycia Therapeutics, Inc.",
+      "cik": "1806540",
+      "jurisdiction": "DELAWARE",
+      "location": "SOUTH SAN FRANCISCO, CA",
+      "industry": "Biotechnology",
+      "investors": 16,
+      "filingsCount": 1,
+      "latestFilingDate": "25-JUN-2026",
+      "totalSecDisclosed": 75000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1806540/000180654026000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "25-J",
+          "date": "25-JUN-2026",
+          "form": "D",
+          "amount": 75000000,
+          "sold": 75000000,
+          "offering": 75000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1806540/000180654026000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Coreshell Technologies",
+      "entityName": "Coreshell Technologies, Inc.",
+      "cik": "1809904",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN LEANDRO, CA",
+      "industry": "Other Energy",
+      "investors": 22,
+      "filingsCount": 1,
+      "latestFilingDate": "06-APR-2026",
+      "totalSecDisclosed": 74515179,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1809904/000180990426000005/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "06-A",
+          "date": "06-APR-2026",
+          "form": "D",
+          "amount": 74515179,
+          "sold": 46302668,
+          "offering": 74515179,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1809904/000180990426000005/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Moonwalk Biosciences",
+      "entityName": "Moonwalk Biosciences, Inc.",
+      "cik": "2004362",
+      "jurisdiction": "DELAWARE",
+      "location": "SOUTH SAN FRANCISCO, CA",
+      "industry": "Biotechnology",
+      "investors": 7,
+      "filingsCount": 1,
+      "latestFilingDate": "14-SEP-2026",
+      "totalSecDisclosed": 70249973,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2004362/000200436226000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "14-S",
+          "date": "14-SEP-2026",
+          "form": "D",
+          "amount": 70249973,
+          "sold": 59999998,
+          "offering": 70249973,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2004362/000200436226000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Attotude",
+      "entityName": "Attotude Inc.",
+      "cik": "2038578",
+      "jurisdiction": "DELAWARE",
+      "location": "MENLO PARK, CA",
+      "industry": "Other Technology",
+      "investors": 35,
+      "filingsCount": 1,
+      "latestFilingDate": "08-JUN-2026",
+      "totalSecDisclosed": 69999786,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2038578/000203857826000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "08-J",
+          "date": "08-JUN-2026",
+          "form": "D",
+          "amount": 69999786,
+          "sold": 49749802,
+          "offering": 69999786,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2038578/000203857826000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Twin Health",
+      "entityName": "Twin Health, Inc.",
+      "cik": "1816525",
+      "jurisdiction": "DELAWARE",
+      "location": "Menlo Park, CA",
+      "industry": "Other Technology",
+      "investors": 9,
+      "filingsCount": 1,
+      "latestFilingDate": "16-SEP-2026",
+      "totalSecDisclosed": 61507331,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1816525/000181652526000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "16-S",
+          "date": "16-SEP-2026",
+          "form": "D",
+          "amount": 61507331,
+          "sold": 59007305,
+          "offering": 61507331,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1816525/000181652526000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Captura",
+      "entityName": "Captura Corp.",
+      "cik": "1960098",
+      "jurisdiction": "DELAWARE",
+      "location": "PASADENA, CA",
+      "industry": "Other Technology",
+      "investors": 45,
+      "filingsCount": 1,
+      "latestFilingDate": "02-JUL-2026",
+      "totalSecDisclosed": 60928518,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1960098/000196009826000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "02-J",
+          "date": "02-JUL-2026",
+          "form": "D",
+          "amount": 60928518,
+          "sold": 53494015,
+          "offering": 60928518,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1960098/000196009826000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Town.com",
+      "entityName": "Town.com, Inc.",
+      "cik": "2046793",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 6,
+      "filingsCount": 1,
+      "latestFilingDate": "04-JUN-2026",
+      "totalSecDisclosed": 60148593,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2046793/000204679326000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "04-J",
+          "date": "04-JUN-2026",
+          "form": "D",
+          "amount": 60148593,
+          "sold": 60148593,
+          "offering": 60148593,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2046793/000204679326000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Glydways",
+      "entityName": "Glydways, Inc.",
+      "cik": "1822521",
+      "jurisdiction": "DELAWARE",
+      "location": "SOUTH SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "09-JUL-2026",
+      "totalSecDisclosed": 59999999,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1822521/000182252126000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "09-J",
+          "date": "09-JUL-2026",
+          "form": "D",
+          "amount": 59999999,
+          "sold": 59999999,
+          "offering": 59999999,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1822521/000182252126000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Alpha Design AI",
+      "entityName": "Alpha Design AI, Inc.",
+      "cik": "2032488",
+      "jurisdiction": "DELAWARE",
+      "location": "San Jose, CA",
+      "industry": "Other Technology",
+      "investors": 11,
+      "filingsCount": 1,
+      "latestFilingDate": "29-JUL-2026",
+      "totalSecDisclosed": 59999917,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2032488/000123191926000810/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "29-J",
+          "date": "29-JUL-2026",
+          "form": "D",
+          "amount": 59999917,
+          "sold": 59820856,
+          "offering": 59999917,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2032488/000123191926000810/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Levita Magnetics International",
+      "entityName": "Levita Magnetics International Corp.",
+      "cik": "1911389",
+      "jurisdiction": "DELAWARE",
+      "location": "MOUNTAIN VIEW, CA",
+      "industry": "Other Health Care",
+      "investors": 35,
+      "filingsCount": 1,
+      "latestFilingDate": "28-APR-2026",
+      "totalSecDisclosed": 57707603,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1911389/000191138926000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-A",
+          "date": "28-APR-2026",
+          "form": "D",
+          "amount": 57707603,
+          "sold": 30707603,
+          "offering": 57707603,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1911389/000191138926000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "EarthGrid",
+      "entityName": "EarthGrid PBC",
+      "cik": "1918687",
+      "jurisdiction": "DELAWARE",
+      "location": "RICHMOND, CA",
+      "industry": "Other Technology",
+      "investors": 552,
+      "filingsCount": 1,
+      "latestFilingDate": "10-AUG-2026",
+      "totalSecDisclosed": 57588297,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1918687/000191868726000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "10-A",
+          "date": "10-AUG-2026",
+          "form": "D",
+          "amount": 57588297,
+          "sold": 52838297,
+          "offering": 57588297,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1918687/000191868726000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "PFARADIGM Health",
+      "entityName": "PFARADIGM Health, Inc.",
+      "cik": "2156162",
+      "jurisdiction": "DELAWARE",
+      "location": "PALO ALTO, CA",
+      "industry": "Other Health Care",
+      "investors": 71,
+      "filingsCount": 1,
+      "latestFilingDate": "28-SEP-2026",
+      "totalSecDisclosed": 56053611,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2156162/000123191926001228/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-S",
+          "date": "28-SEP-2026",
+          "form": "D",
+          "amount": 56053611,
+          "sold": 31053616,
+          "offering": 56053611,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2156162/000123191926001228/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Verse Enterprises",
+      "entityName": "Verse Enterprises, Inc.",
+      "cik": "2022340",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 8,
+      "filingsCount": 1,
+      "latestFilingDate": "04-SEP-2026",
+      "totalSecDisclosed": 53700000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2022340/000202234026000005/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "04-S",
+          "date": "04-SEP-2026",
+          "form": "D",
+          "amount": 53700000,
+          "sold": 53674448,
+          "offering": 53700000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2022340/000202234026000005/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Dravite Therapeutics",
+      "entityName": "Dravite Therapeutics, Inc.",
+      "cik": "2133272",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other",
+      "investors": 11,
+      "filingsCount": 1,
+      "latestFilingDate": "03-SEP-2026",
+      "totalSecDisclosed": 52999992,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2133272/000123191926001141/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "03-S",
+          "date": "03-SEP-2026",
+          "form": "D",
+          "amount": 52999992,
+          "sold": 52999992,
+          "offering": 52999992,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2133272/000123191926001141/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "American Terawatt",
+      "entityName": "American Terawatt, Inc.",
+      "cik": "2135715",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Energy",
+      "investors": 85,
+      "filingsCount": 1,
+      "latestFilingDate": "27-MAY-2026",
+      "totalSecDisclosed": 52564341,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2135715/000213571526000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "27-M",
+          "date": "27-MAY-2026",
+          "form": "D",
+          "amount": 52564341,
+          "sold": 52564341,
+          "offering": 52564341,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2135715/000213571526000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Play Versus",
+      "entityName": "Play Versus Inc.",
+      "cik": "1742414",
+      "jurisdiction": "DELAWARE",
+      "location": "LOS ANGELES, CA",
+      "industry": "Other Technology",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "22-SEP-2026",
+      "totalSecDisclosed": 52471310,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1742414/000174241426000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "22-S",
+          "date": "22-SEP-2026",
+          "form": "D",
+          "amount": 52471310,
+          "sold": 3000000,
+          "offering": 52471310,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1742414/000174241426000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Strala Group",
+      "entityName": "Strala Group, Inc.",
+      "cik": "2065647",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 17,
+      "filingsCount": 1,
+      "latestFilingDate": "02-APR-2026",
+      "totalSecDisclosed": 51342804,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2065647/000206564726000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "02-A",
+          "date": "02-APR-2026",
+          "form": "D",
+          "amount": 51342804,
+          "sold": 51342804,
+          "offering": 51342804,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2065647/000206564726000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Avantstay",
+      "entityName": "Avantstay, Inc.",
+      "cik": "1914516",
+      "jurisdiction": "DELAWARE",
+      "location": "Culver City, CA",
+      "industry": "Other Technology",
+      "investors": 43,
+      "filingsCount": 1,
+      "latestFilingDate": "13-JUL-2026",
+      "totalSecDisclosed": 50859950,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1914516/000191451626000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "13-J",
+          "date": "13-JUL-2026",
+          "form": "D",
+          "amount": 50859950,
+          "sold": 50859879,
+          "offering": 50859950,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1914516/000191451626000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "MiNDERA",
+      "entityName": "MiNDERA Corp",
+      "cik": "1629564",
+      "jurisdiction": "DELAWARE",
+      "location": "VISTA, CA",
+      "industry": "Biotechnology",
+      "investors": 25,
+      "filingsCount": 1,
+      "latestFilingDate": "28-JUL-2026",
+      "totalSecDisclosed": 50015700,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1629564/000162956426000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-J",
+          "date": "28-JUL-2026",
+          "form": "D",
+          "amount": 50015700,
+          "sold": 30439738,
+          "offering": 50015700,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1629564/000162956426000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Blue Laser Fusion",
+      "entityName": "Blue Laser Fusion, Inc.",
+      "cik": "1938570",
+      "jurisdiction": "DELAWARE",
+      "location": "Goleta, CA",
+      "industry": "Other",
+      "investors": 118,
+      "filingsCount": 1,
+      "latestFilingDate": "25-SEP-2026",
+      "totalSecDisclosed": 50000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1938570/000119312526401614/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "25-S",
+          "date": "25-SEP-2026",
+          "form": "D",
+          "amount": 50000000,
+          "sold": 25032287,
+          "offering": 50000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1938570/000119312526401614/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Caspian Therapeutics",
+      "entityName": "Caspian Therapeutics, Inc.",
+      "cik": "2156247",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN DIEGO, CA",
+      "industry": "Biotechnology",
+      "investors": 43,
+      "filingsCount": 1,
+      "latestFilingDate": "23-SEP-2026",
+      "totalSecDisclosed": 50000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2156247/000123191926001219/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "23-S",
+          "date": "23-SEP-2026",
+          "form": "D",
+          "amount": 50000000,
+          "sold": 50000000,
+          "offering": 50000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2156247/000123191926001219/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Polaris Electro-Optics",
+      "entityName": "Polaris Electro-Optics, Inc.",
+      "cik": "2068517",
+      "jurisdiction": "DELAWARE",
+      "location": "Carlsbad, CA",
+      "industry": "Other Technology",
+      "investors": 10,
+      "filingsCount": 1,
+      "latestFilingDate": "04-SEP-2026",
+      "totalSecDisclosed": 50000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2068517/000206851726000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "04-S",
+          "date": "04-SEP-2026",
+          "form": "D",
+          "amount": 50000000,
+          "sold": 49500000,
+          "offering": 50000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2068517/000206851726000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Ember LifeSciences",
+      "entityName": "Ember LifeSciences, Inc.",
+      "cik": "2110315",
+      "jurisdiction": "DELAWARE",
+      "location": "WESTLAKE VILLAGE, CA",
+      "industry": "Other Technology",
+      "investors": 50,
+      "filingsCount": 1,
+      "latestFilingDate": "20-AUG-2026",
+      "totalSecDisclosed": 50000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2110315/000181455426000157/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "20-A",
+          "date": "20-AUG-2026",
+          "form": "D/A",
+          "amount": 50000000,
+          "sold": 32166448,
+          "offering": 50000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2110315/000181455426000157/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Joby Aviation",
+      "entityName": "Joby Aviation, Inc.",
+      "cik": "1819848",
+      "jurisdiction": "DELAWARE",
+      "location": "SANTA CRUZ, CA",
+      "industry": "Manufacturing",
+      "investors": null,
+      "filingsCount": 1,
+      "latestFilingDate": "19-AUG-2026",
+      "totalSecDisclosed": 50000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1819848/000181984826000440/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "19-A",
+          "date": "19-AUG-2026",
+          "form": "D",
+          "amount": 50000000,
+          "sold": null,
+          "offering": 50000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1819848/000181984826000440/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Qualia Labs",
+      "entityName": "Qualia Labs, Inc.",
+      "cik": "1655715",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "11-SEP-2026",
+      "totalSecDisclosed": 49999999,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1655715/000123191926001163/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "11-S",
+          "date": "11-SEP-2026",
+          "form": "D",
+          "amount": 49999999,
+          "sold": 49999999,
+          "offering": 49999999,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1655715/000123191926001163/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Vapi",
+      "entityName": "Vapi Inc.",
+      "cik": "2042931",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other",
+      "investors": 18,
+      "filingsCount": 1,
+      "latestFilingDate": "12-MAY-2026",
+      "totalSecDisclosed": 49999998,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2042931/000204293126000005/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "12-M",
+          "date": "12-MAY-2026",
+          "form": "D",
+          "amount": 49999998,
+          "sold": 49999998,
+          "offering": 49999998,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2042931/000204293126000005/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Iambic Therapeutics",
+      "entityName": "Iambic Therapeutics, Inc.",
+      "cik": "1997038",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN DIEGO, CA",
+      "industry": "Biotechnology",
+      "investors": 7,
+      "filingsCount": 1,
+      "latestFilingDate": "08-APR-2026",
+      "totalSecDisclosed": 49999996,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000199703826000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "08-A",
+          "date": "08-APR-2026",
+          "form": "D",
+          "amount": 49999996,
+          "sold": 27769668,
+          "offering": 49999996,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1997038/000199703826000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Matter Intelligence",
+      "entityName": "Matter Intelligence Inc.",
+      "cik": "2023772",
+      "jurisdiction": "DELAWARE",
+      "location": "EL SEGUNDO, CA",
+      "industry": "Other Technology",
+      "investors": 5,
+      "filingsCount": 1,
+      "latestFilingDate": "22-APR-2026",
+      "totalSecDisclosed": 49141918,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2023772/000116840426000015/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "22-A",
+          "date": "22-APR-2026",
+          "form": "D",
+          "amount": 49141918,
+          "sold": 35941896,
+          "offering": 49141918,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2023772/000116840426000015/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Cube Security",
+      "entityName": "Cube Security Inc.",
+      "cik": "1934798",
+      "jurisdiction": "DELAWARE",
+      "location": "PALO ALTO, CA",
+      "industry": "Other Technology",
+      "investors": 32,
+      "filingsCount": 1,
+      "latestFilingDate": "11-SEP-2026",
+      "totalSecDisclosed": 48519636,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1934798/000193479826000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "11-S",
+          "date": "11-SEP-2026",
+          "form": "D",
+          "amount": 48519636,
+          "sold": 48519636,
+          "offering": 48519636,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1934798/000193479826000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Reactor Technologies",
+      "entityName": "Reactor Technologies, Inc.",
+      "cik": "2104457",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 8,
+      "filingsCount": 1,
+      "latestFilingDate": "10-JUN-2026",
+      "totalSecDisclosed": 47999892,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2104457/000210445726000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "10-J",
+          "date": "10-JUN-2026",
+          "form": "D",
+          "amount": 47999892,
+          "sold": 25232004,
+          "offering": 47999892,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2104457/000210445726000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Lilac Solutions",
+      "entityName": "Lilac Solutions, Inc.",
+      "cik": "1746097",
+      "jurisdiction": "CALIFORNIA",
+      "location": "OAKLAND, CA",
+      "industry": "Other Technology",
+      "investors": 21,
+      "filingsCount": 1,
+      "latestFilingDate": "29-JUN-2026",
+      "totalSecDisclosed": 46684541,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1746097/000174609726000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "29-J",
+          "date": "29-JUN-2026",
+          "form": "D",
+          "amount": 46684541,
+          "sold": 34369684,
+          "offering": 46684541,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1746097/000174609726000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Picogrid",
+      "entityName": "Picogrid, Inc.",
+      "cik": "2009439",
+      "jurisdiction": "DELAWARE",
+      "location": "EL SEGUNDO, CA",
+      "industry": "Other Technology",
+      "investors": 12,
+      "filingsCount": 1,
+      "latestFilingDate": "13-JUL-2026",
+      "totalSecDisclosed": 44999949,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2009439/000123191926000754/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "13-J",
+          "date": "13-JUL-2026",
+          "form": "D",
+          "amount": 44999949,
+          "sold": 44999942,
+          "offering": 44999949,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2009439/000123191926000754/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Blacksmith Software",
+      "entityName": "Blacksmith Software Inc.",
+      "cik": "2074110",
+      "jurisdiction": "DELAWARE",
+      "location": "San Francisco, CA",
+      "industry": "Other Technology",
+      "investors": 8,
+      "filingsCount": 1,
+      "latestFilingDate": "20-MAY-2026",
+      "totalSecDisclosed": 44999913,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2074110/000123191926000515/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "20-M",
+          "date": "20-MAY-2026",
+          "form": "D",
+          "amount": 44999913,
+          "sold": 44999913,
+          "offering": 44999913,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2074110/000123191926000515/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Roblox",
+      "entityName": "Roblox Corp",
+      "cik": "1315098",
+      "jurisdiction": "NEVADA",
+      "location": "SAN MATEO, CA",
+      "industry": "Other",
+      "investors": 6,
+      "filingsCount": 1,
+      "latestFilingDate": "09-JUN-2026",
+      "totalSecDisclosed": 44575519,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1315098/000131509826000140/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "09-J",
+          "date": "09-JUN-2026",
+          "form": "D",
+          "amount": 44575519,
+          "sold": 44575519,
+          "offering": 44575519,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1315098/000131509826000140/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "650 Industries",
+      "entityName": "650 Industries Inc.",
+      "cik": "2129952",
+      "jurisdiction": "DELAWARE",
+      "location": "PALO ALTO, CA",
+      "industry": "Other Technology",
+      "investors": 6,
+      "filingsCount": 1,
+      "latestFilingDate": "16-APR-2026",
+      "totalSecDisclosed": 44319962,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2129952/000110465926044221/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "16-A",
+          "date": "16-APR-2026",
+          "form": "D",
+          "amount": 44319962,
+          "sold": 44319962,
+          "offering": 44319962,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2129952/000110465926044221/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Standard Intelligence",
+      "entityName": "Standard Intelligence PBC",
+      "cik": "2135700",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 10,
+      "filingsCount": 1,
+      "latestFilingDate": "05-JUN-2026",
+      "totalSecDisclosed": 44199974,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2135700/000213570026000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "05-J",
+          "date": "05-JUN-2026",
+          "form": "D",
+          "amount": 44199974,
+          "sold": 44199974,
+          "offering": 44199974,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2135700/000213570026000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Checkerspot",
+      "entityName": "Checkerspot, Inc.",
+      "cik": "1739806",
+      "jurisdiction": "DELAWARE",
+      "location": "Alameda, CA",
+      "industry": "Other",
+      "investors": 18,
+      "filingsCount": 1,
+      "latestFilingDate": "10-AUG-2026",
+      "totalSecDisclosed": 41681926,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1739806/000173980626000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "10-A",
+          "date": "10-AUG-2026",
+          "form": "D",
+          "amount": 41681926,
+          "sold": 27425406,
+          "offering": 41681926,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1739806/000173980626000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Verkada",
+      "entityName": "Verkada Inc.",
+      "cik": "1688873",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN MATEO, CA",
+      "industry": "Other Technology",
+      "investors": 25,
+      "filingsCount": 1,
+      "latestFilingDate": "10-JUL-2026",
+      "totalSecDisclosed": 41230648,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1688873/000168887326000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "10-J",
+          "date": "10-JUL-2026",
+          "form": "D/A",
+          "amount": 41230648,
+          "sold": 41230648,
+          "offering": 41230648,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1688873/000168887326000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Jaguar Health",
+      "entityName": "Jaguar Health, Inc.",
+      "cik": "1585608",
+      "jurisdiction": "DELAWARE",
+      "location": "San Francisco, CA",
+      "industry": "Pharmaceuticals",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "01-JUL-2026",
+      "totalSecDisclosed": 40800000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526291057/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "01-J",
+          "date": "01-JUL-2026",
+          "form": "D",
+          "amount": 40800000,
+          "sold": 40800000,
+          "offering": 40800000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1585608/000119312526291057/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Prana Therapies",
+      "entityName": "Prana Therapies, Inc.",
+      "cik": "2029240",
+      "jurisdiction": "DELAWARE",
+      "location": "ENCINITAS, CA",
+      "industry": "Biotechnology",
+      "investors": 9,
+      "filingsCount": 1,
+      "latestFilingDate": "10-AUG-2026",
+      "totalSecDisclosed": 40226932,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2029240/000123191926000849/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "10-A",
+          "date": "10-AUG-2026",
+          "form": "D",
+          "amount": 40226932,
+          "sold": 40226932,
+          "offering": 40226932,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2029240/000123191926000849/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Calyxo",
+      "entityName": "Calyxo, Inc.",
+      "cik": "1668653",
+      "jurisdiction": "DELAWARE",
+      "location": "PLEASANTON, CA",
+      "industry": "Other Health Care",
+      "investors": 12,
+      "filingsCount": 1,
+      "latestFilingDate": "16-APR-2026",
+      "totalSecDisclosed": 40099963,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1668653/000166865326000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "16-A",
+          "date": "16-APR-2026",
+          "form": "D",
+          "amount": 40099963,
+          "sold": 40099963,
+          "offering": 40099963,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1668653/000166865326000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Navigator Medicines",
+      "entityName": "Navigator Medicines, Inc.",
+      "cik": "2035715",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN MATEO, CA",
+      "industry": "Biotechnology",
+      "investors": 3,
+      "filingsCount": 1,
+      "latestFilingDate": "25-SEP-2026",
+      "totalSecDisclosed": 40000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2035715/000203571526000005/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "25-S",
+          "date": "25-SEP-2026",
+          "form": "D",
+          "amount": 40000000,
+          "sold": 10000000,
+          "offering": 40000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2035715/000203571526000005/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Tabnam",
+      "entityName": "Tabnam, Inc.",
+      "cik": "1929303",
+      "jurisdiction": "DELAWARE",
+      "location": "San Francisco, CA",
+      "industry": "Other Technology",
+      "investors": 11,
+      "filingsCount": 1,
+      "latestFilingDate": "31-AUG-2026",
+      "totalSecDisclosed": 40000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1929303/000192930326000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "31-A",
+          "date": "31-AUG-2026",
+          "form": "D",
+          "amount": 40000000,
+          "sold": 40000000,
+          "offering": 40000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1929303/000192930326000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Provivi",
+      "entityName": "Provivi, Inc.",
+      "cik": "1634122",
+      "jurisdiction": "DELAWARE",
+      "location": "SANTA MONICA, CA",
+      "industry": "Agriculture",
+      "investors": 13,
+      "filingsCount": 1,
+      "latestFilingDate": "07-APR-2026",
+      "totalSecDisclosed": 40000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1634122/000163412226000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "07-A",
+          "date": "07-APR-2026",
+          "form": "D",
+          "amount": 40000000,
+          "sold": 25499320,
+          "offering": 40000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1634122/000163412226000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Deep Cogito",
+      "entityName": "Deep Cogito Inc.",
+      "cik": "2128259",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 8,
+      "filingsCount": 1,
+      "latestFilingDate": "24-APR-2026",
+      "totalSecDisclosed": 39999956,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2128259/000212825926000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "24-A",
+          "date": "24-APR-2026",
+          "form": "D/A",
+          "amount": 39999956,
+          "sold": 39999956,
+          "offering": 39999956,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2128259/000212825926000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "GT Biopharma",
+      "entityName": "GT Biopharma, Inc.",
+      "cik": "109657",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Biotechnology",
+      "investors": 9,
+      "filingsCount": 1,
+      "latestFilingDate": "29-SEP-2026",
+      "totalSecDisclosed": 38958054,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/109657/000010965726000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "29-S",
+          "date": "29-SEP-2026",
+          "form": "D",
+          "amount": 38958054,
+          "sold": 7750000,
+          "offering": 38958054,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/109657/000010965726000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Nova AI Software",
+      "entityName": "Nova AI Software Inc.",
+      "cik": "2133878",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 22,
+      "filingsCount": 1,
+      "latestFilingDate": "13-MAY-2026",
+      "totalSecDisclosed": 38434315,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2133878/000213387826000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "13-M",
+          "date": "13-MAY-2026",
+          "form": "D",
+          "amount": 38434315,
+          "sold": 33534318,
+          "offering": 38434315,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2133878/000213387826000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "IRIS",
+      "entityName": "IRIS Inc.",
+      "cik": "2153118",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 36,
+      "filingsCount": 1,
+      "latestFilingDate": "04-SEP-2026",
+      "totalSecDisclosed": 38335242,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2153118/000215311826000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "04-S",
+          "date": "04-SEP-2026",
+          "form": "D",
+          "amount": 38335242,
+          "sold": 38330737,
+          "offering": 38335242,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2153118/000215311826000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Ulysses Ecosystem Engineering",
+      "entityName": "Ulysses Ecosystem Engineering Inc.",
+      "cik": "2003836",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 4,
+      "filingsCount": 1,
+      "latestFilingDate": "20-APR-2026",
+      "totalSecDisclosed": 38081988,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2003836/000200383626000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "20-A",
+          "date": "20-APR-2026",
+          "form": "D",
+          "amount": 38081988,
+          "sold": 38081988,
+          "offering": 38081988,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2003836/000200383626000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Terraform Industries",
+      "entityName": "Terraform Industries, Inc.",
+      "cik": "2123106",
+      "jurisdiction": "DELAWARE",
+      "location": "BURBANK, CA",
+      "industry": "Other Energy",
+      "investors": 66,
+      "filingsCount": 1,
+      "latestFilingDate": "13-APR-2026",
+      "totalSecDisclosed": 37747426,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2123106/000212310626000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "13-A",
+          "date": "13-APR-2026",
+          "form": "D",
+          "amount": 37747426,
+          "sold": 37747426,
+          "offering": 37747426,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2123106/000212310626000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Daylight Computer Co",
+      "entityName": "Daylight Computer Co",
+      "cik": "2029037",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Computers",
+      "investors": 72,
+      "filingsCount": 1,
+      "latestFilingDate": "08-APR-2026",
+      "totalSecDisclosed": 37593322,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2029037/000202903726000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "08-A",
+          "date": "08-APR-2026",
+          "form": "D",
+          "amount": 37593322,
+          "sold": 31687656,
+          "offering": 37593322,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2029037/000202903726000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "WindBorne Systems",
+      "entityName": "WindBorne Systems Inc.",
+      "cik": "1979342",
+      "jurisdiction": "DELAWARE",
+      "location": "REDWOOD CITY, CA",
+      "industry": "Other Technology",
+      "investors": 8,
+      "filingsCount": 1,
+      "latestFilingDate": "17-AUG-2026",
+      "totalSecDisclosed": 37124969,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1979342/000197934226000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "17-A",
+          "date": "17-AUG-2026",
+          "form": "D",
+          "amount": 37124969,
+          "sold": 37124969,
+          "offering": 37124969,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1979342/000197934226000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Kepler Software",
+      "entityName": "Kepler Software, Inc.",
+      "cik": "2126990",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 157,
+      "filingsCount": 1,
+      "latestFilingDate": "15-MAY-2026",
+      "totalSecDisclosed": 36164297,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2126990/000212699026000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "15-M",
+          "date": "15-MAY-2026",
+          "form": "D",
+          "amount": 36164297,
+          "sold": 36164297,
+          "offering": 36164297,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2126990/000212699026000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Config Intelligence",
+      "entityName": "Config Intelligence Inc.",
+      "cik": "2126063",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN JOSE, CA",
+      "industry": "Other Technology",
+      "investors": 21,
+      "filingsCount": 1,
+      "latestFilingDate": "12-MAY-2026",
+      "totalSecDisclosed": 35330883,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2126063/000212606326000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "12-M",
+          "date": "12-MAY-2026",
+          "form": "D",
+          "amount": 35330883,
+          "sold": 33330884,
+          "offering": 35330883,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2126063/000212606326000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Spectrum Antimicrobials",
+      "entityName": "Spectrum Antimicrobials, Inc.",
+      "cik": "1808754",
+      "jurisdiction": "NEVADA",
+      "location": "PETALUMA, CA",
+      "industry": "Pharmaceuticals",
+      "investors": 247,
+      "filingsCount": 1,
+      "latestFilingDate": "01-APR-2026",
+      "totalSecDisclosed": 35000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1808754/000180875426000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "01-A",
+          "date": "01-APR-2026",
+          "form": "D/A",
+          "amount": 35000000,
+          "sold": 26385000,
+          "offering": 35000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1808754/000180875426000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Tao Digital Solutions",
+      "entityName": "Tao Digital Solutions Inc",
+      "cik": "2122829",
+      "jurisdiction": "DELAWARE",
+      "location": "SANTA CLARA, CA",
+      "industry": "Other Technology",
+      "investors": 3,
+      "filingsCount": 1,
+      "latestFilingDate": "07-APR-2026",
+      "totalSecDisclosed": 34666040,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2122829/000212282926000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "07-A",
+          "date": "07-APR-2026",
+          "form": "D",
+          "amount": 34666040,
+          "sold": 34666040,
+          "offering": 34666040,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2122829/000212282926000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Vitalis AI",
+      "entityName": "Vitalis AI Inc.",
+      "cik": "2148513",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 12,
+      "filingsCount": 1,
+      "latestFilingDate": "10-AUG-2026",
+      "totalSecDisclosed": 33999944,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2148513/000214851326000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "10-A",
+          "date": "10-AUG-2026",
+          "form": "D",
+          "amount": 33999944,
+          "sold": 32999952,
+          "offering": 33999944,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2148513/000214851326000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Nexus Networks",
+      "entityName": "Nexus Networks, Inc.",
+      "cik": "2152131",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 25,
+      "filingsCount": 1,
+      "latestFilingDate": "11-SEP-2026",
+      "totalSecDisclosed": 32524983,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2152131/000215213126000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "11-S",
+          "date": "11-SEP-2026",
+          "form": "D",
+          "amount": 32524983,
+          "sold": 26399992,
+          "offering": 32524983,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2152131/000215213126000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Parnassus Labs",
+      "entityName": "Parnassus Labs, Inc.",
+      "cik": "2071743",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 6,
+      "filingsCount": 1,
+      "latestFilingDate": "01-MAY-2026",
+      "totalSecDisclosed": 32462270,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2071743/000207174326000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "01-M",
+          "date": "01-MAY-2026",
+          "form": "D",
+          "amount": 32462270,
+          "sold": 29662278,
+          "offering": 32462270,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2071743/000207174326000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "SirenOpt",
+      "entityName": "SirenOpt Inc.",
+      "cik": "2029046",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN LEANDRO, CA",
+      "industry": "Manufacturing",
+      "investors": 17,
+      "filingsCount": 1,
+      "latestFilingDate": "18-SEP-2026",
+      "totalSecDisclosed": 32411720,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2029046/000202904626000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "18-S",
+          "date": "18-SEP-2026",
+          "form": "D",
+          "amount": 32411720,
+          "sold": 19428895,
+          "offering": 32411720,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2029046/000202904626000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "VST BIO",
+      "entityName": "VST BIO Corp",
+      "cik": "2093250",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN DIEGO, CA",
+      "industry": "Pharmaceuticals",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "24-APR-2026",
+      "totalSecDisclosed": 31888146,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2093250/000209325026000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "24-A",
+          "date": "24-APR-2026",
+          "form": "D/A",
+          "amount": 31888146,
+          "sold": 31888146,
+          "offering": 31888146,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2093250/000209325026000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "cosmon",
+      "entityName": "cosmon, Inc.",
+      "cik": "2126438",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 10,
+      "filingsCount": 1,
+      "latestFilingDate": "11-MAY-2026",
+      "totalSecDisclosed": 31719999,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2126438/000212643826000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "11-M",
+          "date": "11-MAY-2026",
+          "form": "D",
+          "amount": 31719999,
+          "sold": 31242585,
+          "offering": 31719999,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2126438/000212643826000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "MaxQ Medical",
+      "entityName": "MaxQ Medical Inc.",
+      "cik": "2027191",
+      "jurisdiction": "DELAWARE",
+      "location": "SUNNYVALE, CA",
+      "industry": "Manufacturing",
+      "investors": 11,
+      "filingsCount": 1,
+      "latestFilingDate": "19-AUG-2026",
+      "totalSecDisclosed": 31529997,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2027191/000202719126000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "19-A",
+          "date": "19-AUG-2026",
+          "form": "D",
+          "amount": 31529997,
+          "sold": 31529997,
+          "offering": 31529997,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2027191/000202719126000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Rythm Health",
+      "entityName": "Rythm Health, Inc.",
+      "cik": "2069950",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Health Care",
+      "investors": 8,
+      "filingsCount": 1,
+      "latestFilingDate": "18-JUN-2026",
+      "totalSecDisclosed": 31078122,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2069950/000206995026000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "18-J",
+          "date": "18-JUN-2026",
+          "form": "D",
+          "amount": 31078122,
+          "sold": 31078122,
+          "offering": 31078122,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2069950/000206995026000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Ironsite AI",
+      "entityName": "Ironsite AI Inc.",
+      "cik": "2155699",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 53,
+      "filingsCount": 1,
+      "latestFilingDate": "18-SEP-2026",
+      "totalSecDisclosed": 30792485,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2155699/000123191926001195/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "18-S",
+          "date": "18-SEP-2026",
+          "form": "D",
+          "amount": 30792485,
+          "sold": 30792485,
+          "offering": 30792485,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2155699/000123191926001195/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Sol-ti",
+      "entityName": "Sol-ti, Inc.",
+      "cik": "1671748",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN DIEGO, CA",
+      "industry": "Other",
+      "investors": 7,
+      "filingsCount": 1,
+      "latestFilingDate": "22-JUN-2026",
+      "totalSecDisclosed": 30300008,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1671748/000167174826000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "22-J",
+          "date": "22-JUN-2026",
+          "form": "D",
+          "amount": 30300008,
+          "sold": 30300008,
+          "offering": 30300008,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1671748/000167174826000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Credence MedSystems",
+      "entityName": "Credence MedSystems, Inc.",
+      "cik": "1559680",
+      "jurisdiction": "DELAWARE",
+      "location": "MENLO PARK, CA",
+      "industry": "Other Health Care",
+      "investors": 76,
+      "filingsCount": 1,
+      "latestFilingDate": "22-JUN-2026",
+      "totalSecDisclosed": 30000001,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1559680/000155968026000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "22-J",
+          "date": "22-JUN-2026",
+          "form": "D/A",
+          "amount": 30000001,
+          "sold": 23505661,
+          "offering": 30000001,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1559680/000155968026000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Light Materials Holding",
+      "entityName": "Light Materials Holding Corp",
+      "cik": "2145072",
+      "jurisdiction": "DELAWARE",
+      "location": "SUNNYVALE, CA",
+      "industry": "Manufacturing",
+      "investors": 5,
+      "filingsCount": 1,
+      "latestFilingDate": "28-JUL-2026",
+      "totalSecDisclosed": 30000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2145072/000214507226000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-J",
+          "date": "28-JUL-2026",
+          "form": "D/A",
+          "amount": 30000000,
+          "sold": 30000000,
+          "offering": 30000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2145072/000214507226000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Palomino Laboratories",
+      "entityName": "Palomino Laboratories Inc.",
+      "cik": "1938569",
+      "jurisdiction": "DELAWARE",
+      "location": "GOLETA, CA",
+      "industry": "Other Technology",
+      "investors": 76,
+      "filingsCount": 1,
+      "latestFilingDate": "01-MAY-2026",
+      "totalSecDisclosed": 30000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1938569/000149315226020909/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "01-M",
+          "date": "01-MAY-2026",
+          "form": "D",
+          "amount": 30000000,
+          "sold": 16975412,
+          "offering": 30000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1938569/000149315226020909/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Runsybil",
+      "entityName": "Runsybil Corp.",
+      "cik": "2113497",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 5,
+      "filingsCount": 1,
+      "latestFilingDate": "03-APR-2026",
+      "totalSecDisclosed": 30000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2113497/000211349726000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "03-A",
+          "date": "03-APR-2026",
+          "form": "D",
+          "amount": 30000000,
+          "sold": 29999979,
+          "offering": 30000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2113497/000211349726000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "oneNav",
+      "entityName": "oneNav, Inc.",
+      "cik": "1973867",
+      "jurisdiction": "CALIFORNIA",
+      "location": "SUNNYVALE, CA",
+      "industry": "Other Technology",
+      "investors": 17,
+      "filingsCount": 1,
+      "latestFilingDate": "14-AUG-2026",
+      "totalSecDisclosed": 29704491,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1973867/000197386726000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "14-A",
+          "date": "14-AUG-2026",
+          "form": "D",
+          "amount": 29704491,
+          "sold": 29704491,
+          "offering": 29704491,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1973867/000197386726000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Proactive AI Lab",
+      "entityName": "Proactive AI Lab, Inc.",
+      "cik": "2148214",
+      "jurisdiction": "DELAWARE",
+      "location": "LOS ALTOS, CA",
+      "industry": "Other Technology",
+      "investors": 29,
+      "filingsCount": 1,
+      "latestFilingDate": "04-AUG-2026",
+      "totalSecDisclosed": 28315000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2148214/000214821426000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "04-A",
+          "date": "04-AUG-2026",
+          "form": "D",
+          "amount": 28315000,
+          "sold": 28315000,
+          "offering": 28315000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2148214/000214821426000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Mojave Energy Systems",
+      "entityName": "Mojave Energy Systems, Inc.",
+      "cik": "2046192",
+      "jurisdiction": "DELAWARE",
+      "location": "SUNNYVALE, CA",
+      "industry": "Other Technology",
+      "investors": 12,
+      "filingsCount": 1,
+      "latestFilingDate": "23-SEP-2026",
+      "totalSecDisclosed": 27271728,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2046192/000204619226000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "23-S",
+          "date": "23-SEP-2026",
+          "form": "D",
+          "amount": 27271728,
+          "sold": 24976722,
+          "offering": 27271728,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2046192/000204619226000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Spiral Therapeutics",
+      "entityName": "Spiral Therapeutics Inc",
+      "cik": "1761906",
+      "jurisdiction": "DELAWARE",
+      "location": "SOUTH SAN FRANCISCO, CA",
+      "industry": "Pharmaceuticals",
+      "investors": 34,
+      "filingsCount": 1,
+      "latestFilingDate": "16-APR-2026",
+      "totalSecDisclosed": 27089842,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1761906/000123191926000364/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "16-A",
+          "date": "16-APR-2026",
+          "form": "D",
+          "amount": 27089842,
+          "sold": 27089839,
+          "offering": 27089842,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1761906/000123191926000364/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Rejuvenate Bio",
+      "entityName": "Rejuvenate Bio Inc",
+      "cik": "1859067",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN DIEGO, CA",
+      "industry": "Biotechnology",
+      "investors": 35,
+      "filingsCount": 1,
+      "latestFilingDate": "18-JUN-2026",
+      "totalSecDisclosed": 27049354,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1859067/000185906726000006/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "18-J",
+          "date": "18-JUN-2026",
+          "form": "D",
+          "amount": 27049354,
+          "sold": 19471354,
+          "offering": 27049354,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1859067/000185906726000006/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Project Indigo",
+      "entityName": "Project Indigo, Inc.",
+      "cik": "2156255",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 17,
+      "filingsCount": 1,
+      "latestFilingDate": "25-SEP-2026",
+      "totalSecDisclosed": 26799978,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2156255/000215625526000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "25-S",
+          "date": "25-SEP-2026",
+          "form": "D",
+          "amount": 26799978,
+          "sold": null,
+          "offering": 26799978,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2156255/000215625526000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "RIME LABS",
+      "entityName": "RIME LABS INC.",
+      "cik": "1980455",
+      "jurisdiction": "DELAWARE",
+      "location": "San Francisco, CA",
+      "industry": "Other Technology",
+      "investors": 16,
+      "filingsCount": 1,
+      "latestFilingDate": "11-JUN-2026",
+      "totalSecDisclosed": 26774995,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1980455/000198045526000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "11-J",
+          "date": "11-JUN-2026",
+          "form": "D",
+          "amount": 26774995,
+          "sold": 22032965,
+          "offering": 26774995,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1980455/000198045526000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Unspun",
+      "entityName": "Unspun, PBC",
+      "cik": "2033020",
+      "jurisdiction": "DELAWARE",
+      "location": "EMERYVILLE, CA",
+      "industry": "Other Technology",
+      "investors": 25,
+      "filingsCount": 1,
+      "latestFilingDate": "03-AUG-2026",
+      "totalSecDisclosed": 26658494,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2033020/000203302026000003/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "03-A",
+          "date": "03-AUG-2026",
+          "form": "D",
+          "amount": 26658494,
+          "sold": 14360145,
+          "offering": 26658494,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2033020/000203302026000003/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Ploy",
+      "entityName": "Ploy, Inc.",
+      "cik": "2136625",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 11,
+      "filingsCount": 1,
+      "latestFilingDate": "24-JUN-2026",
+      "totalSecDisclosed": 26571989,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2136625/000213662526000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "24-J",
+          "date": "24-JUN-2026",
+          "form": "D",
+          "amount": 26571989,
+          "sold": 26571989,
+          "offering": 26571989,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2136625/000213662526000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "9AMHEALTH",
+      "entityName": "9AMHEALTH INC.",
+      "cik": "1863004",
+      "jurisdiction": "DELAWARE",
+      "location": "ENCINITAS, CA",
+      "industry": "Other Health Care",
+      "investors": 12,
+      "filingsCount": 1,
+      "latestFilingDate": "06-APR-2026",
+      "totalSecDisclosed": 25696090,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1863004/000186300426000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "06-A",
+          "date": "06-APR-2026",
+          "form": "D",
+          "amount": 25696090,
+          "sold": 25696090,
+          "offering": 25696090,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1863004/000186300426000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "StimCardio Medical",
+      "entityName": "StimCardio Medical, Inc.",
+      "cik": "2147890",
+      "jurisdiction": "DELAWARE",
+      "location": "LOS ANGELES, CA",
+      "industry": "Other Health Care",
+      "investors": 80,
+      "filingsCount": 1,
+      "latestFilingDate": "29-JUL-2026",
+      "totalSecDisclosed": 25000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2147890/000214789026000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "29-J",
+          "date": "29-JUL-2026",
+          "form": "D",
+          "amount": 25000000,
+          "sold": 24949739,
+          "offering": 25000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2147890/000214789026000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Peraso",
+      "entityName": "Peraso Inc.",
+      "cik": "890394",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN JOSE, CA",
+      "industry": "Other Technology",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "06-JUL-2026",
+      "totalSecDisclosed": 25000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/890394/000121390026075608/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "06-J",
+          "date": "06-JUL-2026",
+          "form": "D",
+          "amount": 25000000,
+          "sold": null,
+          "offering": 25000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/890394/000121390026075608/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Legion Health",
+      "entityName": "Legion Health, Inc.",
+      "cik": "1916502",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 79,
+      "filingsCount": 1,
+      "latestFilingDate": "01-JUL-2026",
+      "totalSecDisclosed": 25000000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1916502/000191650226000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "01-J",
+          "date": "01-JUL-2026",
+          "form": "D",
+          "amount": 25000000,
+          "sold": 16015934,
+          "offering": 25000000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1916502/000191650226000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Rapalogix Health",
+      "entityName": "Rapalogix Health, Inc.",
+      "cik": "2008372",
+      "jurisdiction": "DELAWARE",
+      "location": "CARLSBAD, CA",
+      "industry": "Biotechnology",
+      "investors": 28,
+      "filingsCount": 1,
+      "latestFilingDate": "26-JUN-2026",
+      "totalSecDisclosed": 24999999,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2008372/000200837226000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "26-J",
+          "date": "26-JUN-2026",
+          "form": "D",
+          "amount": 24999999,
+          "sold": 19112746,
+          "offering": 24999999,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2008372/000200837226000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Qualified Health",
+      "entityName": "Qualified Health PBC",
+      "cik": "2147743",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN CARLOS, CA",
+      "industry": "Other Technology",
+      "investors": 1,
+      "filingsCount": 1,
+      "latestFilingDate": "29-JUL-2026",
+      "totalSecDisclosed": 24999987,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2147743/000214774326000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "29-J",
+          "date": "29-JUL-2026",
+          "form": "D",
+          "amount": 24999987,
+          "sold": 9999972,
+          "offering": 24999987,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2147743/000214774326000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Fly.io",
+      "entityName": "Fly.io, Inc.",
+      "cik": "2144091",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Computers",
+      "investors": 6,
+      "filingsCount": 1,
+      "latestFilingDate": "29-JUL-2026",
+      "totalSecDisclosed": 24999937,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2144091/000214409126000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "29-J",
+          "date": "29-JUL-2026",
+          "form": "D/A",
+          "amount": 24999937,
+          "sold": 24999937,
+          "offering": 24999937,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2144091/000214409126000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Attuned",
+      "entityName": "Attuned Corp.",
+      "cik": "2125497",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 55,
+      "filingsCount": 1,
+      "latestFilingDate": "29-MAY-2026",
+      "totalSecDisclosed": 24777489,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2125497/000212549726000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "29-M",
+          "date": "29-MAY-2026",
+          "form": "D",
+          "amount": 24777489,
+          "sold": 24777489,
+          "offering": 24777489,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2125497/000212549726000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Roger Labs",
+      "entityName": "Roger Labs, Inc.",
+      "cik": "2048683",
+      "jurisdiction": "DELAWARE",
+      "location": "BERKELEY, CA",
+      "industry": "Other Technology",
+      "investors": 21,
+      "filingsCount": 1,
+      "latestFilingDate": "28-JUL-2026",
+      "totalSecDisclosed": 24500000,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2048683/000204868326000002/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "28-J",
+          "date": "28-JUL-2026",
+          "form": "D",
+          "amount": 24500000,
+          "sold": 23779925,
+          "offering": 24500000,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2048683/000204868326000002/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Teal Health",
+      "entityName": "Teal Health, Inc.",
+      "cik": "2046595",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other",
+      "investors": 40,
+      "filingsCount": 1,
+      "latestFilingDate": "13-AUG-2026",
+      "totalSecDisclosed": 22999984,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2046595/000123191926000877/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "13-A",
+          "date": "13-AUG-2026",
+          "form": "D",
+          "amount": 22999984,
+          "sold": 21264213,
+          "offering": 22999984,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2046595/000123191926000877/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Unlockt Brands",
+      "entityName": "Unlockt Brands Inc",
+      "cik": "2083409",
+      "jurisdiction": "DELAWARE",
+      "location": "LA MIRADA, CA",
+      "industry": "Retailing",
+      "investors": 4,
+      "filingsCount": 1,
+      "latestFilingDate": "23-JUL-2026",
+      "totalSecDisclosed": 22883644,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2083409/000208340926000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "23-J",
+          "date": "23-JUL-2026",
+          "form": "D",
+          "amount": 22883644,
+          "sold": 14283643,
+          "offering": 22883644,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2083409/000208340926000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "Femtosense",
+      "entityName": "Femtosense, Inc.",
+      "cik": "1752536",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN BRUNO, CA",
+      "industry": "Other",
+      "investors": 22,
+      "filingsCount": 1,
+      "latestFilingDate": "18-SEP-2026",
+      "totalSecDisclosed": 22320226,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/1752536/000175253626000004/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "18-S",
+          "date": "18-SEP-2026",
+          "form": "D",
+          "amount": 22320226,
+          "sold": 21618777,
+          "offering": 22320226,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/1752536/000175253626000004/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    },
+    {
+      "label": "LONE PALM LABS",
+      "entityName": "LONE PALM LABS, INC.",
+      "cik": "2148212",
+      "jurisdiction": "DELAWARE",
+      "location": "SAN FRANCISCO, CA",
+      "industry": "Other Technology",
+      "investors": 7,
+      "filingsCount": 1,
+      "latestFilingDate": "19-AUG-2026",
+      "totalSecDisclosed": 21999978,
+      "latestSecUrl": "https://www.sec.gov/Archives/edgar/data/2148212/000214821226000001/xslFormDX01/primary_doc.xml",
+      "rounds": [
+        {
+          "year": "19-A",
+          "date": "19-AUG-2026",
+          "form": "D",
+          "amount": 21999978,
+          "sold": 21104978,
+          "offering": 21999978,
+          "secUrl": "https://www.sec.gov/Archives/edgar/data/2148212/000214821226000001/xslFormDX01/primary_doc.xml"
+        }
+      ]
+    }
+  ]
+}

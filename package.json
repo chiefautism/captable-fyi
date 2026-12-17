@@ -1,0 +1,9 @@
+{
+  "name": "captable-fyi",
+  "version": "1.0.0",
+  "description": "CapTable.fyi — Liquidation preferences, done right.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs"
+  }
+}

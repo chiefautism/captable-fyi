@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CapTable.fyi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div id="topProgress" class="top-progress"></div>
+    <div class="wrap nav-inner">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>CapTable.fyi</span>
+      </div>
+      <div class="nav-right">
+        <button id="openCharterBtn" class="btn-ghost">Scan charter</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>What investors take before you get $1.</h1>
+      <p class="sub">150 California startups from 2026 SEC Form D filings. Click any company to test your equity.</p>
+
+      <div class="command-row">
+        <div class="search-wrap">
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Filter 150 CA startups or search any US company on SEC EDGAR…"
+            autocomplete="off"
+          />
+          <kbd class="kbd">⌘K</kbd>
+        </div>
+
+        <div class="tabs" id="modeTabs">
+          <div id="modeIndicator" class="tab-indicator" aria-hidden="true"></div>
+          <button class="tab active" data-mode="1x">1x standard</button>
+          <button class="tab" data-mode="2x">2x dirty</button>
+        </div>
+      </div>
+
+      <div id="edgarFallback" class="edgar-fallback hidden"></div>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <span id="kpiCount" class="stat-num">150</span>
+        <span class="stat-label">CA startups (2026 SEC)</span>
+      </div>
+      <div class="stat">
+        <span id="kpiTotalStack" class="stat-num red">—</span>
+        <span class="stat-label" id="kpiStackLabel">Combined 1x preference floor</span>
+      </div>
+      <div class="stat">
+        <span id="kpiMedian" class="stat-num">—</span>
+        <span class="stat-label">Median round floor</span>
+      </div>
+    </section>
+
+    <section class="lb-section">
+      <div class="lb-header mono">
+        <span>#</span>
+        <span>Startup</span>
+        <span>SEC Form D (2026)</span>
+        <span id="colFloorLabel">Worth $0 below (1x)</span>
+        <span></span>
+      </div>
+      <div id="leaderboardList" class="lb-list"></div>
+    </section>
+  </main>
+
+  <!-- Slide-over Company Payout Inspector -->
+  <div id="inspectorDrawer" class="drawer-bg" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="drawer drawer-wide">
+      <div class="drawer-top">
+        <div>
+          <h2 id="inspTitle">Company</h2>
+          <div id="inspMeta" class="insp-meta mono"></div>
+        </div>
+        <button id="closeInspBtn" class="btn-ghost">Esc</button>
+      </div>
+
+      <div id="inspVerdict" class="verdict-banner"></div>
+
+      <div class="insp-controls">
+        <label class="field">
+          <span>Your equity %</span>
+          <input id="equityInput" type="number" step="0.05" min="0.01" max="20" value="0.20" />
+        </label>
+        <label class="field">
+          <span>Pref multiple</span>
+          <select id="multSelect">
+            <option value="1">1x</option>
+            <option value="1.5">1.5x</option>
+            <option value="2">2x</option>
+            <option value="3">3x</option>
+          </select>
+        </label>
+        <label class="part-check">
+          <input id="partToggle" type="checkbox" />
+          <span>Participating (double-dip)</span>
+        </label>
+      </div>
+
+      <div class="slider-block">
+        <div class="slider-head">
+          <span>Hypothetical exit</span>
+          <strong id="exitDisplay" class="mono">$0</strong>
+        </div>
+        <input id="exitSlider" class="slider" type="range" min="0" max="1500000000" step="5000000" value="500000000" />
+      </div>
+
+      <div class="insp-kpis">
+        <div>
+          <span id="inspZero" class="mini-num red">—</span>
+          <span class="mini-lbl">Worth $0 below</span>
+        </div>
+        <div>
+          <span id="inspPaper" class="mini-num">—</span>
+          <span class="mini-lbl">Paper value</span>
+        </div>
+        <div>
+          <span id="inspActual" class="mini-num">—</span>
+          <span class="mini-lbl">Actual payout</span>
+        </div>
+        <div>
+          <span id="inspHaircut" class="mini-num red">—</span>
+          <span class="mini-lbl">Haircut</span>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <svg id="waterfallSvg" viewBox="0 0 600 210" preserveAspectRatio="none"></svg>
+        <div class="chart-legend">
+          <span><i class="leg-dash"></i> Paper value</span>
+          <span><i class="leg-solid"></i> Actual payout</span>
+          <span><i class="leg-red"></i> $0 floor</span>
+        </div>
+      </div>
+
+      <div class="drawer-foot">
+        <a id="inspSecLink" href="#" target="_blank" rel="noopener noreferrer" class="btn-ghost">Official SEC.gov Form D ↗</a>
+        <button id="openCharterFromInsp" class="btn-black">Scan charter text</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-over Charter Clause Scanner -->
+  <div id="charterDrawer" class="drawer-bg" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="drawer">
+      <div class="drawer-top">
+        <h2>Delaware / CA Charter Scanner</h2>
+        <button id="closeCharterBtn" class="btn-ghost">Esc</button>
+      </div>
+      <textarea
+        id="charterTextarea"
+        class="charter-input"
+        placeholder="Paste Article IV (Liquidation Preference) from a Delaware or California Certificate of Incorporation…"
+      ></textarea>
+      <div class="drawer-foot">
+        <button id="loadSampleCharterBtn" class="btn-ghost">Load dirty sample</button>
+        <button id="parseCharterBtn" class="btn-black">Analyze clauses</button>
+      </div>
+      <div id="charterOutput" class="charter-output"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
