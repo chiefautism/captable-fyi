@@ -50,9 +50,16 @@ const els = {
   quarterSvg: document.getElementById("quarterSvg"),
   quarterReadout: document.getElementById("quarterReadout"),
   stateBars: document.getElementById("stateBars"),
-  directorsList: document.getElementById("directorsList"),
+  tierDonutSvg: document.getElementById("tierDonutSvg"),
+  tierDonutLegend: document.getElementById("tierDonutLegend"),
+  tierDonutTag: document.getElementById("tierDonutTag"),
+  sectorDonutSvg: document.getElementById("sectorDonutSvg"),
+  sectorDonutLegend: document.getElementById("sectorDonutLegend"),
+  revDonutSvg: document.getElementById("revDonutSvg"),
+  revDonutLegend: document.getElementById("revDonutLegend"),
+  fillHistSvg: document.getElementById("fillHistSvg"),
+  fillReadout: document.getElementById("fillReadout"),
   corrList: document.getElementById("corrList"),
-  whalePartyList: document.getElementById("whalePartyList"),
   inspFacts: document.getElementById("inspFacts"),
   inspFlagsWrap: document.getElementById("inspFlagsWrap"),
   inspFlagsList: document.getElementById("inspFlagsList"),
@@ -157,35 +164,144 @@ async function init() {
   renderLeaderboard();
 }
 
-function renderGraphInsights() {
-  const g = state.graphInsights;
-  if (!g) return;
+function renderDonut(svgEl, legendEl, slices, centerTop, centerBottom) {
+  const total = Math.max(1, slices.reduce((s, x) => s + x.value, 0));
+  const r = 52;
+  const cx = 75, cy = 75;
+  const circ = 2 * Math.PI * r;
+  let offset = 0;
 
-  // 1. Super-connector directors
-  els.directorsList.innerHTML = (g.superConnectors || [])
-    .slice(0, 6)
-    .map(
-      (d) => `
-      <div class="ins-row" data-name="${esc(d.name)}">
-        <div class="ins-main">
-          <span class="ins-name">${esc(d.name)}</span>
-          <span class="ins-sub">${esc(d.companies.slice(0, 3).join(", "))}</span>
-        </div>
-        <span class="ins-num">${d.boards} boards · ${fmtUsd(d.totalCapital)}</span>
-      </div>`
-    )
+  const arcs = slices
+    .filter((s) => s.value > 0)
+    .map((s) => {
+      const len = (s.value / total) * circ;
+      const arc = `<circle class="donut-arc" cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${s.color}" stroke-width="20" stroke-dasharray="${Math.max(0, len - 1.2).toFixed(2)} ${circ.toFixed(2)}" stroke-dashoffset="${(-offset).toFixed(2)}" transform="rotate(-90 ${cx} ${cy})"><title>${esc(s.label)}: ${s.display || s.value} (${Math.round((s.value / total) * 100)}%)</title></circle>`;
+      offset += len;
+      return arc;
+    })
     .join("");
 
-  els.directorsList.querySelectorAll(".ins-row").forEach((row) => {
-    row.addEventListener("click", () => {
-      state.search = row.dataset.name;
-      els.searchInput.value = row.dataset.name;
-      renderLeaderboard();
-      showToast(`Filtered to boards with ${row.dataset.name}`);
-    });
-  });
+  svgEl.innerHTML = `
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#f0f0f0" stroke-width="20" />
+    ${arcs}
+    <text x="${cx}" y="${cy - 2}" text-anchor="middle" fill="#0a0a0a" font-size="16" font-weight="600" font-family="Geist Mono, monospace">${esc(centerTop)}</text>
+    <text x="${cx}" y="${cy + 13}" text-anchor="middle" fill="#737373" font-size="9" font-family="Geist, sans-serif">${esc(centerBottom)}</text>
+  `;
 
-  // 2. Early vs Late forensic lift
+  legendEl.innerHTML = slices
+    .slice(0, 5)
+    .map((s) => {
+      const pct = Math.round((s.value / total) * 100);
+      return `
+        <div class="dleg-row">
+          <span class="dleg-left"><i class="dleg-dot" style="background:${s.color}"></i><span class="dleg-lbl">${esc(s.label)}</span></span>
+          <span class="dleg-pct">${pct}%</span>
+        </div>`;
+    })
+    .join("");
+}
+
+function renderGraphInsights() {
+  const mult = state.mode === "2x" ? 2 : 1;
+
+  // 1. Donut: Cap Table Tier Mix (updates live on 1x <-> 2x!)
+  const tGroups = { Clean: 0, Mid: 0, Heavy: 0, Wall: 0 };
+  for (const c of state.companies) {
+    const code = getTier(c.totalSecDisclosed * mult).code;
+    if (code === "SSS" || code === "S") tGroups.Clean++;
+    else if (code === "A" || code === "B") tGroups.Mid++;
+    else if (code === "C") tGroups.Heavy++;
+    else tGroups.Wall++;
+  }
+  const cleanPct = Math.round((tGroups.Clean / Math.max(1, state.companies.length)) * 100);
+  els.tierDonutTag.textContent = `${state.mode} floor`;
+  renderDonut(
+    els.tierDonutSvg,
+    els.tierDonutLegend,
+    [
+      { label: "SSS / S (Clean)", value: tGroups.Clean, color: "#16a34a" },
+      { label: "A / B (Mid)", value: tGroups.Mid, color: "#525252" },
+      { label: "C (Heavy)", value: tGroups.Heavy, color: "#eab308" },
+      { label: "D / F (Wall)", value: tGroups.Wall, color: "#e11d48" }
+    ],
+    `${cleanPct}%`,
+    "clean stack"
+  );
+
+  // 2. Donut: Capital by Sector
+  const secMap = new Map();
+  for (const c of state.companies) {
+    const ind = (c.industry || "Other Technology").replace(/^Other\s+/i, "");
+    secMap.set(ind, (secMap.get(ind) || 0) + c.totalSecDisclosed);
+  }
+  const secColors = ["#0a0a0a", "#e11d48", "#2563eb", "#16a34a", "#eab308"];
+  const secSlices = [...secMap.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 5)
+    .map(([label, value], i) => ({ label, value, display: fmtUsd(value), color: secColors[i % secColors.length] }));
+  renderDonut(els.sectorDonutSvg, els.sectorDonutLegend, secSlices, fmtUsd(secSlices[0]?.value || 0), secSlices[0]?.label || "Tech");
+
+  // 3. Donut: Revenue Transparency (SEC Item 5)
+  let decline = 0, noRev = 0, under5m = 0, over5m = 0;
+  for (const c of state.companies) {
+    const r = (c.revenueRange || "").toLowerCase();
+    if (r.includes("no revenues")) noRev++;
+    else if (r.includes("decline") || !r) decline++;
+    else if (r.includes("1,000,000") || r.includes("5,000,000")) under5m++;
+    else over5m++;
+  }
+  const hiddenPct = Math.round((decline / Math.max(1, state.companies.length)) * 100);
+  renderDonut(
+    els.revDonutSvg,
+    els.revDonutLegend,
+    [
+      { label: "Decline to disclose", value: decline, color: "#0a0a0a" },
+      { label: "No revenues ($0)", value: noRev, color: "#e11d48" },
+      { label: "$1 – $5M rev", value: under5m, color: "#eab308" },
+      { label: "$5M+ rev", value: over5m, color: "#16a34a" }
+    ],
+    `${hiddenPct}%`,
+    "hide revenue"
+  );
+
+  // 4. Fill-Rate Distribution Histogram (Implied Fundraising Difficulty)
+  const bins = [
+    { label: "<25%", min: 0, max: 24, count: 0, color: "#e11d48" },
+    { label: "25–50%", min: 25, max: 49, count: 0, color: "#fb7185" },
+    { label: "50–75%", min: 50, max: 74, count: 0, color: "#eab308" },
+    { label: "75–99%", min: 75, max: 99, count: 0, color: "#525252" },
+    { label: "100% Full", min: 100, max: 100, count: 0, color: "#16a34a" }
+  ];
+  let filledSamples = 0;
+  for (const c of state.companies) {
+    if (c.fillPct === null || c.fillPct === undefined) continue;
+    filledSamples++;
+    const b = bins.find((x) => c.fillPct >= x.min && c.fillPct <= x.max);
+    if (b) b.count++;
+  }
+  const maxBin = Math.max(1, ...bins.map((b) => b.count));
+  const W = 500, H = 155, padL = 14, padR = 14, padT = 22, padB = 26;
+  const bw = (W - padL - padR) / bins.length;
+  els.fillHistSvg.innerHTML = bins
+    .map((b, i) => {
+      const h = Math.max(4, (b.count / maxBin) * (H - padT - padB));
+      const x = padL + i * bw + 10;
+      const y = H - padB - h;
+      const pct = filledSamples ? Math.round((b.count / filledSamples) * 100) : 0;
+      return `
+        <g>
+          <rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(bw - 20).toFixed(1)}" height="${h.toFixed(1)}" rx="5" fill="${b.color}" opacity="0.9" />
+          <text x="${(x + (bw - 20) / 2).toFixed(1)}" y="${(y - 6).toFixed(1)}" text-anchor="middle" fill="#0a0a0a" font-size="10.5" font-weight="600" font-family="Geist Mono, monospace">${b.count} (${pct}%)</text>
+          <text x="${(x + (bw - 20) / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle" fill="#737373" font-size="10" font-family="Geist Mono, monospace">${b.label}</text>
+        </g>`;
+    })
+    .join("");
+  const strugglingPct = filledSamples ? Math.round(((bins[0].count + bins[1].count) / filledSamples) * 100) : 0;
+  els.fillReadout.textContent = `${strugglingPct}% under half-filled`;
+
+  // 5. Early vs Late Forensic Lift
+  const g = state.graphInsights;
+  if (!g) return;
   const labels = {
     INSIDER_CASHOUT: "Insider cash-out",
     BROKER_FEES: "Broker fees",
@@ -207,31 +323,6 @@ function renderGraphInsights() {
       </div>`
     )
     .join("");
-
-  // 3. Whale vs Party rounds
-  const mixed = [
-    ...(g.whaleRounds || []).slice(0, 3).map((x) => ({ ...x, kind: "WHALE" })),
-    ...(g.partyRounds || []).slice(0, 3).map((x) => ({ ...x, kind: "PARTY" }))
-  ];
-  els.whalePartyList.innerHTML = mixed
-    .map(
-      (x) => `
-      <div class="ins-row" data-co="${esc(x.label)}">
-        <div class="ins-main">
-          <span class="ins-name">${esc(x.label)}</span>
-          <span class="ins-sub">${x.kind === "WHALE" ? `Whale · ${x.investors} inv` : `Party · ${x.investors.toLocaleString()} inv`}</span>
-        </div>
-        <span class="ins-num ${x.kind === "WHALE" ? "" : "red"}">${fmtUsd(x.avgCheck)}/inv</span>
-      </div>`
-    )
-    .join("");
-
-  els.whalePartyList.querySelectorAll(".ins-row").forEach((row) => {
-    row.addEventListener("click", () => {
-      const target = state.companies.find((c) => c.label === row.dataset.co);
-      if (target) openInspector(target);
-    });
-  });
 }
 
 function renderMacroCharts() {
@@ -858,6 +949,7 @@ els.modeTabs.querySelectorAll(".tab").forEach((tab) => {
     moveIndicator();
     renderSummary();
     renderMacroCharts();
+    renderGraphInsights();
     renderTierAndHubFilters();
     renderLeaderboard();
   });

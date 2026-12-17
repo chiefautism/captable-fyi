@@ -111,30 +111,64 @@
         </div>
       </div>
 
-      <!-- 3. Hidden SEC Graph Insights (Bipartite Directors, Early vs Late Risk Lift, Whale vs Party) -->
-      <div class="viz-trio">
+      <!-- 3. Implied Data Insights: 3 Interactive SVG Donut Charts + Fill-Rate Histogram -->
+      <div class="donut-grid">
         <div class="viz-card">
           <div class="viz-head">
-            <span class="viz-title">Super-connector board directors</span>
-            <span class="mono viz-readout">Click to filter</span>
+            <span class="viz-title">Cap table tier mix</span>
+            <span id="tierDonutTag" class="mono viz-readout">1x floor</span>
           </div>
-          <div id="directorsList" class="insight-list"></div>
+          <div class="donut-body">
+            <svg id="tierDonutSvg" viewBox="0 0 150 150"></svg>
+            <div id="tierDonutLegend" class="donut-legend"></div>
+          </div>
         </div>
 
         <div class="viz-card">
           <div class="viz-head">
-            <span class="viz-title">Forensic lift: Early vs. Late (&gt;$250M)</span>
+            <span class="viz-title">Capital by sector</span>
+            <span class="mono viz-readout">728 startups</span>
+          </div>
+          <div class="donut-body">
+            <svg id="sectorDonutSvg" viewBox="0 0 150 150"></svg>
+            <div id="sectorDonutLegend" class="donut-legend"></div>
+          </div>
+        </div>
+
+        <div class="viz-card">
+          <div class="viz-head">
+            <span class="viz-title">Revenue transparency</span>
+            <span class="mono viz-readout">SEC Item 5</span>
+          </div>
+          <div class="donut-body">
+            <svg id="revDonutSvg" viewBox="0 0 150 150"></svg>
+            <div id="revDonutLegend" class="donut-legend"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Fill-Rate Distribution Histogram + Forensic Stage Lift -->
+      <div class="viz-split">
+        <div class="viz-card">
+          <div class="viz-head">
+            <div>
+              <span class="viz-title">Round fill-rate distribution</span>
+              <span class="viz-sub">Implied fundraising difficulty: % of target offering actually sold</span>
+            </div>
+            <span id="fillReadout" class="mono viz-readout">SEC Item 13</span>
+          </div>
+          <svg id="fillHistSvg" viewBox="0 0 500 155"></svg>
+        </div>
+
+        <div class="viz-card">
+          <div class="viz-head">
+            <div>
+              <span class="viz-title">Implied risk by stage</span>
+              <span class="viz-sub">Gray = Early (≤$100M) · Crimson = Late (&gt;$250M)</span>
+            </div>
             <span class="mono viz-readout">P(flag | stage)</span>
           </div>
           <div id="corrList" class="insight-list"></div>
-        </div>
-
-        <div class="viz-card">
-          <div class="viz-head">
-            <span class="viz-title">Whale checks vs. Party rounds</span>
-            <span class="mono viz-readout">Avg check</span>
-          </div>
-          <div id="whalePartyList" class="insight-list"></div>
         </div>
       </div>
     </section>
