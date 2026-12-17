@@ -383,6 +383,42 @@ body {
   border-radius: 4px;
 }
 
+.tag-forensic {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 500;
+  color: #9a3412;
+  background: #ffedd5;
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+.forensic-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.fcard {
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: #fff7ed;
+  border: 1px solid rgba(154, 52, 18, 0.16);
+  font-size: 12px;
+}
+
+.fcard strong {
+  display: block;
+  color: #9a3412;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+
+.fcard p {
+  margin: 0;
+  color: #44403c;
+}
+
 .facts-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

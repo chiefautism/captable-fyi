@@ -1,6 +1,15 @@
 const TIER_ORDER = ["SSS", "S", "A", "B", "C", "D", "F"];
 const STATE_FILTERS = ["All US", "CA", "NY", "TX", "MA", "WA", "No Revenues"];
 
+const FLAG_META = [
+  { code: "INSIDER_CASHOUT", label: "Insider cash-out" },
+  { code: "BROKER_FEES", label: "Broker fees" },
+  { code: "STALLED_ROUND", label: "Stalled raise" },
+  { code: "REBRAND", label: "Rebranded" },
+  { code: "LATE_FILING", label: "Late SEC (>30d)" },
+  { code: "INVESTOR_BOARD", label: "Investor board" }
+];
+
 const state = {
   companies: [],
   analytics: null,
@@ -11,6 +20,7 @@ const state = {
   tierFilter: "ALL",
   hubFilter: "All US",
   vcFilter: "ALL",
+  flagFilter: "ALL",
   search: "",
   activeCompany: null,
   equityPct: 0.2,
@@ -30,11 +40,14 @@ const els = {
   tierPills: document.getElementById("tierPills"),
   hubPills: document.getElementById("hubPills"),
   vcPills: document.getElementById("vcPills"),
+  flagPills: document.getElementById("flagPills"),
   edgarFallback: document.getElementById("edgarFallback"),
   kpiNoRev: document.getElementById("kpiNoRev"),
   quarterSvg: document.getElementById("quarterSvg"),
   stateBars: document.getElementById("stateBars"),
   inspFacts: document.getElementById("inspFacts"),
+  inspFlagsWrap: document.getElementById("inspFlagsWrap"),
+  inspFlagsList: document.getElementById("inspFlagsList"),
   inspVcWrap: document.getElementById("inspVcWrap"),
   inspVcList: document.getElementById("inspVcList"),
   inspPeopleWrap: document.getElementById("inspPeopleWrap"),
@@ -258,6 +271,25 @@ function renderTierAndHubFilters() {
       });
     });
   }
+
+  // Forensic Red Flag Filter Pills
+  const flagSummary = state.analytics?.flagSummary || {};
+  if (els.flagPills) {
+    els.flagPills.innerHTML =
+      `<button class="fpill ${state.flagFilter === "ALL" ? "active" : ""}" data-flag="ALL">All signals</button>` +
+      FLAG_META.map(
+        (fm) =>
+          `<button class="fpill ${state.flagFilter === fm.code ? "active" : ""}" data-flag="${fm.code}">${fm.label} <span class="fnum">${flagSummary[fm.code] || 0}</span></button>`
+      ).join("");
+
+    els.flagPills.querySelectorAll(".fpill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.flagFilter = btn.dataset.flag;
+        renderTierAndHubFilters();
+        renderLeaderboard();
+      });
+    });
+  }
 }
 
 function renderSummary() {
@@ -290,6 +322,9 @@ function renderLeaderboard() {
         if (!c.matchedVcs || c.matchedVcs.length === 0) return false;
       } else if (state.vcFilter !== "ALL") {
         if (!(c.matchedVcs || []).some((v) => v.firm === state.vcFilter)) return false;
+      }
+      if (state.flagFilter !== "ALL") {
+        if (!(c.forensicFlags || []).some((f) => f.code === state.flagFilter)) return false;
       }
       if (q) {
         const peopleStr = (c.people || []).map((p) => p.name).join(" ");
@@ -335,6 +370,7 @@ function renderLeaderboard() {
     .map(({ c, idx, floor, tier }, displayIdx) => {
       const noRev = /no revenues/i.test(c.revenueRange || "") && c.totalSecDisclosed >= 20_000_000;
       const topVc = c.matchedVcs && c.matchedVcs[0] ? c.matchedVcs[0].firm : null;
+      const topFlag = (c.forensicFlags || []).find((f) => ["INSIDER_CASHOUT", "BROKER_FEES", "STALLED_ROUND", "REBRAND"].includes(f.code)) || (c.forensicFlags || [])[0];
       return `
         <div class="lb-row" data-idx="${idx}">
           <span class="lb-rank">#${displayIdx + 1}</span>
@@ -343,6 +379,7 @@ function renderLeaderboard() {
               <span class="tier ${tier.cls}" title="${tier.label}">${tier.code}</span>
               <span class="lb-name">${esc(c.label)}</span>
               ${topVc ? `<span class="tag-vc">${esc(topVc)}</span>` : ""}
+              ${topFlag ? `<span class="tag-forensic">${esc(topFlag.label)}</span>` : ""}
               ${noRev ? `<span class="tag-norev">$0 REV</span>` : ""}
             </div>
             <div class="lb-sub">${esc(c.location || c.state || "US")} · ${esc(c.industry || "Technology")}${c.investors ? ` · ${c.investors} investors` : ""}${c.fillPct && c.fillPct < 100 ? ` · ${c.fillPct}% filled` : ""}</div>
@@ -409,6 +446,23 @@ function openInspector(company) {
   ]
     .map((f) => `<div class="fact-cell"><span class="fact-k">${esc(f.k)}</span><span class="fact-v">${esc(f.v)}</span></div>`)
     .join("");
+
+  // Forensic SEC Signals + Signer + Clarification Notes
+  const fItems = [...(company.forensicFlags || [])];
+  if (company.signer?.title) {
+    fItems.push({ label: `Signed by: ${company.signer.name || "Signer"} (${company.signer.title})`, detail: "Filing signatory from SEC SIGNATURES.tsv." });
+  }
+  for (const note of (company.notes || [])) {
+    fItems.push({ label: "SEC Filing Note", detail: note });
+  }
+  if (fItems.length > 0) {
+    els.inspFlagsWrap.classList.remove("hidden");
+    els.inspFlagsList.innerHTML = fItems
+      .map((f) => `<div class="fcard"><strong>${esc(f.label)}</strong><p>${esc(f.detail)}</p></div>`)
+      .join("");
+  } else {
+    els.inspFlagsWrap.classList.add("hidden");
+  }
 
   // Matched VC Firms via SEC Board-Partner Graph
   if (Array.isArray(company.matchedVcs) && company.matchedVcs.length > 0) {
