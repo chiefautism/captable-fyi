@@ -59901,5 +59901,350 @@
         }
       ]
     }
-  ]
+  ],
+  "graphInsights": {
+    "superConnectors": [
+      {
+        "name": "Wen Hsieh",
+        "boards": 5,
+        "totalCapital": 556086098,
+        "companies": [
+          "Alpha Design AI",
+          "SPINLAUNCH",
+          "Ambiq Micro",
+          "Eridu",
+          "Dexterity"
+        ]
+      },
+      {
+        "name": "Casey Tansey",
+        "boards": 5,
+        "totalCapital": 309285587,
+        "companies": [
+          "Cagent Vascular",
+          "Neuros Medical",
+          "MicroTransponder",
+          "Iantrek",
+          "ShiraTronics"
+        ]
+      },
+      {
+        "name": "Peter Fenton",
+        "boards": 4,
+        "totalCapital": 857593402,
+        "companies": [
+          "Here Not There",
+          "CarbonDrop",
+          "Mercor.io",
+          "Exa Labs"
+        ]
+      },
+      {
+        "name": "Samir Kaul",
+        "boards": 4,
+        "totalCapital": 569436530,
+        "companies": [
+          "Broccoli Intelligence",
+          "State Space Labs",
+          "Rightway Healthcare",
+          "Nomos AI"
+        ]
+      },
+      {
+        "name": "Jonathan Root",
+        "boards": 4,
+        "totalCapital": 318760337,
+        "companies": [
+          "Surgical Safety Technologies",
+          "Okami Medical",
+          "Route 92 Medical",
+          "Sparrow Pharmaceuticals"
+        ]
+      },
+      {
+        "name": "Raymond Tonsing",
+        "boards": 3,
+        "totalCapital": 3127737992,
+        "companies": [
+          "Twenty Technologies",
+          "Onebrief",
+          "Saronic Technologies"
+        ]
+      },
+      {
+        "name": "Hemant Taneja",
+        "boards": 3,
+        "totalCapital": 2074219443,
+        "companies": [
+          "Fourier Earth",
+          "Transcarent",
+          "Grammarly"
+        ]
+      },
+      {
+        "name": "Ilya Fushman",
+        "boards": 3,
+        "totalCapital": 1534660703,
+        "companies": [
+          "Fauna Robotics",
+          "Stord",
+          "Harvey AI"
+        ]
+      },
+      {
+        "name": "Christian Garcia",
+        "boards": 3,
+        "totalCapital": 1325957811,
+        "companies": [
+          "MagLev Aero",
+          "Sygaldry Technologies",
+          "Stoke Space Technologies"
+        ]
+      },
+      {
+        "name": "Kristina Burow",
+        "boards": 3,
+        "totalCapital": 1204779751,
+        "companies": [
+          "Autobahn Therapeutics",
+          "Mirador Therapeutics",
+          "Treeline Biosciences"
+        ]
+      },
+      {
+        "name": "Paul Berns",
+        "boards": 3,
+        "totalCapital": 797999976,
+        "companies": [
+          "Elephas Biosciences",
+          "Ollin Biosciences",
+          "Mirador Therapeutics"
+        ]
+      },
+      {
+        "name": "Michal Silverberg",
+        "boards": 3,
+        "totalCapital": 556755392,
+        "companies": [
+          "ONL Therapeutics",
+          "ImmPACT Bio USA",
+          "Capstan Therapeutics"
+        ]
+      }
+    ],
+    "topPairs": [
+      {
+        "pair": "Blackhorn ↔ Isogon",
+        "a": "Blackhorn",
+        "b": "Isogon",
+        "startups": [
+          "Tristar AI"
+        ]
+      },
+      {
+        "pair": "CityRock Venture ↔ Lucas Venture",
+        "a": "CityRock Venture",
+        "b": "Lucas Venture",
+        "startups": [
+          "Chptr"
+        ]
+      },
+      {
+        "pair": "Fathom ↔ Foothill",
+        "a": "Fathom",
+        "b": "Foothill",
+        "startups": [
+          "NovoLINC"
+        ]
+      },
+      {
+        "pair": "Dream Capital ↔ ScOp Venture",
+        "a": "Dream Capital",
+        "b": "ScOp Venture",
+        "startups": [
+          "SMART BARREL"
+        ]
+      },
+      {
+        "pair": "82VS ↔ Deviation Co-Invest LLC - Deviate",
+        "a": "82VS",
+        "b": "Deviation Co-Invest LLC - Deviate",
+        "startups": [
+          "Human Biotech"
+        ]
+      },
+      {
+        "pair": "Silverton Partners Entrepreneurs ↔ Titanium Innovation Investments",
+        "a": "Silverton Partners Entrepreneurs",
+        "b": "Titanium Innovation Investments",
+        "startups": [
+          "Mechademy"
+        ]
+      },
+      {
+        "pair": "ADvantage ↔ Xplorer Capital",
+        "a": "ADvantage",
+        "b": "Xplorer Capital",
+        "startups": [
+          "Swissclear Global"
+        ]
+      },
+      {
+        "pair": "CRV ↔ Spark Capital Founders'",
+        "a": "CRV",
+        "b": "Spark Capital Founders'",
+        "startups": [
+          "Ridwell"
+        ]
+      },
+      {
+        "pair": "OCA Roadrunner ↔ Origin",
+        "a": "OCA Roadrunner",
+        "b": "Origin",
+        "startups": [
+          "Prisidio"
+        ]
+      },
+      {
+        "pair": "Climactic ↔ Powerhouse Ventures",
+        "a": "Climactic",
+        "b": "Powerhouse Ventures",
+        "startups": [
+          "Station A"
+        ]
+      }
+    ],
+    "partyRounds": [
+      {
+        "label": "ROM Technologies",
+        "investors": 3556,
+        "usd": 577903981,
+        "avgCheck": 126000
+      },
+      {
+        "label": "Veeam Software Holding",
+        "investors": 369,
+        "usd": 407283053,
+        "avgCheck": 1076648
+      },
+      {
+        "label": "Datavault AI",
+        "investors": 301,
+        "usd": 182075746,
+        "avgCheck": 96918
+      },
+      {
+        "label": "Ionetix Corp / DE /",
+        "investors": 267,
+        "usd": 32331837,
+        "avgCheck": 121093
+      },
+      {
+        "label": "Niantic Spatial",
+        "investors": 256,
+        "usd": 247999829,
+        "avgCheck": 968749
+      },
+      {
+        "label": "Par Health",
+        "investors": 234,
+        "usd": 763000000,
+        "avgCheck": 3260684
+      },
+      {
+        "label": "DEEP FISSION",
+        "investors": 223,
+        "usd": 231759993,
+        "avgCheck": 358744
+      },
+      {
+        "label": "Matternet",
+        "investors": 220,
+        "usd": 171719997,
+        "avgCheck": null
+      }
+    ],
+    "whaleRounds": [
+      {
+        "label": "SYNOPSYS",
+        "investors": 1,
+        "usd": 1999999994,
+        "avgCheck": 1999999994
+      },
+      {
+        "label": "Infinite Reality",
+        "investors": 3,
+        "usd": 3710000000,
+        "avgCheck": 1120000000
+      },
+      {
+        "label": "Metropolis Technologies",
+        "investors": 2,
+        "usd": 1039500000,
+        "avgCheck": 519750000
+      },
+      {
+        "label": "ZeroStack",
+        "investors": 2,
+        "usd": 1000000000,
+        "avgCheck": 500000000
+      },
+      {
+        "label": "MAKATUU",
+        "investors": 1,
+        "usd": 496000000,
+        "avgCheck": 496000000
+      },
+      {
+        "label": "SIERRA INTERNATIONAL NETWORK",
+        "investors": 2,
+        "usd": 830500000,
+        "avgCheck": 251000000
+      },
+      {
+        "label": "World View Enterprises",
+        "investors": 12,
+        "usd": 2582190471,
+        "avgCheck": 214541152
+      },
+      {
+        "label": "HOUSTON AMERICAN ENERGY",
+        "investors": 2,
+        "usd": 331000000,
+        "avgCheck": 165500000
+      }
+    ],
+    "correlations": [
+      {
+        "code": "INSIDER_CASHOUT",
+        "earlyPct": 5.1,
+        "latePct": 7.8
+      },
+      {
+        "code": "BROKER_FEES",
+        "earlyPct": 5.1,
+        "latePct": 18
+      },
+      {
+        "code": "STALLED_ROUND",
+        "earlyPct": 11.3,
+        "latePct": 14.1
+      },
+      {
+        "code": "REBRAND",
+        "earlyPct": 28.7,
+        "latePct": 37.5
+      },
+      {
+        "code": "LATE_FILING",
+        "earlyPct": 49.3,
+        "latePct": 37.5
+      },
+      {
+        "code": "INVESTOR_BOARD",
+        "earlyPct": 71.6,
+        "latePct": 43.8
+      }
+    ]
+  }
 }

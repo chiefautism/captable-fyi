@@ -110,6 +110,33 @@
           <div id="stateBars" class="state-bars"></div>
         </div>
       </div>
+
+      <!-- 3. Hidden SEC Graph Insights (Bipartite Directors, Early vs Late Risk Lift, Whale vs Party) -->
+      <div class="viz-trio">
+        <div class="viz-card">
+          <div class="viz-head">
+            <span class="viz-title">Super-connector board directors</span>
+            <span class="mono viz-readout">Click to filter</span>
+          </div>
+          <div id="directorsList" class="insight-list"></div>
+        </div>
+
+        <div class="viz-card">
+          <div class="viz-head">
+            <span class="viz-title">Forensic lift: Early vs. Late (&gt;$250M)</span>
+            <span class="mono viz-readout">P(flag | stage)</span>
+          </div>
+          <div id="corrList" class="insight-list"></div>
+        </div>
+
+        <div class="viz-card">
+          <div class="viz-head">
+            <span class="viz-title">Whale checks vs. Party rounds</span>
+            <span class="mono viz-readout">Avg check</span>
+          </div>
+          <div id="whalePartyList" class="insight-list"></div>
+        </div>
+      </div>
     </section>
 
     <!-- Tier Distribution Bar + Clickable Tier & Hub Filters -->

@@ -14,6 +14,7 @@ const state = {
   companies: [],
   analytics: null,
   vcDatabase: null,
+  graphInsights: null,
   presets: [],
   mode: "1x", // "1x" | "2x"
   sort: "sss-f",
@@ -49,6 +50,9 @@ const els = {
   quarterSvg: document.getElementById("quarterSvg"),
   quarterReadout: document.getElementById("quarterReadout"),
   stateBars: document.getElementById("stateBars"),
+  directorsList: document.getElementById("directorsList"),
+  corrList: document.getElementById("corrList"),
+  whalePartyList: document.getElementById("whalePartyList"),
   inspFacts: document.getElementById("inspFacts"),
   inspFlagsWrap: document.getElementById("inspFlagsWrap"),
   inspFlagsList: document.getElementById("inspFlagsList"),
@@ -144,11 +148,90 @@ async function init() {
   state.companies = lb.companies || [];
   state.analytics = lb.analytics || null;
   state.vcDatabase = lb.vcDatabase || null;
+  state.graphInsights = lb.graphInsights || null;
   state.presets = pr.presets || [];
   renderSummary();
   renderMacroCharts();
+  renderGraphInsights();
   renderTierAndHubFilters();
   renderLeaderboard();
+}
+
+function renderGraphInsights() {
+  const g = state.graphInsights;
+  if (!g) return;
+
+  // 1. Super-connector directors
+  els.directorsList.innerHTML = (g.superConnectors || [])
+    .slice(0, 6)
+    .map(
+      (d) => `
+      <div class="ins-row" data-name="${esc(d.name)}">
+        <div class="ins-main">
+          <span class="ins-name">${esc(d.name)}</span>
+          <span class="ins-sub">${esc(d.companies.slice(0, 3).join(", "))}</span>
+        </div>
+        <span class="ins-num">${d.boards} boards · ${fmtUsd(d.totalCapital)}</span>
+      </div>`
+    )
+    .join("");
+
+  els.directorsList.querySelectorAll(".ins-row").forEach((row) => {
+    row.addEventListener("click", () => {
+      state.search = row.dataset.name;
+      els.searchInput.value = row.dataset.name;
+      renderLeaderboard();
+      showToast(`Filtered to boards with ${row.dataset.name}`);
+    });
+  });
+
+  // 2. Early vs Late forensic lift
+  const labels = {
+    INSIDER_CASHOUT: "Insider cash-out",
+    BROKER_FEES: "Broker fees",
+    STALLED_ROUND: "Stalled raise",
+    REBRAND: "Rebranded",
+    LATE_FILING: "Late SEC",
+    INVESTOR_BOARD: "Investor board"
+  };
+  els.corrList.innerHTML = (g.correlations || [])
+    .map(
+      (c) => `
+      <div class="corr-row">
+        <span>${labels[c.code] || c.code}</span>
+        <div class="corr-bars">
+          <div class="cb-e" style="width:${Math.min(100, c.earlyPct)}%" title="Early <=$100M: ${c.earlyPct}%"></div>
+          <div class="cb-l" style="width:${Math.min(100, c.latePct)}%" title="Late >$250M: ${c.latePct}%"></div>
+        </div>
+        <span class="corr-val">${c.earlyPct}%→<strong style="color:#e11d48">${c.latePct}%</strong></span>
+      </div>`
+    )
+    .join("");
+
+  // 3. Whale vs Party rounds
+  const mixed = [
+    ...(g.whaleRounds || []).slice(0, 3).map((x) => ({ ...x, kind: "WHALE" })),
+    ...(g.partyRounds || []).slice(0, 3).map((x) => ({ ...x, kind: "PARTY" }))
+  ];
+  els.whalePartyList.innerHTML = mixed
+    .map(
+      (x) => `
+      <div class="ins-row" data-co="${esc(x.label)}">
+        <div class="ins-main">
+          <span class="ins-name">${esc(x.label)}</span>
+          <span class="ins-sub">${x.kind === "WHALE" ? `Whale · ${x.investors} inv` : `Party · ${x.investors.toLocaleString()} inv`}</span>
+        </div>
+        <span class="ins-num ${x.kind === "WHALE" ? "" : "red"}">${fmtUsd(x.avgCheck)}/inv</span>
+      </div>`
+    )
+    .join("");
+
+  els.whalePartyList.querySelectorAll(".ins-row").forEach((row) => {
+    row.addEventListener("click", () => {
+      const target = state.companies.find((c) => c.label === row.dataset.co);
+      if (target) openInspector(target);
+    });
+  });
 }
 
 function renderMacroCharts() {
